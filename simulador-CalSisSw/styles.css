@@ -83,7 +83,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,su
 .mode-heading{margin:0 0 13px}
 .mode-heading h3,.subsection-heading h3,.review-heading h3{margin:0;font-size:1rem}
 .mode-heading-icon,.subsection-icon{display:inline-grid;place-items:center;flex:0 0 25px;width:25px;height:25px;color:var(--amber);font-size:1.22rem}
-.mode-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin-bottom:24px}
+.mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-bottom:24px}
 .mode-card{
   --mode-color:var(--amber);--mode-soft:var(--amber-soft);
   display:grid;grid-template-columns:46px minmax(0,1fr);grid-template-rows:1fr auto;gap:12px;
