@@ -272,6 +272,8 @@ export function grade(questions, answers, scoring, scoreFormula = null) {
   return {correct,incorrect,blank,score,errors};
 }
 
+function isTimedExamMode(mode) { return mode === 'exam' || mode === 'official'; }
+
 export class ExamEngine {
   constructor({config,questions,profileManager,history,sessionStore,failedQuestions,questionHistory=null,preferencesProvider=()=>({}),onChange}) {
     this.config=config; this.questions=questions; this.profiles=profileManager; this.history=history;
@@ -280,7 +282,7 @@ export class ExamEngine {
     this.state=null; this.tick=null;
   }
   start(mode='practice',restored=null) {
-    const count=mode==='exam'?this.config.examQuestionCount:this.config.practiceQuestionCount;
+    const count=mode==='official'?this.questions.length:mode==='exam'?this.config.examQuestionCount:this.config.practiceQuestionCount;
     const source=mode==='failures'?this.failedQuestions.list():this.questions;
     const preferences=this.preferencesProvider()||{};
     const topicList=mode==='practice'&&Array.isArray(preferences.selectedTopics)
@@ -300,7 +302,7 @@ export class ExamEngine {
       ? {...restored,confirmedAnswers:Array.isArray(restored.confirmedAnswers)?restored.confirmedAnswers:[],startedAt:restored.startedAt||Date.now(),lastResumedAt:Date.now(),elapsedMs:Math.max(0,Number(restored.elapsedMs)||0)}
       : {id:crypto.randomUUID(),mode,questions:sessionQuestions,answers:{},confirmedAnswers:[],current:0,startedAt:Date.now(),lastResumedAt:Date.now(),elapsedMs:0};
     this.sessions.save(this.state); this.onChange(this.state);
-    if(this.state.mode==='exam'&&this.remaining()<=0){this.finish(true);return;}
+    if(isTimedExamMode(this.state.mode)&&this.remaining()<=0){this.finish(true);return;}
     this.startClock();
   }
   answer(index) {
@@ -321,7 +323,7 @@ export class ExamEngine {
         this.state.confirmedAnswers=[...new Set([...confirmed,current])];
       }
     }
-    if(!multiple&&this.state.mode==='exam'&&this.preferencesProvider()?.autoAdvanceExam===true&&this.state.current<this.state.questions.length-1) {
+    if(!multiple&&isTimedExamMode(this.state.mode)&&this.preferencesProvider()?.autoAdvanceExam===true&&this.state.current<this.state.questions.length-1) {
       this.state.current++;
     }
     this.persist(); this.onChange(this.state);
@@ -342,7 +344,7 @@ export class ExamEngine {
     this.persist(); this.onChange(this.state);
   }
   elapsed() {
-    if(this.state?.mode==='exam')return Math.max(0,Date.now()-this.state.startedAt);
+    if(isTimedExamMode(this.state?.mode))return Math.max(0,Date.now()-this.state.startedAt);
     return Math.max(0,Number(this.state.elapsedMs||0)+(Date.now()-this.state.lastResumedAt));
   }
   remaining() { return this.state?.mode==='exam'?Math.max(0,this.config.examDurationMinutes*60*1000-this.elapsed()):null; }
@@ -354,7 +356,7 @@ export class ExamEngine {
     clearInterval(this.tick);
     this.tick=setInterval(()=>{
       if(!this.state)return;
-      if(this.state.mode==='exam'&&this.remaining()<=0){this.finish(true);return;}
+      if(isTimedExamMode(this.state.mode)&&this.remaining()<=0){this.finish(true);return;}
       this.persist('low'); this.onChange(this.state);
     },1000);
   }
