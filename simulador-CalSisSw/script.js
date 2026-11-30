@@ -267,7 +267,7 @@ function update(stateValue, finished=null) {
   keyboardOptionIndex=0;
   $('progressPercent').textContent=Math.round(((state.current+1)/state.questions.length)*100)+'%';
   $('examModePill').textContent=state.mode==='official'?'Examen oficial':state.mode==='exam'?'Examen':state.mode==='failures'?'Test de fallos':'Práctica';
-  $('examModePill').classList.toggle('mode-pill-exam',state.mode==='exam');
+  $('examModePill').classList.toggle('mode-pill-exam',state.mode==='exam'||state.mode==='official');
   $('timer').textContent=(state.mode==='exam'||state.mode==='official') ? 'Restante: '+fmtDuration(engine.remaining()) : 'Transcurrido: '+fmtDuration(engine.elapsed());
   $('progress').style.width=`${((state.current+1)/state.questions.length)*100}%`;
   $('progress').setAttribute('aria-valuenow',String(state.current+1));
@@ -309,7 +309,7 @@ function update(stateValue, finished=null) {
   $('previous').disabled=state.current===0; $('next').disabled=state.current===state.questions.length-1;
   $('examSettings').hidden=!(state.mode==='exam'||state.mode==='official');
   $('autoAdvanceExam').checked=readPreferences().autoAdvanceExam===true;
-  $('examMode').textContent=state.mode==='exam'?'Examen':state.mode==='failures'?'Test de fallos':'Práctica';
+  $('examMode').textContent=state.mode==='official'?'Examen oficial':state.mode==='exam'?'Examen':state.mode==='failures'?'Test de fallos':'Práctica';
   $('finish').textContent=(state.mode==='exam'||state.mode==='official')?'Finalizar examen':'Finalizar sesión';
 }
 function start(mode,restored=null){
