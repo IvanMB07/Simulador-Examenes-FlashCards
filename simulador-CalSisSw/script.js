@@ -8,6 +8,9 @@ const CONFIG = {
   examQuestionCount: 20,
   practiceQuestionCount: 20,
   examDurationMinutes: 75,
+  selectQuestions: ({mode,questions}) => mode === 'official'
+    ? shuffle(questions.filter(question => /-OF\d+(?=-|[\s:])/i.test(String(question.id ?? question.codigo ?? question.cuestion ?? ''))))
+    : undefined,
   scoring: { correct: 1, incorrect: -0.5, blank: 0 },
   transformQuestion: (question,{preferences}) => {
     if (preferences.shuffleAnswers !== true) return question;
@@ -248,7 +251,7 @@ function renderHome() {
   $('shuffleAnswers').checked=readPreferences().shuffleAnswers===true;
   const saved=sessions.get();
   $('resumePanel').hidden=!saved;
-  if(saved) $('resumeText').textContent=`${saved.mode==='exam'?'Examen':saved.mode==='failures'?'Test de fallos':'Práctica'} · ${Object.keys(saved.answers||{}).length}/${saved.questions.length} respondidas`;
+  if(saved) $('resumeText').textContent=`${saved.mode==='official'?'Examen oficial':saved.mode==='exam'?'Examen':saved.mode==='failures'?'Test de fallos':'Práctica'} · ${Object.keys(saved.answers||{}).length}/${saved.questions.length} respondidas`;
 }
 function update(stateValue, finished=null) {
   state=stateValue;
@@ -263,9 +266,9 @@ function update(stateValue, finished=null) {
   renderQuestionText($('questionText'),q.cuestion);
   keyboardOptionIndex=0;
   $('progressPercent').textContent=Math.round(((state.current+1)/state.questions.length)*100)+'%';
-  $('examModePill').textContent=state.mode==='exam'?'Examen':state.mode==='failures'?'Test de fallos':'Práctica';
+  $('examModePill').textContent=state.mode==='official'?'Examen oficial':state.mode==='exam'?'Examen':state.mode==='failures'?'Test de fallos':'Práctica';
   $('examModePill').classList.toggle('mode-pill-exam',state.mode==='exam');
-  $('timer').textContent=state.mode==='exam' ? 'Restante: '+fmtDuration(engine.remaining()) : 'Transcurrido: '+fmtDuration(engine.elapsed());
+  $('timer').textContent=(state.mode==='exam'||state.mode==='official') ? 'Restante: '+fmtDuration(engine.remaining()) : 'Transcurrido: '+fmtDuration(engine.elapsed());
   $('progress').style.width=`${((state.current+1)/state.questions.length)*100}%`;
   $('progress').setAttribute('aria-valuenow',String(state.current+1));
   $('progress').setAttribute('aria-valuemax',String(state.questions.length));
@@ -304,10 +307,10 @@ function update(stateValue, finished=null) {
     feedback.dataset.kind=selected===correctIndex?'success':'error';
   } else { feedback.hidden=true; feedback.textContent=''; }
   $('previous').disabled=state.current===0; $('next').disabled=state.current===state.questions.length-1;
-  $('examSettings').hidden=state.mode!=='exam';
+  $('examSettings').hidden=!(state.mode==='exam'||state.mode==='official');
   $('autoAdvanceExam').checked=readPreferences().autoAdvanceExam===true;
   $('examMode').textContent=state.mode==='exam'?'Examen':state.mode==='failures'?'Test de fallos':'Práctica';
-  $('finish').textContent=state.mode==='exam'?'Finalizar examen':'Finalizar sesión';
+  $('finish').textContent=(state.mode==='exam'||state.mode==='official')?'Finalizar examen':'Finalizar sesión';
 }
 function start(mode,restored=null){
   if(engine)engine.dispose();
@@ -417,7 +420,7 @@ function renderResults(result) {
   $('incorrect').textContent=r.incorrect;
   $('blank').textContent=r.blank;
   $('duration').textContent=fmtDuration(result.durationMs);
-  $('resultMode').textContent=result.mode==='exam'?'Examen':result.mode==='failures'?'Test de fallos':'Práctica';
+  $('resultMode').textContent=result.mode==='official'?'Examen oficial':result.mode==='exam'?'Examen':result.mode==='failures'?'Test de fallos':'Práctica';
   $('resultMode').classList.toggle('mode-pill-exam',result.mode==='exam');
   $('resultMode').classList.toggle('mode-pill-failures',result.mode==='failures');
   activeReviewFilter='all';
@@ -429,12 +432,12 @@ function renderHistory(){
   if(!rows.length){container.textContent='Todavía no hay exámenes guardados.';return;}
   rows.forEach(row=>{
     const item=document.createElement('article');item.className='history-item';
-    const title=document.createElement('strong');title.textContent=`${row.mode==='exam'?'Examen':row.mode==='failures'?'Test de fallos':'Práctica'} · ${new Date(row.finishedAt).toLocaleString()}`;
+    const title=document.createElement('strong');title.textContent=`${row.mode==='official'?'Examen oficial':row.mode==='exam'?'Examen':row.mode==='failures'?'Test de fallos':'Práctica'} · ${new Date(row.finishedAt).toLocaleString()}`;
     const detail=document.createElement('p');detail.textContent=`${row.correct} correctas · ${row.incorrect} incorrectas · ${row.blank} en blanco · ${row.score.toFixed(2)} puntos · ${fmtDuration(row.durationMs)}`;
     const replay=document.createElement('button');replay.type='button';replay.textContent='Repetir sesión';replay.addEventListener('click',()=>{
       const replayQuestions=(row.questionIds||[]).map(id=>questions.find(question=>(question.id??question.cuestion)===id)).filter(Boolean);
       const restored=replayQuestions.length?{id:crypto.randomUUID(),mode:row.mode,questions:replayQuestions,answers:{},current:0,startedAt:Date.now(),lastResumedAt:Date.now(),elapsedMs:0}:null;
-      start(row.mode==='exam'?'exam':row.mode==='failures'?'failures':'practice',restored);
+      start(row.mode==='official'?'official':row.mode==='exam'?'exam':row.mode==='failures'?'failures':'practice',restored);
     });
     item.append(title,detail,replay);container.append(item);
   });
@@ -492,6 +495,7 @@ $('clearHistory').addEventListener('click',()=>{
 });
 $('clearFailures').addEventListener('click',()=>{if(failures.list().length&&confirm('¿Limpiar las preguntas falladas de este perfil?')){failures.clear();renderHome();}});
 $('startExam').addEventListener('click',()=>start('exam'));
+$('startOfficialExam').addEventListener('click',()=>start('official'));
 $('previous').addEventListener('click',()=>engine.move(-1));
 $('next').addEventListener('click',()=>engine.move(1));
 $('finish').addEventListener('click',requestFinish);
