@@ -421,7 +421,7 @@ function renderResults(result) {
   $('blank').textContent=r.blank;
   $('duration').textContent=fmtDuration(result.durationMs);
   $('resultMode').textContent=result.mode==='official'?'Examen oficial':result.mode==='exam'?'Examen':result.mode==='failures'?'Test de fallos':'Práctica';
-  $('resultMode').classList.toggle('mode-pill-exam',result.mode==='exam');
+  $('resultMode').classList.toggle('mode-pill-exam',result.mode==='exam'||result.mode==='official');
   $('resultMode').classList.toggle('mode-pill-failures',result.mode==='failures');
   activeReviewFilter='all';
   renderReviewQuestions(result,activeReviewFilter);
