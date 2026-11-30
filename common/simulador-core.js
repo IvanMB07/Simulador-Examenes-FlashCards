@@ -287,10 +287,13 @@ export class ExamEngine {
     const preferences=this.preferencesProvider()||{};
     const topicList=mode==='practice'&&Array.isArray(preferences.selectedTopics)
       ? preferences.selectedTopics : getAvailableTopics(source);
+    const configuredSelection=typeof this.config.selectQuestions==='function'
+      ? this.config.selectQuestions({mode,questions:source,count,preferences,questionHistory:this.questionHistory})
+      : null;
     const chosen=restored?.questions||(mode==='failures'
       ? shuffle(source).slice(0,Math.min(count,source.length))
-      : typeof this.config.selectQuestions==='function'
-        ? this.config.selectQuestions({mode,questions:source,count,preferences,questionHistory:this.questionHistory})
+      : Array.isArray(configuredSelection)
+        ? configuredSelection
         : distributeQuestionsByTopic(source,topicList,count,this.questionHistory,{
             preserveTopicOrder:mode==='practice'&&preferences.orderByTopic===true
           }));
