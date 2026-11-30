@@ -8,8 +8,8 @@ const CONFIG = {
   examQuestionCount: 20,
   practiceQuestionCount: 20,
   examDurationMinutes: 75,
-  selectQuestions: ({mode,questions}) => mode === 'official'
-    ? shuffle(questions.filter(question => /-OF\d+(?=-|[\s:])/i.test(String(question.id ?? question.codigo ?? question.cuestion ?? ''))))
+  selectQuestions: ({mode,questions,count}) => mode === 'official'
+    ? shuffle(questions.filter(question => /-OF\d+(?=-|[\s:])/i.test(String(question.id ?? question.codigo ?? question.cuestion ?? '')))).slice(0,count)
     : undefined,
   scoring: { correct: 1, incorrect: -0.5, blank: 0 },
   transformQuestion: (question,{preferences}) => {
