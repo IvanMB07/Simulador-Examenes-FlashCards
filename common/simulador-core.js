@@ -282,7 +282,7 @@ export class ExamEngine {
     this.state=null; this.tick=null;
   }
   start(mode='practice',restored=null) {
-    const count=mode==='official'?this.questions.length:mode==='exam'?this.config.examQuestionCount:this.config.practiceQuestionCount;
+    const count=(mode==='official'||mode==='exam')?this.config.examQuestionCount:this.config.practiceQuestionCount;
     const source=mode==='failures'?this.failedQuestions.list():this.questions;
     const preferences=this.preferencesProvider()||{};
     const topicList=mode==='practice'&&Array.isArray(preferences.selectedTopics)
@@ -350,7 +350,7 @@ export class ExamEngine {
     if(isTimedExamMode(this.state?.mode))return Math.max(0,Date.now()-this.state.startedAt);
     return Math.max(0,Number(this.state.elapsedMs||0)+(Date.now()-this.state.lastResumedAt));
   }
-  remaining() { return this.state?.mode==='exam'?Math.max(0,this.config.examDurationMinutes*60*1000-this.elapsed()):null; }
+  remaining() { return isTimedExamMode(this.state?.mode)?Math.max(0,this.config.examDurationMinutes*60*1000-this.elapsed()):null; }
   persist(syncPriority = 'high') {
     if(!this.state)return;
     this.state.elapsedMs=this.elapsed(); this.state.lastResumedAt=Date.now(); this.sessions.save(this.state, syncPriority);
