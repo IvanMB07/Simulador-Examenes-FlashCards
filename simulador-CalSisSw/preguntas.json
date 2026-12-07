@@ -2,79 +2,79 @@
   {
     "cuestion": "CalSisSw-T4-01-Pregunta: Un equipo quiere determinar si una nueva técnica de revisión reduce defectos. Prepara dos grupos comparables, recoge resultados y analiza los datos antes de recomendar su adopción. ¿Qué enfoque de ingeniería está aplicando?",
     "opciones": [
-      "A. Ingeniería del Software Empírica.",
-      "B. Gestión de configuración.",
-      "C. Design Rationale.",
+      "A. Ingeniería del software empírica.",
+      "B. Gestión de la configuración.",
+      "C. Ingeniería de la usabilidad.",
       "D. Gestión del conocimiento tácito."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T1-01-Pregunta: Un cliente rechaza una aplicación aunque cumple los requisitos técnicos, porque las funciones no resuelven las tareas para las que fue adquirida. ¿Qué criterio de calidad de Juran permite explicar la objeción?",
+    "cuestion": "CalSisSw-T1-01-Pregunta: Un cliente rechaza una aplicación que cumple todas las especificaciones técnicas acordadas, porque sus funciones no le sirven para las tareas que quería realizar. Según Juran, ¿qué criterio de calidad explica esta objeción?",
     "opciones": [
       "A. Control estadístico del proceso.",
       "B. Adecuación al uso.",
-      "C. Conformidad documental.",
+      "C. Conformidad con las especificaciones técnicas.",
       "D. Ausencia de defectos de fabricación."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T1-02-Pregunta: Una empresa establece que un producto solo se considera conforme cuando cumple todos los requisitos acordados, sin equiparar calidad con lujo o prestaciones superfluas. ¿Qué enfoque de calidad está aplicando?",
+    "cuestion": "CalSisSw-T1-02-Pregunta: Una empresa sostiene que la calidad consiste en cumplir exactamente lo acordado con el cliente, sin confundirla con el lujo ni con prestaciones superfluas. ¿Qué enfoque de calidad refleja esta postura?",
     "opciones": [
-      "A. La excelencia trascendental de Garvin.",
-      "B. La adecuación al uso de Juran.",
+      "A. La excelencia trascendental de Garvin, entendida como calidad innata.",
+      "B. La adecuación al uso de Juran, centrada en la utilidad para el cliente.",
       "C. La conformidad con los requisitos de Crosby.",
-      "D. La pérdida social de Taguchi."
+      "D. La pérdida social de Taguchi, centrada en el coste para la sociedad."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T1-03-Pregunta: Dos diseños cumplen la función prevista, pero uno provoca más averías, residuos y costes de reparación a lo largo de su uso. Según el enfoque de Taguchi, ¿cuál presenta mayor calidad?",
+    "cuestion": "CalSisSw-T1-03-Pregunta: Dos diseños cumplen la función prevista, pero uno genera más averías, residuos y costes de reparación durante su vida útil. Según la visión de Taguchi, ¿cuál tiene mayor calidad?",
     "opciones": [
-      "A. El que se ajusta únicamente a la opinión del fabricante.",
-      "B. El que incorpora más funcionalidades, aunque no se utilicen.",
-      "C. El que tiene el coste inicial más alto.",
-      "D. El que causa menor pérdida a la sociedad tras su entrega."
+      "A. El que incluye más funciones adicionales, aunque rara vez se utilicen.",
+      "B. El que ha superado más pruebas de conformidad documental antes de su lanzamiento.",
+      "C. El que tiene el coste inicial de fabricación más alto.",
+      "D. El que causa menor pérdida a la sociedad a lo largo de su vida."
     ],
     "solucion": "D"
   },
   {
     "cuestion": "CalSisSw-T1-04-Pregunta: W. Edwards Deming vincula estrechamente la calidad con:",
     "opciones": [
-      "A. La mejora continua de los procesos y del liderazgo, así como el orgullo por el trabajo.",
-      "B. La pérdida que el producto causa a la sociedad tras su entrega.",
-      "C. La conformidad con los requisitos especificados.",
-      "D. La adecuación del producto al uso previsto por el cliente."
+      "A. La mejora continua de los procesos, el liderazgo y el orgullo por el trabajo bien hecho.",
+      "B. La pérdida económica que el producto causa a la sociedad tras su entrega al mercado.",
+      "C. El cumplimiento de los requisitos especificados en cada etapa del proyecto de desarrollo.",
+      "D. La adecuación del producto al uso previsto por el cliente final y a sus expectativas."
     ],
     "solucion": "A"
   },
   {
     "cuestion": "CalSisSw-T1-05-Pregunta: Kaoru Ishikawa promueve la orientación total al consumidor, concepto que sintetiza como:",
     "opciones": [
-      "A. Adecuación al uso previsto por el cliente.",
-      "B. Market-in (hacer lo que el cliente vaya a necesitar).",
-      "C. Pérdida que el producto causa a la sociedad tras su entrega.",
-      "D. Conformidad con los requisitos establecidos."
+      "A. Producción masiva a bajo coste, con precios competitivos.",
+      "B. Market-in: fabricar lo que el cliente va a necesitar.",
+      "C. Market-out: vender lo que la empresa ya ha fabricado.",
+      "D. Inspección del producto terminado antes de su entrega."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T1-06-Pregunta: Armand V. Feigenbaum es reconocido por introducir el concepto de Calidad Total, definiéndola como:",
+    "cuestion": "CalSisSw-T1-06-Pregunta: Armand V. Feigenbaum, pionero de la calidad total, define la calidad como:",
     "opciones": [
-      "A. La adecuación del producto al uso previsto por el cliente.",
-      "B. La pérdida que el producto causa a la sociedad tras su entrega.",
-      "C. La composición total de características de marketing, ingeniería, fabricación y mantenimiento que satisfacen las expectativas del cliente.",
-      "D. La conformidad con los requisitos especificados."
+      "A. La adecuación del producto al uso previsto, medida por su utilidad para el cliente.",
+      "B. La pérdida que el producto causa a la sociedad tras su entrega, al margen de su función.",
+      "C. La combinación total de características de marketing, ingeniería, fabricación y mantenimiento.",
+      "D. La conformidad de cada producto con los requisitos especificados en el contrato."
     ],
     "solucion": "C"
   },
   {
     "cuestion": "CalSisSw-T1-07-Pregunta: Walter Shewhart destaca en la historia de la calidad por advertir que la calidad subjetiva es difícil de medir y por introducir:",
     "opciones": [
-      "A. La adecuación al uso (Juran).",
-      "B. La pérdida que el producto causa a la sociedad (Taguchi).",
-      "C. La conformidad con los requisitos (Crosby).",
+      "A. El diagrama de Pareto para priorizar los defectos.",
+      "B. La inspección del 100 % de la producción.",
+      "C. Las auditorías de conformidad documental.",
       "D. El control estadístico de procesos (SPC)."
     ],
     "solucion": "D"
@@ -83,49 +83,49 @@
     "cuestion": "CalSisSw-T1-08-Pregunta: Según la perspectiva de Gillies (1992), el concepto de calidad se caracteriza por ser:",
     "opciones": [
       "A. Multidimensional, sujeto a restricciones y basado en compromisos aceptables.",
-      "B. Adecuado al uso previsto por el cliente.",
-      "C. Conforme a los requisitos especificados.",
-      "D. Definido por las pérdidas que el producto causa a la sociedad."
+      "B. Unidimensional, medible con una única métrica objetiva y absoluta.",
+      "C. Fijo e independiente de los recursos disponibles en cada proyecto.",
+      "D. Exclusivamente técnico, definido solo por la conformidad con normas."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T1-09-Pregunta: La Organización Europea para la Calidad (EOQ) enfoca la definición de calidad basándose en:",
+    "cuestion": "CalSisSw-T1-09-Pregunta: La Organización Europea para la Calidad (EOQ) basa su definición de calidad en:",
     "opciones": [
-      "A. Ambas conciben la calidad como el cumplimiento de requisitos o la satisfacción de necesidades del cliente.",
-      "B. La totalidad de características y aspectos de un producto o servicio para satisfacer una necesidad dada (adecuación al uso).",
-      "C. La pérdida que el producto causa a la sociedad tras ser entregado, excluyendo las pérdidas inherentes a su función.",
-      "D. El grado en el que un conjunto de características inherentes cumple con los requisitos."
+      "A. El cumplimiento de los requisitos técnicos, sin considerar la opinión del usuario.",
+      "B. La totalidad de características de un producto o servicio para satisfacer una necesidad dada.",
+      "C. La pérdida que el producto causa a la sociedad, excluyendo las pérdidas inherentes a su función.",
+      "D. El grado en que un conjunto de características inherentes cumple los requisitos."
     ],
     "solucion": "B"
   },
   {
     "cuestion": "CalSisSw-T1-10-Pregunta: La norma ISO 9000 define la calidad como:",
     "opciones": [
-      "A. La pérdida que el producto causa a la sociedad tras ser entregado, excluyendo las pérdidas inherentes a su función.",
-      "B. Como la conformidad con los requisitos (conformance to requirements).",
+      "A. La pérdida que el producto causa a la sociedad tras su entrega, al margen de su función.",
+      "B. La conformidad con los requisitos, sin otros criterios de valoración.",
       "C. El grado en el que un conjunto de características inherentes cumple con los requisitos.",
-      "D. Ambas conciben la calidad como el cumplimiento de requisitos o la satisfacción de necesidades del cliente."
+      "D. La adecuación del producto al uso previsto por el cliente final."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T1-11-Pregunta: ¿Cuál es el punto de encuentro fundamental entre las definiciones formales de la ISO 9000 y de la EOQ?",
+    "cuestion": "CalSisSw-T1-11-Pregunta: ¿Cuál es el punto de encuentro fundamental entre las definiciones de calidad de ISO 9000 y de la EOQ?",
     "opciones": [
-      "A. Como la pérdida que un producto causa a la sociedad después de ser entregado, distinta a su función intrínseca.",
-      "B. La totalidad de características y aspectos de un producto o servicio para satisfacer una necesidad dada (adecuación al uso).",
-      "C. El grado en el que un conjunto de características inherentes cumple con los requisitos.",
-      "D. Ambas conciben la calidad como el cumplimiento de requisitos o la satisfacción de necesidades del cliente."
+      "A. Ambas reducen la calidad a la ausencia de defectos de fabricación.",
+      "B. Ambas miden la calidad únicamente a través de los costes de no conformidad.",
+      "C. Ambas definen la calidad como una pérdida social tras la entrega.",
+      "D. Ambas relacionan la calidad con cumplir requisitos o satisfacer al cliente."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T1-12-Pregunta: Dentro de los aspectos de la calidad de un producto software, ¿a qué se refiere la 'Calidad Realizada'?",
+    "cuestion": "CalSisSw-T1-12-Pregunta: En los aspectos de la calidad de un producto software, ¿a qué se refiere la «calidad realizada»?",
     "opciones": [
-      "A. A la calidad que el programador ha llegado a codificar e implementar en el producto final.",
-      "B. A la calidad que necesita y espera el usuario final.",
-      "C. A la calidad que se comprueba mediante auditorías externas.",
-      "D. A la calidad que se ha especificado previamente en los requisitos del producto."
+      "A. A la calidad que el programador ha codificado e implementado en el producto final.",
+      "B. A la calidad que necesita y espera el usuario final de la aplicación.",
+      "C. A la calidad que se comprueba mediante auditorías externas del proceso de desarrollo.",
+      "D. A la calidad que se ha especificado previamente en el documento de requisitos del producto."
     ],
     "solucion": "A"
   },
@@ -133,24 +133,24 @@
     "cuestion": "CalSisSw-T1-13-Pregunta: El modelo ideal de producto software se alcanza en la intersección entre:",
     "opciones": [
       "A. La calidad técnica, la calidad económica y la calidad documental.",
-      "B. La calidad programada, la calidad realizada y la calidad necesaria (deseada por el usuario).",
+      "B. La calidad programada, la calidad realizada y la calidad necesaria.",
       "C. La calidad interna, la calidad externa y la calidad en uso.",
       "D. La calidad planificada, la calidad medida y la calidad certificada."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T1-14-Pregunta: ¿Qué ocurre cuando la 'Calidad Programada' no coincide con la 'Calidad Necesaria'?",
+    "cuestion": "CalSisSw-T1-14-Pregunta: ¿Qué ocurre cuando la «calidad programada» no coincide con la «calidad necesaria»?",
     "opciones": [
-      "A. Taguchi.",
-      "B. El grado en el que un conjunto de características inherentes cumple con los requisitos.",
-      "C. Un problema de especificación o definición inadecuada de requisitos.",
-      "D. A la calidad que el programador ha llegado a codificar e implementar en el producto final."
+      "A. Se produce un fallo de la inspección final, que no llega a detectar el defecto existente.",
+      "B. El producto deja de cumplir la normativa de conformidad documental aplicable al proyecto.",
+      "C. Se trata de un problema de especificación o de definición inadecuada de requisitos.",
+      "D. El producto cumple sus requisitos técnicos, pero debe volver a certificarse ante el cliente."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T1-15-Pregunta: Antes de entregar una aplicación, una empresa realiza auditorías de proceso, revisa que se sigan los procedimientos y aporta confianza al cliente sobre el cumplimiento de los requisitos. ¿Qué parte de la gestión de calidad está realizando?",
+    "cuestion": "CalSisSw-T1-15-Pregunta: Antes de entregar una aplicación, una empresa audita sus procesos, comprueba que se siguen los procedimientos y demuestra al cliente que el producto cumplirá los requisitos. ¿Qué parte de la gestión de la calidad realiza?",
     "opciones": [
       "A. Planificación de la calidad.",
       "B. Control de la calidad.",
@@ -160,57 +160,57 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T1-16-Pregunta: Antes de iniciar un proyecto, la organización establece los objetivos de calidad, define los criterios de aceptación y determina qué procesos se utilizarán para alcanzarlos. ¿Qué actividad de gestión de calidad está desarrollando?",
+    "cuestion": "CalSisSw-T1-16-Pregunta: Antes de iniciar un proyecto, la organización fija los objetivos de calidad, define los criterios de aceptación y determina qué procesos usará para alcanzarlos. ¿Qué actividad de gestión de la calidad está desarrollando?",
     "opciones": [
-      "A. Planificación de la calidad.",
-      "B. Control de la calidad.",
-      "C. Mejora de la calidad.",
-      "D. Aseguramiento de la calidad."
+      "A. Control de la calidad.",
+      "B. Aseguramiento de la calidad.",
+      "C. Planificación de la calidad.",
+      "D. Mejora de la calidad."
     ],
-    "solucion": "A"
+    "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T1-17-Pregunta: Durante las pruebas de aceptación, el equipo inspecciona el producto y compara los resultados obtenidos con los criterios de aceptación definidos. ¿Qué actividad está realizando?",
+    "cuestion": "CalSisSw-T1-17-Pregunta: Durante las pruebas de aceptación, el equipo inspecciona el producto y compara los resultados con los criterios de aceptación definidos. ¿Qué actividad está realizando?",
     "opciones": [
-      "A. Mejora de la calidad.",
-      "B. Control de la calidad.",
+      "A. Control de la calidad.",
+      "B. Mejora de la calidad.",
       "C. Planificación de la calidad.",
       "D. Aseguramiento de la calidad."
     ],
-    "solucion": "B"
+    "solucion": "A"
   },
   {
     "cuestion": "CalSisSw-T1-18-Pregunta: La actividad sistemática orientada a aumentar la capacidad de la organización para cumplir los requisitos de calidad se denomina:",
     "opciones": [
-      "A. La totalidad de características y aspectos de un producto o servicio para satisfacer una necesidad dada (adecuación al uso).",
-      "B. Control de la calidad (Quality Control).",
+      "A. Planificación de la calidad.",
+      "B. Inspección del producto terminado.",
       "C. Mejora de la calidad.",
-      "D. Planificación de la calidad."
+      "D. Auditoría de certificación externa."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T3-01-Pregunta: El ciclo de mejora continua PDCA es un pilar esencial en la gestión de la calidad. Sus siglas significan:",
+    "cuestion": "CalSisSw-T3-01-Pregunta: El ciclo de mejora continua PDCA es un pilar de la gestión de la calidad. ¿Qué significan sus siglas?",
     "opciones": [
-      "A. Planificación de la calidad.",
-      "B. Control de la calidad (Quality Control).",
-      "C. Deming.",
-      "D. Planificar, Hacer, Verificar, Actuar (Plan, Do, Check, Act)."
+      "A. Planificar, diseñar, codificar, validar.",
+      "B. Preparar, ejecutar, medir, cerrar.",
+      "C. Definir, medir, analizar, controlar.",
+      "D. Planificar, hacer, verificar, actuar."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T3-02-Pregunta: Una organización detecta que las entregas incumplen los plazos. Antes de cambiar el proceso, fija un objetivo de mejora, analiza la situación y define las acciones y recursos necesarios. ¿En qué fase del PDCA se encuentra?",
+    "cuestion": "CalSisSw-T3-02-Pregunta: Una organización detecta que las entregas incumplen los plazos. Antes de cambiar el proceso, fija un objetivo de mejora, analiza la situación y define las acciones y los recursos necesarios. ¿En qué fase del PDCA se encuentra?",
     "opciones": [
-      "A. Planificar (Plan).",
-      "B. Actuar (Act).",
-      "C. Hacer (Do).",
-      "D. Verificar (Check)."
+      "A. Planificar (Plan): fijar objetivos, analizar y definir acciones.",
+      "B. Actuar (Act): estandarizar los cambios y ajustar el siguiente ciclo.",
+      "C. Hacer (Do): ejecutar las acciones del plan en un piloto.",
+      "D. Verificar (Check): comparar resultados con los objetivos fijados."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T3-03-Pregunta: Tras aprobar un plan para reducir defectos, el equipo empieza a aplicar las nuevas revisiones de código en el proyecto piloto. ¿Qué fase del PDCA está ejecutando?",
+    "cuestion": "CalSisSw-T3-03-Pregunta: Tras aprobar un plan para reducir defectos, el equipo empieza a aplicar las nuevas revisiones de código en un proyecto piloto. ¿Qué fase del PDCA está ejecutando?",
     "opciones": [
       "A. Actuar (Act).",
       "B. Hacer (Do).",
@@ -220,12 +220,12 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T3-04-Pregunta: Después de implantar un nuevo proceso de pruebas, el responsable compara los defectos detectados y el tiempo de ejecución con los objetivos definidos. ¿Qué fase del PDCA está realizando?",
+    "cuestion": "CalSisSw-T3-04-Pregunta: Tras implantar un nuevo proceso de pruebas, el responsable compara los defectos detectados y el tiempo de ejecución con los objetivos definidos. ¿Qué fase del PDCA realiza?",
     "opciones": [
-      "A. Actuar (Act).",
-      "B. Hacer (Do).",
-      "C. Verificar (Check).",
-      "D. Planificar (Plan)."
+      "A. Actuar (Act): incorporar la mejora al procedimiento estándar.",
+      "B. Hacer (Do): implantar el nuevo proceso de pruebas en el proyecto.",
+      "C. Verificar (Check): comparar los resultados con los objetivos definidos.",
+      "D. Planificar (Plan): definir objetivos y recursos para el proceso."
     ],
     "solucion": "C"
   },
@@ -240,12 +240,12 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T2-01-Pregunta: Dentro de la clasificación clásica de los costes de la calidad, ¿qué son los 'Costes de Prevención'?",
+    "cuestion": "CalSisSw-T2-01-Pregunta: Dentro de la clasificación clásica de los costes de la calidad, ¿qué son los «costes de prevención»?",
     "opciones": [
-      "A. Inversiones para evitar defectos antes de que ocurran, como formación y revisión de requisitos.",
-      "B. Costes de fallos externos: garantías y reparaciones tras la entrega.",
-      "C. Costes de evaluación: inspecciones, mediciones y auditorías.",
-      "D. Costes de fallos internos: reprocesos y correcciones antes de la entrega."
+      "A. Inversiones destinadas a evitar defectos antes de que ocurran, como la formación del personal.",
+      "B. Gastos por fallos detectados tras la entrega del producto, como garantías y reparaciones a clientes.",
+      "C. Gastos por inspecciones, mediciones y auditorías que comprueban la conformidad del producto.",
+      "D. Gastos por reprocesos y correcciones de defectos detectados antes de la entrega al cliente."
     ],
     "solucion": "A"
   },
@@ -260,22 +260,22 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T2-03-Pregunta: Los 'Costes de Fallos Internos' son aquellos que se producen cuando:",
+    "cuestion": "CalSisSw-T2-03-Pregunta: Los «costes de fallos internos» aparecen cuando:",
     "opciones": [
-      "A. Se realizan actividades planificadas para evitar defectos.",
-      "B. El defecto se detecta después de que el cliente recibe el producto.",
-      "C. El defecto se detecta antes de la entrega y la organización debe corregirlo.",
-      "D. Se inspecciona el producto para evaluar si cumple los requisitos."
+      "A. Se realizan actividades planificadas para evitar que aparezcan defectos.",
+      "B. El defecto llega al cliente, que lo comunica después de recibir el producto.",
+      "C. El defecto se detecta antes de la entrega y debe corregirse internamente.",
+      "D. Se inspecciona el producto para comprobar si cumple los requisitos."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T2-04-Pregunta: Los 'Costes de Fallos Externos' se caracterizan por:",
+    "cuestion": "CalSisSw-T2-04-Pregunta: Los «costes de fallos externos» se caracterizan por:",
     "opciones": [
-      "A. Se imparte formación para reducir errores.",
-      "B. Se realizan inspecciones para evaluar la conformidad.",
-      "C. Se detecta un defecto durante las pruebas internas.",
-      "D. El defecto llega al cliente y se generan garantías, reparaciones o reclamaciones."
+      "A. La impartición de formación al personal para reducir la aparición de errores.",
+      "B. La realización de inspecciones periódicas para evaluar la conformidad del producto.",
+      "C. La detección de un defecto durante las pruebas internas antes de la entrega.",
+      "D. Un defecto que llega al cliente y genera garantías, reparaciones o reclamaciones."
     ],
     "solucion": "D"
   },
@@ -283,154 +283,154 @@
     "cuestion": "CalSisSw-T2-05-Pregunta: Según la evolución del concepto de costes de calidad, la tendencia moderna sostiene que:",
     "opciones": [
       "A. Aumentar la inversión en prevención puede reducir los fallos y el coste total de la calidad.",
-      "B. Los costes de evaluación sustituyen por completo a los costes de prevención.",
-      "C. Los costes de prevención deben reducirse al mínimo, aunque aumenten los defectos.",
-      "D. Los fallos externos no deben incluirse en el coste de la calidad."
+      "B. Los costes de evaluación bastan por sí solos para eliminar los costes de prevención.",
+      "C. Los costes de prevención deben mantenerse al mínimo, porque no reducen los fallos.",
+      "D. Los costes de fallos externos no deben incluirse en el coste total de la calidad."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T2-06-Pregunta: ¿Cuál de los siguientes es un ejemplo directo de un Coste de Prevención en ingeniería del software?",
+    "cuestion": "CalSisSw-T2-06-Pregunta: ¿Cuál de los siguientes es un ejemplo directo de coste de prevención en ingeniería del software?",
     "opciones": [
       "A. Inspeccionar el producto terminado para detectar fallos.",
-      "B. Formar al equipo y revisar requisitos para evitar defectos.",
-      "C. Reparar un defecto comunicado por el cliente.",
+      "B. Formar al equipo y revisar los requisitos para evitar defectos.",
+      "C. Reparar un defecto comunicado por el cliente tras la entrega.",
       "D. Repetir pruebas tras detectar un fallo interno."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T2-07-Pregunta: ¿Cuál de los siguientes es un ejemplo de Coste de Fallo Interno?",
+    "cuestion": "CalSisSw-T2-07-Pregunta: ¿Cuál de los siguientes es un ejemplo de coste de fallo interno?",
     "opciones": [
-      "A. Planificar objetivos y procesos de calidad.",
-      "B. Reparar un defecto después de que el producto llegue al cliente.",
-      "C. Rehacer un módulo defectuoso antes de la entrega.",
-      "D. Formar a los desarrolladores para reducir errores."
+      "A. Planificar los objetivos y procesos de calidad del proyecto.",
+      "B. Reparar un defecto detectado después de que el producto llegue al cliente.",
+      "C. Rehacer un módulo defectuoso antes de la entrega al cliente.",
+      "D. Formar a los desarrolladores para reducir los errores de codificación."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T3-06-Pregunta: Tras comprobar los resultados de un piloto, el equipo detecta que el objetivo no se ha alcanzado. ¿Qué decisión es coherente con la fase de Verificar del PDCA?",
+    "cuestion": "CalSisSw-T3-06-Pregunta: Tras revisar los resultados de un piloto, el equipo comprueba que el objetivo no se ha alcanzado. ¿Qué decisión es coherente con la fase de verificar del PDCA?",
     "opciones": [
-      "A. Dar por implantado el cambio sin revisar datos.",
-      "B. Desplegar la mejora en toda la organización sin evaluación.",
-      "C. Definir por primera vez el alcance del proceso.",
-      "D. Comparar los resultados con los objetivos y utilizar las desviaciones para decidir las acciones posteriores."
+      "A. Comparar los resultados con los objetivos y usar las desviaciones para decidir.",
+      "B. Dar por implantado el cambio sin revisar los datos obtenidos en el piloto.",
+      "C. Desplegar la mejora en toda la organización sin evaluar sus resultados previos.",
+      "D. Redefinir desde cero el alcance del proceso sin analizar lo ocurrido en el piloto."
     ],
-    "solucion": "D"
+    "solucion": "A"
   },
   {
     "cuestion": "CalSisSw-T2-08-Pregunta: En una aplicación, el 70 % de las incidencias registradas se concentra en dos módulos. El responsable quiere ordenar las categorías por frecuencia para priorizar las acciones. ¿Qué herramienta debe utilizar?",
     "opciones": [
-      "A. Diagrama de Pareto.",
-      "B. Gráfico de control.",
-      "C. Diagrama de árbol.",
+      "A. Gráfico de control.",
+      "B. Diagrama de árbol.",
+      "C. Diagrama de Pareto.",
       "D. Diagrama de afinidad."
     ],
-    "solucion": "A"
+    "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T2-09-Pregunta: Un equipo investiga por qué las compilaciones fallan de forma recurrente y organiza las posibles causas en ramas de métodos, herramientas, personas y entorno. ¿Qué herramienta está utilizando?",
+    "cuestion": "CalSisSw-T2-09-Pregunta: Un equipo investiga por qué las compilaciones fallan de forma recurrente y agrupa las posibles causas según métodos, herramientas, personas y entorno. ¿Qué herramienta está utilizando?",
     "opciones": [
-      "A. Diagrama de dispersión.",
+      "A. Diagrama de dispersión entre variables.",
       "B. Diagrama causa-efecto de Ishikawa.",
-      "C. Histograma.",
-      "D. Diagrama de flujo."
+      "C. Histograma de frecuencias del proceso.",
+      "D. Diagrama de flujo del proceso de compilación."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T2-10-Pregunta: ¿Qué herramienta estadística permite evaluar la relación o correlación gráfica entre dos variables cuantitativas (ej. horas de formación vs. número de errores)?",
+    "cuestion": "CalSisSw-T2-10-Pregunta: ¿Qué herramienta permite evaluar gráficamente la relación entre dos variables cuantitativas, como las horas de formación y el número de errores?",
     "opciones": [
-      "A. Diagrama de Matriz.",
-      "B. Diagrama de Afinidad (Método KJ).",
-      "C. Diagrama de Dispersión (Scatter Plot).",
-      "D. El Diagrama de Pareto."
+      "A. Diagrama de matriz de relaciones entre factores.",
+      "B. Diagrama de afinidad (método KJ) para agrupar datos.",
+      "C. Diagrama de dispersión (scatter plot).",
+      "D. Diagrama de Pareto para ordenar las categorías."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T2-11-Pregunta: Un formulario estructurado que se utiliza para registrar la frecuencia de ocurrencia de eventos o defectos en tiempo real se denomina:",
+    "cuestion": "CalSisSw-T2-11-Pregunta: Un formulario estructurado que sirve para registrar en tiempo real la frecuencia con que aparecen eventos o defectos se denomina:",
     "opciones": [
-      "A. Diagrama de Dispersión.",
-      "B. Descomponer sistemáticamente un objetivo general en subobjetivos y acciones detalladas (estructura jerárquica).",
-      "C. Desarrollar objetivos para los procesos e implementar planes de acción para cerrar la brecha con las mejores prácticas descubiertas.",
-      "D. Hoja de chequeo (Check sheet)."
+      "A. Diagrama de dispersión entre dos variables.",
+      "B. Diagrama de árbol para descomponer objetivos.",
+      "C. Diagrama de matriz para relacionar factores.",
+      "D. Hoja de chequeo (check sheet)."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T2-12-Pregunta: El Histograma es una representación gráfica de barras que sirve para:",
+    "cuestion": "CalSisSw-T2-12-Pregunta: El histograma es una representación gráfica de barras que sirve para:",
     "opciones": [
-      "A. Mostrar la distribución de frecuencias de un conjunto de datos continuos o cuantitativos.",
-      "B. Determinar si un proceso se encuentra en estado de control estadístico o si existen causas especiales de variación.",
-      "C. El Diagrama de Pareto.",
-      "D. Diagrama de Dispersión (Scatter Plot)."
+      "A. Mostrar la distribución de frecuencias de datos continuos o cuantitativos.",
+      "B. Determinar si un proceso se encuentra en control estadístico a lo largo del tiempo.",
+      "C. Ordenar las categorías de problemas según su frecuencia de aparición.",
+      "D. Mostrar la relación entre dos variables cuantitativas mediante puntos."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T2-13-Pregunta: Los Gráficos de Control se utilizan en el control estadístico de procesos para:",
+    "cuestion": "CalSisSw-T2-13-Pregunta: Los gráficos de control se utilizan en el control estadístico de procesos para:",
     "opciones": [
-      "A. Ordenar las causas de un problema según su frecuencia.",
+      "A. Ordenar las causas de un problema según su frecuencia de aparición.",
       "B. Comprobar si la variación del proceso se mantiene dentro de límites de control.",
-      "C. Identificar la relación de correlación entre dos variables.",
-      "D. Representar la distribución de frecuencias de una variable."
+      "C. Identificar la relación de correlación entre dos variables cuantitativas.",
+      "D. Representar la distribución de frecuencias de una variable continua."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T2-14-Pregunta: ¿Qué herramienta de gestión y planificación permite agrupar un gran número de ideas o datos desordenados en categorías basadas en sus relaciones naturales?",
+    "cuestion": "CalSisSw-T2-14-Pregunta: ¿Qué herramienta permite agrupar un gran número de ideas o datos desordenados en categorías según sus relaciones naturales?",
     "opciones": [
-      "A. El Diagrama de Pareto.",
-      "B. Diagrama de Dispersión (Scatter Plot).",
-      "C. Diagrama de Afinidad (Método KJ).",
-      "D. Diagrama Causa-Efecto (Ishikawa)."
+      "A. Diagrama de Pareto para priorizar categorías.",
+      "B. Diagrama de árbol para descomponer objetivos.",
+      "C. Diagrama de afinidad (método KJ).",
+      "D. Diagrama causa-efecto (Ishikawa) de causas."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T2-15-Pregunta: El Diagrama de Árbol se utiliza principalmente para:",
+    "cuestion": "CalSisSw-T2-15-Pregunta: El diagrama de árbol se utiliza principalmente para:",
     "opciones": [
-      "A. Hoja de chequeo (Check sheet).",
-      "B. El Diagrama de Pareto.",
-      "C. Determinar si un proceso se encuentra en estado de control estadístico o si existen causas especiales de variación.",
-      "D. Descomponer sistemáticamente un objetivo general en subobjetivos y acciones detalladas (estructura jerárquica)."
+      "A. Registrar la frecuencia de aparición de defectos con marcas.",
+      "B. Ordenar las categorías de problemas según su impacto acumulado.",
+      "C. Determinar si un proceso se encuentra en control estadístico.",
+      "D. Descomponer un objetivo general en subobjetivos y acciones detalladas."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T2-16-Pregunta: En la aplicación de un Diagrama de Matriz, el objetivo clave es:",
+    "cuestion": "CalSisSw-T2-16-Pregunta: En la aplicación de un diagrama de matriz, el objetivo clave es:",
     "opciones": [
-      "A. Representar las relaciones y el grado de conexión (fuerte, media, débil) entre dos o más conjuntos de factores o requisitos.",
-      "B. Diagrama de Dispersión.",
-      "C. Hoja de chequeo.",
-      "D. Diagrama Causa-Efecto (Ishikawa / Espina de pescado)."
+      "A. Representar la relación y su grado (fuerte, media o débil) entre dos conjuntos de factores.",
+      "B. Mostrar la correlación numérica entre dos variables cuantitativas mediante puntos.",
+      "C. Registrar en tiempo real la frecuencia de aparición de cada tipo de defecto.",
+      "D. Identificar las causas de un problema por categorías, en forma de espina de pescado."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T2-17-Pregunta: La técnica FMEA / AMFE (Análisis de Modos de Fallo y sus Efectos) es una herramienta de diseño y prevención que busca:",
+    "cuestion": "CalSisSw-T2-17-Pregunta: El AMFE (análisis de modos de fallo y sus efectos) es una herramienta de diseño y prevención que busca:",
     "opciones": [
-      "A. Agrupar opiniones de usuarios en categorías.",
-      "B. Analizar de forma inductiva cómo los modos de fallo de un componente pueden afectar al sistema.",
-      "C. Representar la distribución estadística de los defectos observados.",
-      "D. Comparar el rendimiento de la organización con el de otras empresas."
+      "A. Agrupar las opiniones de los usuarios en categorías según afinidad.",
+      "B. Analizar cómo los modos de fallo de un componente pueden afectar al sistema.",
+      "C. Representar la distribución estadística de los defectos observados en producción.",
+      "D. Comparar el rendimiento de la organización con el de empresas referentes."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T2-18-Pregunta: Una organización compara su proceso de atención de incidencias con el de otra empresa que obtiene mejores resultados. Tras identificar las diferencias, fija metas y un plan para incorporar las prácticas útiles. ¿En qué fase del benchmarking está?",
+    "cuestion": "CalSisSw-T2-18-Pregunta: Una organización compara su proceso de atención de incidencias con el de otra empresa con mejores resultados. Tras identificar las diferencias, fija metas y un plan para incorporar las prácticas útiles. ¿En qué fase del benchmarking se encuentra?",
     "opciones": [
-      "A. Recopilar datos.",
-      "B. Analizar.",
-      "C. Adaptar.",
-      "D. Planificar."
+      "A. Recopilación de datos.",
+      "B. Análisis.",
+      "C. Adaptación.",
+      "D. Planificación."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T2-19-Pregunta: ¿Cuáles son las 4 fases principales del proceso de Benchmarking?",
+    "cuestion": "CalSisSw-T2-19-Pregunta: ¿Cuáles son las cuatro fases principales del proceso de benchmarking?",
     "opciones": [
       "A. Planificar, diseñar, verificar y certificar.",
       "B. Identificar, priorizar, ejecutar y cerrar.",
@@ -443,284 +443,284 @@
     "cuestion": "CalSisSw-T2-20-Pregunta: Una empresa quiere medir la satisfacción de sus usuarios tras una nueva versión. Antes de enviar el cuestionario, ¿qué actuación es metodológicamente más adecuada?",
     "opciones": [
       "A. Definir objetivos, diseñar el cuestionario y validar que las preguntas se entienden.",
-      "B. Recoger respuestas y decidir después qué información era necesaria.",
-      "C. Redactar preguntas abiertas sin definir qué se pretende medir.",
-      "D. Incluir únicamente preguntas que confirmen la opinión del equipo."
+      "B. Enviar el cuestionario cuanto antes y analizar después qué información falta.",
+      "C. Redactar preguntas abiertas y decidir luego qué se pretendía medir.",
+      "D. Usar solo preguntas de respuesta cerrada, sin fijar antes los objetivos."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T3-07-Pregunta: Dentro de la familia de normas ISO 9000, ¿cuál es la ÚNICA norma que contiene requisitos exigibles y es certificable?",
+    "cuestion": "CalSisSw-T3-07-Pregunta: Dentro de la familia ISO 9000, ¿qué norma contiene requisitos certificables de un sistema de gestión de la calidad?",
     "opciones": [
-      "A. ISO 9004, orientación para el éxito sostenido.",
-      "B. ISO 9001, requisitos certificables del sistema de gestión de calidad.",
-      "C. ISO 9000, fundamentos y vocabulario.",
-      "D. Modelo EFQM, marco de excelencia organizativa."
+      "A. ISO 9004: orientación para el éxito sostenido de la organización.",
+      "B. ISO 9001: requisitos del sistema de gestión de la calidad.",
+      "C. ISO 9000: fundamentos, principios y vocabulario de la gestión.",
+      "D. ISO 19011: directrices para auditar sistemas de gestión de la calidad."
     ],
     "solucion": "B"
   },
   {
     "cuestion": "CalSisSw-T3-08-Pregunta: ¿Cuál es el propósito fundamental de la norma UNE-EN ISO 9000?",
     "opciones": [
-      "A. ISO 9001: requisitos de un sistema de gestión de calidad.",
-      "B. Modelo EFQM: marco de excelencia.",
-      "C. ISO 9000: fundamentos, principios y vocabulario de gestión de calidad.",
-      "D. ISO 9004: orientación para el éxito sostenido."
+      "A. Establecer los requisitos auditables de un sistema de gestión de la calidad.",
+      "B. Ofrecer un marco de excelencia para evaluar la organización.",
+      "C. Presentar los fundamentos, principios y vocabulario de la gestión de la calidad.",
+      "D. Orientar a la organización hacia el éxito sostenido y la mejora del desempeño."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T3-09-Pregunta: La norma UNE-EN ISO 9004 se enfoca principalmente en:",
+    "cuestion": "CalSisSw-T3-09-Pregunta: La norma UNE-EN ISO 9004 se centra principalmente en:",
     "opciones": [
-      "A. Modelo EFQM: marco de excelencia organizativa.",
-      "B. ISO 9001: requisitos certificables de un sistema de gestión de calidad.",
-      "C. ISO 9000: fundamentos y vocabulario.",
-      "D. ISO 9004: orientación para el éxito sostenido y la mejora del desempeño."
+      "A. Un modelo de excelencia organizativa basado en nueve criterios.",
+      "B. Requisitos certificables de un sistema de gestión de la calidad.",
+      "C. Los fundamentos y el vocabulario comunes de la gestión de la calidad.",
+      "D. La orientación al éxito sostenido y a la mejora del desempeño global."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T3-10-Pregunta: Una dirección rechaza decidir qué herramienta de pruebas comprar basándose solo en preferencias personales y solicita resultados de pruebas piloto, costes y datos de defectos. ¿Qué principio de ISO 9000 aplica?",
+    "cuestion": "CalSisSw-T3-10-Pregunta: Una dirección se niega a elegir qué herramienta de pruebas comprar basándose solo en preferencias personales y pide resultados de pruebas piloto, costes y datos de defectos. ¿Qué principio de ISO 9000 se aplica?",
     "opciones": [
-      "A. Toma de decisiones basada en la evidencia.",
-      "B. Gestión de las relaciones.",
-      "C. Enfoque al cliente.",
-      "D. Liderazgo."
+      "A. Toma de decisiones basada en la evidencia y el análisis de datos.",
+      "B. Gestión de las relaciones con las partes interesadas.",
+      "C. Enfoque al cliente y comprensión de sus necesidades actuales.",
+      "D. Liderazgo que asigna responsabilidades y elimina obstáculos."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T3-11-Pregunta: En una empresa certificada con ISO 9001, se está revisando el apartado de Operación. ¿Qué conjunto de actividades encaja en ese apartado?",
+    "cuestion": "CalSisSw-T3-11-Pregunta: En una empresa certificada con ISO 9001 se revisa el apartado de Operación. ¿Qué conjunto de actividades encaja en ese apartado?",
     "opciones": [
-      "A. Auditorías internas, revisión por la dirección y mejora.",
-      "B. Planificación y control operacional, diseño y desarrollo, y control de los procesos/productos suministrados externamente.",
-      "C. Evaluación del desempeño y acciones correctivas exclusivamente.",
-      "D. Definición de la política, contexto y alcance del sistema."
+      "A. Auditorías internas, revisión por la dirección y mejora continua del sistema.",
+      "B. Planificación y control operacional, diseño y desarrollo, y control de suministros externos.",
+      "C. Evaluación del desempeño, seguimiento de indicadores y acciones correctivas de calidad.",
+      "D. Definición de la política de calidad, del contexto y del alcance del sistema de gestión."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T3-12-Pregunta: Una organización quiere reducir defectos en un proceso de pruebas. Primero delimita el problema, después cuantifica su situación actual, analiza causas, implanta cambios y establece controles para mantenerlos. ¿Qué metodología está siguiendo?",
+    "cuestion": "CalSisSw-T3-12-Pregunta: Una organización quiere reducir defectos en un proceso de pruebas. Primero delimita el problema, después cuantifica la situación actual, analiza causas, implanta cambios y establece controles para mantenerlos. ¿Qué metodología sigue?",
     "opciones": [
-      "A. GQM.",
-      "B. PDCA.",
-      "C. DMAIC de Six Sigma.",
-      "D. IDEAL."
+      "A. GQM, con objetivos, preguntas y métricas.",
+      "B. PDCA, con planificar, hacer, verificar y actuar.",
+      "C. DMAIC, con definir, medir, analizar, mejorar y controlar.",
+      "D. IDEAL, con iniciar, diagnosticar, establecer, actuar y aprender."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T4-02-Pregunta: En la taxonomía de proyectos fracasados de software, el proyecto 'de padre desconocido' se caracteriza por:",
+    "cuestion": "CalSisSw-T4-02-Pregunta: En la taxonomía de proyectos fracasados de software, el proyecto «de padre desconocido» se caracteriza por:",
     "opciones": [
-      "A. Intentar acumular el mayor número de tecnologías posibles sin verificar su compatibilidad e integración.",
-      "B. Pretender abarcar más de lo que puede asumir y no finalizarse nunca.",
-      "C. Absorbe y consume recursos financieros de forma continua sin llegar a culminar jamás.",
-      "D. Carecer de un jefe o liderazgo claramente definido."
+      "A. Intentar acumular el mayor número de tecnologías posibles sin verificar su compatibilidad.",
+      "B. Pretender abarcar más de lo que puede asumir y no llegar a finalizarse nunca.",
+      "C. Consumir recursos financieros de forma continua sin llegar a culminar jamás.",
+      "D. Carecer de un jefe o de un liderazgo claramente definido."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T4-03-Pregunta: El proyecto fracasado denominado 'gaudiniano' sufre de:",
+    "cuestion": "CalSisSw-T4-03-Pregunta: El proyecto «gaudiniano» sufre de:",
     "opciones": [
-      "A. Pretender abarcar más de lo que puede asumir y no finalizarse nunca.",
-      "B. Consiste en generar un exceso de burocracia y supervisión que hace perder la operatividad.",
-      "C. Intentar acumular el mayor número de tecnologías posibles sin verificar su compatibilidad e integración.",
-      "D. Tras el fracaso de un proyecto, se crea uno nuevo para sustituirlo pero que acaba cometiendo los mismos errores y fallando de igual manera."
+      "A. Un exceso de burocracia y supervisión que hace perder la operatividad.",
+      "B. Pretender abarcar más de lo que puede asumir y no finalizarse nunca.",
+      "C. Acumular el mayor número de tecnologías sin verificar su compatibilidad.",
+      "D. Querer avanzar demasiado rápido, saltándose fases fundamentales."
     ],
-    "solucion": "A"
+    "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T4-04-Pregunta: En las taxonomías de proyectos fracasados, el proyecto 'zoológico' destaca por:",
+    "cuestion": "CalSisSw-T4-04-Pregunta: En las taxonomías de proyectos fracasados, el proyecto «zoológico» destaca por:",
     "opciones": [
-      "A. Absorbe y consume recursos financieros de forma continua sin llegar a culminar jamás.",
-      "B. Intentar acumular el mayor número de tecnologías posibles sin verificar su compatibilidad e integración.",
-      "C. Carecer de un jefe o liderazgo claramente definido.",
+      "A. Consumir recursos financieros de forma continua sin llegar a culminar jamás.",
+      "B. Acumular el mayor número de tecnologías posibles sin verificar su compatibilidad.",
+      "C. Carecer de un jefe o liderazgo claramente definido en el proyecto.",
       "D. Pretender abarcar más de lo que puede asumir y no finalizarse nunca."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T4-05-Pregunta: Tras fracasar un proyecto, la empresa inicia otro para sustituirlo, pero reutiliza sin analizar las mismas decisiones, supuestos y errores que provocaron el primer fracaso. ¿Qué tipo de proyecto describe la taxonomía?",
+    "cuestion": "CalSisSw-T4-05-Pregunta: Tras fracasar un proyecto, la empresa inicia otro para sustituirlo, pero reutiliza sin analizar las mismas decisiones, supuestos y errores que causaron el primer fracaso. ¿Qué tipo de proyecto describe la taxonomía?",
     "opciones": [
-      "A. El proyecto gran hermano.",
-      "B. El proyecto zoológico.",
-      "C. El hermano más listo.",
-      "D. El proyecto gaudiniano."
+      "A. El proyecto «gran hermano», con exceso de burocracia y supervisión.",
+      "B. El proyecto «zoológico», que acumula tecnologías sin control.",
+      "C. El proyecto «hermano más listo», que repite decisiones y errores previos.",
+      "D. El proyecto «gaudiniano», que crece sin cerrar ninguna versión."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T4-06-Pregunta: En la taxonomía de proyectos fracasados, el proyecto de 'agujero negro' se define como aquel que:",
+    "cuestion": "CalSisSw-T4-06-Pregunta: En la taxonomía de proyectos fracasados, el proyecto de «agujero negro» se define como aquel que:",
     "opciones": [
-      "A. Consiste en querer avanzar demasiado rápido saltándose fases fundamentales (querer correr antes de andar).",
-      "B. Consiste en comenzar con gran entusiasmo y visibilidad pero terminar cayendo en el olvido.",
-      "C. Consiste en generar un exceso de burocracia y supervisión que hace perder la operatividad.",
-      "D. Absorbe y consume recursos financieros de forma continua sin llegar a culminar jamás."
+      "A. Quiere avanzar demasiado rápido, saltándose fases fundamentales.",
+      "B. Empieza con gran entusiasmo y visibilidad, pero acaba cayendo en el olvido.",
+      "C. Genera tanta burocracia y supervisión que pierde operatividad.",
+      "D. Absorbe recursos financieros de forma continua sin llegar a culminar jamás."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T4-07-Pregunta: En Gestión del Conocimiento (KM), el conocimiento que reside en la mente de las personas, basado en la experiencia y difícil de articular o escribir, se llama:",
+    "cuestion": "CalSisSw-T4-07-Pregunta: ¿Cómo se denomina el conocimiento que una persona posee por su trayectoria y que resulta difícil de transmitir por escrito?",
     "opciones": [
-      "A. Conocimiento tácito: reside en la experiencia personal y es difícil de formalizar.",
-      "B. Conocimiento normativo: procede de estándares y procedimientos oficiales.",
-      "C. Conocimiento archivado: se conserva exclusivamente en bases de datos.",
-      "D. Conocimiento explícito: está codificado y documentado."
+      "A. Conocimiento tácito: forma parte de la experiencia personal, sin codificar.",
+      "B. Conocimiento normativo: se deriva de estándares y procedimientos oficiales.",
+      "C. Conocimiento archivado: se conserva en bases de datos y registros.",
+      "D. Conocimiento explícito: está codificado en documentos y manuales."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T4-08-Pregunta: El conocimiento que está articulado, codificado y registrado en documentos, manuales o bases de datos se denomina:",
+    "cuestion": "CalSisSw-T4-08-Pregunta: ¿Qué tipo de conocimiento puede consultarse en manuales o bases de datos sin depender de quien lo generó?",
     "opciones": [
-      "A. Conocimiento intuitivo: no puede expresarse mediante símbolos.",
-      "B. Conocimiento explícito: está codificado y puede almacenarse en documentos o bases de datos.",
-      "C. Conocimiento informal: solo se transmite oralmente.",
-      "D. Conocimiento tácito: reside en la experiencia individual."
+      "A. Conocimiento intuitivo: no puede expresarse mediante símbolos ni palabras.",
+      "B. Conocimiento explícito: está codificado y almacenado en documentos o bases de datos.",
+      "C. Conocimiento informal: se transmite solo de forma oral entre compañeros.",
+      "D. Conocimiento tácito: reside en la experiencia individual de cada persona."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T4-09-Pregunta: El método 'Design Rationale' en la Gestión del Conocimiento se utiliza para:",
+    "cuestion": "CalSisSw-T4-09-Pregunta: El método «Design Rationale» de la gestión del conocimiento se utiliza para:",
     "opciones": [
-      "A. Un método para medir la calidad del producto durante su uso.",
-      "B. Un proceso para empaquetar experiencias de proyectos en una base corporativa.",
-      "C. Un método para registrar las decisiones de diseño y las razones que las justifican.",
-      "D. Una técnica para almacenar y reutilizar métricas de rendimiento."
+      "A. Medir la calidad del producto durante su uso por parte de los clientes.",
+      "B. Empaquetar las experiencias de proyectos en una base corporativa común.",
+      "C. Registrar las decisiones de diseño y las razones que las justifican.",
+      "D. Almacenar y reutilizar métricas de rendimiento de los distintos equipos."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T4-10-Pregunta: El Paradigma de Mejora de la Calidad (QIP - Quality Improvement Paradigm) y la Factoría de Experiencia fueron formulados por:",
+    "cuestion": "CalSisSw-T4-10-Pregunta: El Paradigma de Mejora de la Calidad (QIP) y la Factoría de Experiencia fueron formulados por:",
     "opciones": [
-      "A. Separa el desarrollo de proyectos de la recopilación, análisis y empaquetamiento de experiencias para su posterior reutilización.",
-      "B. Conocimiento Tácito.",
-      "C. Consiste en querer avanzar demasiado rápido saltándose fases fundamentales (querer correr antes de andar).",
+      "A. Boehm y Turner (2003).",
+      "B. Nonaka y Takeuchi (1995).",
+      "C. Chidamber y Kemerer (1994).",
       "D. Basili y Caldiera (1995)."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T4-11-Pregunta: La 'Factoría de Experiencia' es una infraestructura organizativa cuya misión principal es:",
+    "cuestion": "CalSisSw-T4-11-Pregunta: La Factoría de Experiencia es una infraestructura organizativa cuya misión principal es:",
     "opciones": [
-      "A. Separar el trabajo diario de los proyectos del análisis, empaquetado y almacenamiento de experiencias reutilizables.",
+      "A. Separar el trabajo diario de los proyectos del análisis y empaquetado de experiencias.",
       "B. Asignar al equipo de desarrollo todas las tareas de gestión y medición corporativa.",
-      "C. Realizar auditorías externas para certificar cada producto software.",
-      "D. Sustituir los procesos de producción por un repositorio de código fuente."
+      "C. Realizar auditorías externas para certificar cada producto software antes de su entrega.",
+      "D. Sustituir los procesos de producción por un repositorio centralizado de código fuente."
     ],
     "solucion": "A"
   },
   {
     "cuestion": "CalSisSw-T5-01-Pregunta: La familia de normas internacionales que regula la calidad del producto software (SQuaRE) corresponde a la serie:",
     "opciones": [
-      "A. Seguridad.",
-      "B. ISO/IEC 25000",
-      "C. AQC Lab (Aqclab).",
-      "D. Adecuación Funcional (Functional Suitability)."
-    ],
-    "solucion": "B"
-  },
-  {
-    "cuestion": "CalSisSw-T5-02-Pregunta: Dentro de la familia ISO 25000 (SQuaRE), la norma que especifica el Modelo de Calidad del Producto Software y Calidad en Uso es:",
-    "opciones": [
-      "A. AQC Lab (Aqclab).",
-      "B. Seguridad.",
-      "C. ISO/IEC 25010",
-      "D. Adecuación Funcional (Functional Suitability)."
-    ],
-    "solucion": "C"
-  },
-  {
-    "cuestion": "CalSisSw-T5-03-Pregunta: ¿Cuál de las siguientes NO pertenece a las características del modelo de calidad del producto de ISO/IEC 25010?",
-    "opciones": [
-      "A. Efectividad, característica del modelo de calidad en uso.",
-      "B. Ausencia de riesgo, característica del modelo de calidad en uso.",
-      "C. Cobertura de contexto, característica del modelo de calidad en uso.",
-      "D. Satisfacción, característica del modelo de calidad en uso."
-    ],
-    "solucion": "D"
-  },
-  {
-    "cuestion": "CalSisSw-T5-04-Pregunta: Según ISO/IEC 25010, la característica de 'Fiabilidad' (Reliability) incluye subcaracterísticas como:",
-    "opciones": [
-      "A. Madurez, Disponibilidad, Tolerancia a fallos y Recuperabilidad.",
-      "B. Seguridad.",
-      "C. Reconocibilidad de la adecuación, Facilidad de aprendizaje, Operabilidad, Protección contra errores de usuario, Estética de la interfaz y Accesibilidad.",
-      "D. Adecuación Funcional (Functional Suitability)."
+      "A. ISO/IEC 25000.",
+      "B. ISO/IEC 9126.",
+      "C. ISO/IEC 12207.",
+      "D. ISO/IEC 15504."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T5-05-Pregunta: La característica de 'Seguridad' (Security) en la ISO/IEC 25010 abarca subcaracterísticas fundamentales como:",
+    "cuestion": "CalSisSw-T5-02-Pregunta: Dentro de la familia ISO 25000 (SQuaRE), ¿qué norma especifica el modelo de calidad del producto software y de la calidad en uso?",
     "opciones": [
-      "A. Seguridad.",
-      "B. Confidencialidad, Integridad, No repudio, Autenticidad y Trazabilidad.",
-      "C. Reconocibilidad de la adecuación, Facilidad de aprendizaje, Operabilidad, Protección contra errores de usuario, Estética de la interfaz y Accesibilidad.",
-      "D. Adecuación Funcional (Functional Suitability)."
-    ],
-    "solucion": "B"
-  },
-  {
-    "cuestion": "CalSisSw-T5-06-Pregunta: La subcaracterística de Seguridad que garantiza que una acción o evento no pueda ser negado posteriormente por la parte que lo realizó se denomina:",
-    "opciones": [
-      "A. Seguridad.",
-      "B. Adecuación Funcional (Functional Suitability).",
-      "C. No repudio (Non-repudiation).",
-      "D. Reconocibilidad de la adecuación, Facilidad de aprendizaje, Operabilidad, Protección contra errores de usuario, Estética de la interfaz y Accesibilidad."
+      "A. ISO/IEC 25040.",
+      "B. ISO/IEC 25030.",
+      "C. ISO/IEC 25010.",
+      "D. ISO/IEC 25020."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T5-07-Pregunta: En la norma ISO/IEC 25010, la característica de 'Mantenibilidad' evalúa la efectividad y eficiencia con la que el producto puede ser modificado, e incluye subcaracterísticas como:",
+    "cuestion": "CalSisSw-T5-03-Pregunta: ¿Cuál de las siguientes NO es una característica del modelo de calidad del producto de ISO/IEC 25010?",
     "opciones": [
-      "A. Reconocibilidad de la adecuación, Facilidad de aprendizaje, Operabilidad, Protección contra errores de usuario, Estética de la interfaz y Accesibilidad.",
-      "B. Adecuación Funcional (Functional Suitability).",
-      "C. Seguridad.",
-      "D. Modularidad, Reutilización, Analizabilidad, Modificabilidad y Evaluabilidad (Testability)."
+      "A. Eficiencia de desempeño.",
+      "B. Compatibilidad.",
+      "C. Satisfacción.",
+      "D. Portabilidad."
     ],
-    "solucion": "D"
+    "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T5-08-Pregunta: La característica de 'Usabilidad' en la ISO/IEC 25010 mide el grado en que el producto es comprendido y utilizado por el usuario, e incluye:",
+    "cuestion": "CalSisSw-T5-04-Pregunta: Según ISO/IEC 25010, la característica de «fiabilidad» incluye subcaracterísticas como:",
     "opciones": [
-      "A. Reconocibilidad de la adecuación, Facilidad de aprendizaje, Operabilidad, Protección contra errores de usuario, Estética de la interfaz y Accesibilidad.",
-      "B. Madurez, Disponibilidad, Tolerancia a fallos y Recuperabilidad.",
-      "C. Modularidad, Reutilización, Analizabilidad, Modificabilidad y Evaluabilidad (Testability).",
-      "D. Coexistencia e Interoperabilidad."
+      "A. Madurez, disponibilidad, tolerancia a fallos y recuperabilidad.",
+      "B. Confidencialidad, integridad, no repudio y trazabilidad.",
+      "C. Reconocibilidad, facilidad de aprendizaje, operabilidad y accesibilidad.",
+      "D. Adecuación funcional, completitud, corrección y pertinencia."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T5-09-Pregunta: La característica de 'Compatibilidad' en ISO/IEC 25010 incluye las subcaracterísticas de:",
+    "cuestion": "CalSisSw-T5-05-Pregunta: La característica de «seguridad» en ISO/IEC 25010 abarca subcaracterísticas fundamentales como:",
     "opciones": [
-      "A. Adecuación Funcional (Functional Suitability).",
-      "B. Coexistencia e Interoperabilidad.",
-      "C. Reconocibilidad de la adecuación, Facilidad de aprendizaje, Operabilidad, Protección contra errores de usuario, Estética de la interfaz y Accesibilidad.",
-      "D. Seguridad."
+      "A. Madurez, disponibilidad, tolerancia a fallos y recuperabilidad.",
+      "B. Confidencialidad, integridad, no repudio, autenticidad y trazabilidad.",
+      "C. Reconocibilidad, facilidad de aprendizaje, operabilidad y accesibilidad.",
+      "D. Modularidad, reutilización, analizabilidad y modificabilidad."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T5-10-Pregunta: En la ISO/IEC 25010, el 'Modelo de Calidad en Uso' evalúa el impacto del software en el entorno real del usuario y comprende características como:",
+    "cuestion": "CalSisSw-T5-06-Pregunta: ¿Qué subcaracterística de seguridad garantiza que una acción o evento no pueda ser negado posteriormente por la parte que lo realizó?",
     "opciones": [
-      "A. Usabilidad.",
-      "B. La Efectividad mide la precisión y plenitud con la que los usuarios alcanzan objetivos, mientras que la Eficiencia relaciona esa precisión con los recursos gastados.",
-      "C. Efectividad, Eficiencia, Satisfacción, Ausencia de riesgo y Cobertura de contexto.",
-      "D. La Efectividad mide si el usuario logra alcanzar su objetivo con exactitud, y la Eficiencia mide la cantidad de recursos (tiempo, esfuerzo) que tuvo que invertir para lograrlo."
+      "A. Integridad.",
+      "B. Confidencialidad.",
+      "C. No repudio.",
+      "D. Autenticidad."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T5-11-Pregunta: En el Modelo de Calidad en Uso (ISO 25010), la diferencia entre 'Efectividad' y 'Eficiencia' es que:",
+    "cuestion": "CalSisSw-T5-07-Pregunta: En ISO/IEC 25010, la característica de «mantenibilidad» evalúa la efectividad y eficiencia con que el producto puede modificarse. ¿Qué subcaracterísticas incluye?",
     "opciones": [
-      "A. Efectividad, Eficiencia, Satisfacción, Ausencia de riesgo y Cobertura de contexto.",
-      "B. ISO/IEC 25010",
-      "C. Modularidad, Reutilización, Analizabilidad, Modificabilidad y Evaluabilidad (Testability).",
-      "D. La Efectividad mide la precisión y plenitud con la que los usuarios alcanzan objetivos, mientras que la Eficiencia relaciona esa precisión con los recursos gastados."
+      "A. Reconocibilidad, facilidad de aprendizaje, operabilidad y accesibilidad.",
+      "B. Adecuación funcional, completitud, corrección y pertinencia funcional.",
+      "C. Confidencialidad, integridad, no repudio, autenticidad y trazabilidad.",
+      "D. Modularidad, reutilización, analizabilidad, modificabilidad y evaluabilidad."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T5-12-Pregunta: Una empresa ha definido qué partes del producto se evaluarán, las métricas y los criterios de decisión, y ahora planifica cómo ejecutar las pruebas y mediciones. ¿En qué fase de ISO/IEC 25040 se encuentra?",
+    "cuestion": "CalSisSw-T5-08-Pregunta: La característica de «usabilidad» en ISO/IEC 25010 mide el grado en que el producto es comprendido y utilizado por el usuario. ¿Qué incluye?",
+    "opciones": [
+      "A. Madurez, disponibilidad, tolerancia a fallos y recuperabilidad del sistema.",
+      "B. Reconocibilidad, facilidad de aprendizaje, operabilidad, protección y accesibilidad.",
+      "C. Modularidad, reutilización, analizabilidad, modificabilidad y evaluabilidad.",
+      "D. Coexistencia, interoperabilidad, adaptabilidad y capacidad de instalación."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-T5-09-Pregunta: La característica de «compatibilidad» en ISO/IEC 25010 incluye las subcaracterísticas de:",
+    "opciones": [
+      "A. Adecuación funcional y pertinencia.",
+      "B. Coexistencia e interoperabilidad.",
+      "C. Confidencialidad e integridad.",
+      "D. Adaptabilidad e instalabilidad."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-T5-10-Pregunta: En ISO/IEC 25010, el modelo de calidad en uso evalúa el impacto del software en el entorno real del usuario. ¿Qué características comprende?",
+    "opciones": [
+      "A. Adecuación funcional, eficiencia de desempeño, seguridad y compatibilidad.",
+      "B. Madurez, disponibilidad, tolerancia a fallos y recuperabilidad del sistema.",
+      "C. Efectividad, eficiencia, satisfacción, ausencia de riesgo y cobertura de contexto.",
+      "D. Modularidad, reutilización, analizabilidad, modificabilidad y evaluabilidad."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-T5-11-Pregunta: En el modelo de calidad en uso (ISO 25010), ¿cuál es la diferencia entre «efectividad» y «eficiencia»?",
+    "opciones": [
+      "A. La efectividad mide la rapidez de respuesta del sistema, y la eficiencia el número de usuarios activos.",
+      "B. La efectividad mide el coste económico del desarrollo, y la eficiencia la cantidad de defectos críticos.",
+      "C. La efectividad mide si el usuario alcanza su objetivo con exactitud, y la eficiencia los recursos invertidos en ello.",
+      "D. La efectividad mide la seguridad de los datos, y la eficiencia la disponibilidad del sistema en el tiempo."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-T5-12-Pregunta: Una empresa ya ha definido los módulos a evaluar, las métricas y los criterios de decisión, y ahora planifica cómo se realizarán las mediciones y pruebas, con sus recursos y calendario. ¿En qué fase de ISO/IEC 25040 se encuentra?",
     "opciones": [
       "A. Diseñar la evaluación.",
       "B. Concluir la evaluación.",
@@ -730,87 +730,87 @@
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T5-13-Pregunta: Las 5 actividades del proceso de evaluación del producto software según ISO/IEC 25040 son, en orden:",
+    "cuestion": "CalSisSw-T5-13-Pregunta: Las cinco actividades del proceso de evaluación del producto software según ISO/IEC 25040 son, en orden:",
     "opciones": [
-      "A. Establecer requisitos, ejecutar, diseñar, concluir y certificar.",
+      "A. Diseñar la evaluación, establecer requisitos, especificar, ejecutar y concluir.",
       "B. Establecer requisitos, especificar la evaluación, diseñar la evaluación, ejecutar y concluir.",
-      "C. Definir alcance, desarrollar, probar, desplegar y mantener.",
-      "D. Planificar, medir, analizar, corregir y auditar."
+      "C. Especificar la evaluación, establecer requisitos, ejecutar, diseñar y concluir.",
+      "D. Establecer requisitos, diseñar la evaluación, especificar la evaluación, concluir y ejecutar."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T5-14-Pregunta: Un laboratorio acreditado para la evaluación de la calidad del producto software bajo la norma ISO 25000 en España es:",
+    "cuestion": "CalSisSw-T5-14-Pregunta: ¿Qué organización española es un laboratorio de evaluación de la calidad del producto software bajo la serie ISO 25000?",
     "opciones": [
-      "A. ISO/IEC 25010",
-      "B. Adecuación Funcional (Functional Suitability).",
-      "C. AQC Lab (Aqclab).",
-      "D. ISO/IEC 25040"
-    ],
-    "solucion": "C"
-  },
-  {
-    "cuestion": "CalSisSw-T6-01-Pregunta: Un proceso software se define fundamentalmente como:",
-    "opciones": [
-      "A. Una secuencia fija de fases que no puede adaptarse al proyecto.",
-      "B. El conjunto de herramientas utilizadas exclusivamente para programar.",
-      "C. La especificación de los requisitos funcionales de un producto.",
-      "D. Un conjunto estructurado de actividades, métodos, prácticas y transformaciones para desarrollar y mantener software y sus productos de trabajo."
+      "A. AENOR, entidad de normalización y certificación en España.",
+      "B. INTECO, instituto nacional de tecnologías de la comunicación.",
+      "C. ISO/IEC JTC 1, comité técnico conjunto de tecnologías de la información.",
+      "D. AQC Lab (Aqclab), laboratorio de evaluación de productos software."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T6-02-Pregunta: En el análisis de procesos software, las cuatro perspectivas clásicas descritas por Curtis et al. son:",
+    "cuestion": "CalSisSw-T6-01-Pregunta: Un proceso software se define fundamentalmente como:",
     "opciones": [
-      "A. Funcional, comportamental, organizacional e informacional.",
-      "B. Producción, gestión, soporte y mantenimiento.",
-      "C. Requisitos, diseño, implementación y pruebas.",
-      "D. Planificación, ejecución, control y mejora."
+      "A. Una secuencia fija de fases que no admite adaptaciones según el proyecto concreto.",
+      "B. El conjunto de herramientas empleadas exclusivamente para escribir código fuente.",
+      "C. La especificación de los requisitos funcionales que debe cumplir un producto concreto.",
+      "D. Un conjunto estructurado de actividades, métodos y prácticas para desarrollar software."
+    ],
+    "solucion": "D"
+  },
+  {
+    "cuestion": "CalSisSw-T6-02-Pregunta: En el análisis de procesos software, ¿cuáles son las cuatro perspectivas clásicas descritas por Curtis et al.?",
+    "opciones": [
+      "A. Funcional, comportamental, organizacional e informacional, que describen el proceso.",
+      "B. Producción, gestión, soporte y mantenimiento del producto software y su entorno.",
+      "C. Requisitos, diseño, implementación y pruebas del ciclo de vida del desarrollo.",
+      "D. Planificación, ejecución, control y mejora continua de los procesos de la organización."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T6-03-Pregunta: En la clasificación de procesos software, los 'Procesos de Producción' (o técnicos) se diferencian de los 'Procesos de Gestión' en que:",
+    "cuestion": "CalSisSw-T6-03-Pregunta: Los procesos de producción (técnicos) se diferencian de los procesos de gestión en que:",
     "opciones": [
-      "A. Los procesos de producción definen la estructura organizativa; los de gestión, los productos de trabajo.",
-      "B. Los procesos de producción construyen y mantienen el producto; los de gestión planifican y controlan los recursos.",
-      "C. Los procesos de producción se ocupan de los contratos; los de gestión, de la adquisición.",
-      "D. Ambos grupos describen únicamente actividades de codificación."
+      "A. Los de producción planifican los recursos disponibles, y los de gestión construyen el producto final.",
+      "B. Los de producción construyen y mantienen el producto; los de gestión lo planifican y controlan.",
+      "C. Los de producción se ocupan de los contratos con terceros, y los de gestión de la adquisición.",
+      "D. Ambos describen únicamente actividades de codificación, pruebas y despliegue del software."
     ],
     "solucion": "B"
   },
   {
     "cuestion": "CalSisSw-T6-04-Pregunta: SPEM 2.0 (Software Process Engineering Metamodel) es un estándar creado por el OMG cuyo propósito principal es:",
     "opciones": [
-      "A. El Method Content define 'qué' se hace (roles, tareas, productos de trabajo), mientras que Process define 'cómo y cuándo' se aplica en un ciclo de vida específico.",
-      "B. La definición de un conjunto de habilidades, competencias y responsabilidades asociadas a un individuo o equipo.",
-      "C. Proporcionar un metamodelo para definir, modelar y estructurar procesos de ingeniería del software y sus componentes.",
-      "D. Se refiere a que representa un elemento de información o artefacto producido, modificado o utilizado por una tarea (documento, código, modelo)."
+      "A. Distinguir el contenido del método (qué se hace) del proceso (cómo y cuándo se aplica).",
+      "B. Definir las habilidades y responsabilidades asociadas a un individuo o equipo.",
+      "C. Proporcionar un metamodelo para definir, modelar y estructurar procesos de ingeniería del software.",
+      "D. Representar los artefactos producidos o utilizados por una tarea, como documentos o código."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T6-05-Pregunta: En la iconografía y conceptos de SPEM 2.0, un 'Role' (Rol) representa:",
+    "cuestion": "CalSisSw-T6-05-Pregunta: En SPEM 2.0, un «Role» (rol) representa:",
     "opciones": [
-      "A. Se refiere a que representa un elemento de información o artefacto producido, modificado o utilizado por una tarea (documento, código, modelo).",
-      "B. Proporcionar un metamodelo para definir, modelar y estructurar procesos de ingeniería del software y sus componentes.",
-      "C. El Method Content define 'qué' se hace (roles, tareas, productos de trabajo), mientras que Process define 'cómo y cuándo' se aplica en un ciclo de vida específico.",
-      "D. La definición de un conjunto de habilidades, competencias y responsabilidades asociadas a un individuo o equipo."
+      "A. Un artefacto producido, modificado o utilizado por una tarea del proceso.",
+      "B. Un metamodelo para definir y estructurar los procesos de ingeniería software.",
+      "C. La distinción entre el contenido del método y el proceso que lo aplica.",
+      "D. Las habilidades, competencias y responsabilidades de un individuo o equipo."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T7-01-Pregunta: El estándar internacional ISO/IEC 12207 establece un marco de referencia común para los procesos del ciclo de vida del software, clasificándolos en 4 grandes categorías:",
+    "cuestion": "CalSisSw-T7-01-Pregunta: La norma ISO/IEC 12207 establece un marco común para los procesos del ciclo de vida del software, clasificándolos en cuatro grandes categorías. ¿Cuáles son?",
     "opciones": [
       "A. Procesos de acuerdo, organizacionales de proyecto, de gestión técnica y técnicos.",
-      "B. Procesos de requisitos, diseño, codificación y pruebas.",
-      "C. Procesos de planificación, ejecución, medición y mejora.",
+      "B. Procesos de requisitos, diseño, codificación y pruebas del producto software.",
+      "C. Procesos de planificación, ejecución, medición y mejora de la calidad.",
       "D. Procesos de gestión de negocio, de desarrollo, de mantenimiento y de soporte."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T7-02-Pregunta: En la norma ISO/IEC 12207, los 'Procesos de Acuerdo' comprenden específicamente:",
+    "cuestion": "CalSisSw-T7-02-Pregunta: En ISO/IEC 12207, los procesos de acuerdo comprenden específicamente:",
     "opciones": [
       "A. Los procesos de gestión de recursos humanos y de infraestructura.",
       "B. Los procesos de adquisición y suministro.",
@@ -820,27 +820,27 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T7-03-Pregunta: ¿A qué categoría de ISO/IEC 12207 pertenecen procesos como la Gestión del Conocimiento, Gestión de Recursos Humanos y Gestión de la Cartera de Proyectos?",
+    "cuestion": "CalSisSw-T7-03-Pregunta: ¿A qué categoría de ISO/IEC 12207 pertenecen procesos como la gestión del conocimiento, la gestión de recursos humanos y la gestión de la cartera de proyectos?",
     "opciones": [
-      "A. Procesos técnicos.",
-      "B. Procesos de acuerdo.",
-      "C. Procesos organizacionales de proyecto.",
-      "D. Procesos de gestión técnica."
+      "A. Procesos técnicos, centrados en la construcción y operación del software.",
+      "B. Procesos de acuerdo, que regulan la relación con proveedores y clientes.",
+      "C. Procesos organizacionales de proyecto, que dan soporte a la organización.",
+      "D. Procesos de gestión técnica, centrados en planificar y controlar el proyecto."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T7-04-Pregunta: En ISO/IEC 12207, los 'Procesos Técnicos' abarcan actividades como:",
+    "cuestion": "CalSisSw-T7-04-Pregunta: En ISO/IEC 12207, los procesos técnicos abarcan actividades como:",
     "opciones": [
-      "A. Adquisición y suministro.",
-      "B. Planificación, evaluación y control del proyecto.",
-      "C. Gestión de recursos humanos y de la cartera de proyectos.",
-      "D. Definición de requisitos, análisis, diseño, implementación, integración, verificación, validación, transición, operación y mantenimiento."
+      "A. Adquisición y suministro del producto entre el comprador y el proveedor externo.",
+      "B. Planificación, evaluación y control del proyecto, junto con sus riesgos y recursos.",
+      "C. Gestión de recursos humanos, de infraestructura y de la cartera de proyectos de la empresa.",
+      "D. Definición de requisitos, diseño, implementación, verificación, validación y mantenimiento."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T7-05-Pregunta: En un proyecto con riesgos técnicos importantes, el equipo desarrolla prototipos para reducir incertidumbres y revisa los riesgos antes de decidir el siguiente ciclo. ¿Qué modelo de ciclo de vida está utilizando?",
+    "cuestion": "CalSisSw-T7-05-Pregunta: En un proyecto con riesgos técnicos importantes, el equipo desarrolla prototipos para reducir incertidumbres y revisa los riesgos antes de decidir el siguiente ciclo. ¿Qué modelo de ciclo de vida utiliza?",
     "opciones": [
       "A. Modelo en espiral.",
       "B. Modelo incremental.",
@@ -850,37 +850,37 @@
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T7-06-Pregunta: El Modelo de Ciclo de Vida Incremental (Lehman, 1984) se basa en:",
+    "cuestion": "CalSisSw-T7-06-Pregunta: El modelo de ciclo de vida incremental (Lehman, 1984) se basa en:",
     "opciones": [
-      "A. La evaluación e ingeniería dirigida por el análisis explícito de riesgos en cada iteración.",
-      "B. Dividir el desarrollo en una secuencia de entregas (incrementos) parciales y funcionales del sistema.",
-      "C. Permite la entrega temprana de partes funcionales del sistema, aportando valor al cliente antes de acabar el proyecto entero.",
-      "D. Modelo en Espiral."
+      "A. La evaluación e ingeniería dirigidas por el análisis explícito de riesgos en cada iteración.",
+      "B. Dividir el desarrollo en una secuencia de entregas parciales y funcionales del sistema.",
+      "C. Un prototipado completo del sistema antes de iniciar la programación.",
+      "D. Una única entrega final tras completar todas las fases en orden."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T7-07-Pregunta: ¿Cuál es la diferencia conceptual clásica entre 'Verificación' y 'Validación'?",
+    "cuestion": "CalSisSw-T7-07-Pregunta: ¿Cuál es la diferencia conceptual clásica entre «verificación» y «validación»?",
     "opciones": [
-      "A. 30 días (o 4 semanas).",
-      "B. Permite la entrega temprana de partes funcionales del sistema, aportando valor al cliente antes de acabar el proyecto entero.",
-      "C. Verificación responde a '¿Estamos construyendo el producto correctamente?' y Validación responde a '¿Estamos construyendo el producto correcto?'.",
-      "D. La evaluación e ingeniería dirigida por el análisis explícito de riesgos en cada iteración."
+      "A. La verificación evalúa el coste del proyecto y la validación el calendario de entregas.",
+      "B. La verificación se realiza solo tras la entrega, y la validación durante todo el desarrollo.",
+      "C. Verificación: ¿construimos bien el producto? Validación: ¿construimos el producto correcto?",
+      "D. La verificación evalúa únicamente el código fuente, y la validación solo la documentación."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T7-08-Pregunta: En metodologías ágiles, el Manifiesto Ágil prioriza 'la colaboración con el cliente' sobre:",
+    "cuestion": "CalSisSw-T7-08-Pregunta: En metodologías ágiles, el Manifiesto Ágil prioriza «la colaboración con el cliente» sobre:",
     "opciones": [
-      "A. Se define como las actividades del proveedor para entregar un producto o servicio software al comprador según el contrato.",
-      "B. La respuesta ante el cambio.",
-      "C. Se define como las actividades del comprador para obtener un producto o servicio software que satisfaga sus necesidades.",
+      "A. El seguimiento de un plan.",
+      "B. La documentación exhaustiva.",
+      "C. La respuesta ante el cambio.",
       "D. La negociación contractual."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T7-09-Pregunta: Al planificar un Sprint, el equipo selecciona un subconjunto de elementos priorizados del producto y lo convierte en el trabajo que se compromete a abordar durante esa iteración. ¿De qué artefacto procede la lista priorizada completa?",
+    "cuestion": "CalSisSw-T7-09-Pregunta: Al planificar un Sprint, el equipo selecciona un subconjunto de elementos priorizados del producto y los convierte en el trabajo que se compromete a abordar. ¿De qué artefacto procede la lista priorizada completa?",
     "opciones": [
       "A. Product Backlog.",
       "B. Burndown Chart.",
@@ -890,17 +890,17 @@
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T7-10-Pregunta: Es una indicación explícita para examen sobre Scrum recordar que:",
+    "cuestion": "CalSisSw-T7-10-Pregunta: ¿Cuál de las siguientes afirmaciones sobre Scrum es correcta?",
     "opciones": [
-      "A. Se define como maximizar el valor del producto y gestionar eficientemente el Product Backlog.",
-      "B. Scrum no es una metodología de desarrollo de software, sino un marco o metodología de GESTIÓN de proyectos.",
-      "C. 15 minutos.",
-      "D. Mostrar visualmente la cantidad de trabajo pendiente o esfuerzo restante a lo largo del tiempo dentro del Sprint."
+      "A. Es una metodología que define en detalle cada tarea técnica que debe programarse.",
+      "B. Es un marco de trabajo que organiza el trabajo en Sprints para entregar valor de forma incremental.",
+      "C. Garantiza la ausencia de defectos siempre que se respete la duración fijada para cada Sprint.",
+      "D. Sustituye la figura del cliente por un equipo de desarrollo autónomo que decide todo el producto."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T8-01-Pregunta: Una organización de software trabaja sin una gestión sistemática de proyectos; sus actividades cambian de forma irregular y los resultados dependen mucho de las personas. ¿En qué nivel del CMM clásico se encuentra?",
+    "cuestion": "CalSisSw-T8-01-Pregunta: Una organización de software no tiene una gestión sistemática de proyectos; sus actividades cambian de forma irregular y los resultados dependen mucho de las personas. ¿En qué nivel del CMM clásico se encuentra?",
     "opciones": [
       "A. Gestionado.",
       "B. Repetible.",
@@ -910,7 +910,7 @@
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T8-02-Pregunta: Una empresa ya utiliza procedimientos estables y repetibles en proyectos similares, pero todavía no dispone de procesos estandarizados e institucionalizados para toda la organización. ¿Qué nivel del CMM clásico describe mejor su situación?",
+    "cuestion": "CalSisSw-T8-02-Pregunta: Una empresa usa procedimientos estables y repetibles en proyectos similares, pero aún no dispone de procesos estandarizados e institucionalizados para toda la organización. ¿Qué nivel del CMM clásico describe mejor su situación?",
     "opciones": [
       "A. Inicial.",
       "B. Optimizado.",
@@ -930,27 +930,27 @@
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T8-04-Pregunta: El método de evaluación oficial estandarizado para auditar e identificar el nivel de madurez bajo el marco CMMI se denomina:",
+    "cuestion": "CalSisSw-T8-04-Pregunta: El método de evaluación oficial y estandarizado para auditar e identificar el nivel de madurez bajo el marco CMMI se denomina:",
     "opciones": [
-      "A. COMPETISOFT.",
+      "A. COMPETISOFT, modelo iberoamericano de mejora de procesos para PyMEs.",
       "B. SCAMPI (Standard CMMI Appraisal Method for Process Improvement).",
       "C. IDEAL (Initiating, Diagnosing, Establishing, Acting, Learning).",
-      "D. ISO/IEC 33002."
+      "D. ISO/IEC 33002, norma de requisitos para realizar evaluaciones de procesos."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T8-05-Pregunta: Las 3 fases principales de la metodología de evaluación SCAMPI son:",
+    "cuestion": "CalSisSw-T8-05-Pregunta: Las tres fases principales de la metodología de evaluación SCAMPI son:",
     "opciones": [
-      "A. Diagnóstico, formulación y mejora.",
+      "A. Diagnóstico, formulación y mejora de procesos.",
       "B. Establecimiento de objetivos, medición y control estadístico.",
-      "C. Planificación y preparación, realización de la evaluación e informe de resultados.",
+      "C. Planificación y preparación, evaluación e informe de resultados.",
       "D. Definición de procesos, evaluación de productos y certificación."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T8-06-Pregunta: Una organización inicia una mejora, realiza un diagnóstico, establece prioridades y equipos de acción, ejecuta proyectos piloto y finalmente documenta las lecciones aprendidas. ¿Qué modelo de mejora sigue?",
+    "cuestion": "CalSisSw-T8-06-Pregunta: Una organización inicia una mejora, realiza un diagnóstico, establece prioridades y equipos de acción, ejecuta proyectos piloto y documenta al final las lecciones aprendidas. ¿Qué modelo sigue?",
     "opciones": [
       "A. COMPETISOFT.",
       "B. ISO/IEC 33002.",
@@ -962,20 +962,20 @@
   {
     "cuestion": "CalSisSw-T8-07-Pregunta: Una PyME iberoamericana necesita un marco de mejora de procesos que se adapte a sus recursos y facilite avanzar hacia evaluaciones de madurez. ¿Qué modelo de los apuntes está especialmente dirigido a este público?",
     "opciones": [
-      "A. COMPETISOFT.",
-      "B. ISO/IEC 25040.",
-      "C. CMMI-DEV.",
-      "D. SCAMPI."
+      "A. COMPETISOFT, modelo de mejora de procesos adaptado a PyMEs iberoamericanas.",
+      "B. ISO/IEC 25040, norma de evaluación del producto software y sus métricas.",
+      "C. CMMI-DEV, modelo de madurez centrado en el desarrollo de productos software.",
+      "D. SCAMPI, método oficial de evaluación para auditar el nivel de madurez."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T8-08-Pregunta: Una organización va a iniciar un programa de mejora y necesita distinguir entre el modelo que define qué procesos evaluar, el que permite medirlos y el que determina la madurez. ¿Qué tres componentes contempla COMPETISOFT?",
+    "cuestion": "CalSisSw-T8-08-Pregunta: Una organización va a iniciar un programa de mejora y necesita distinguir entre el modelo que define qué procesos evaluar, el que permite medirlos y el que orienta la mejora. ¿Qué tres componentes contempla COMPETISOFT?",
     "opciones": [
-      "A. Modelo de madurez, modelo de seguridad y modelo de usabilidad.",
-      "B. Modelo de referencia de procesos, modelo de evaluación y modelo de mejora.",
-      "C. Modelo de producto, modelo de calidad en uso y modelo de medición.",
-      "D. Modelo de gestión, modelo de riesgos y modelo de pruebas."
+      "A. Modelo de referencia de procesos, modelo de evaluación y modelo de mejora.",
+      "B. Modelo de madurez, modelo de seguridad y modelo de usabilidad del producto.",
+      "C. Modelo de producto, modelo de calidad en uso y modelo de medición del software.",
+      "D. Modelo de gestión, modelo de riesgos y modelo de pruebas del proyecto."
     ],
     "solucion": "B"
   },
@@ -990,11 +990,11 @@
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T8-10-Pregunta: La serie de normas internacionales ISO/IEC 33000 es la evolución moderna de la antigua norma de evaluación de procesos conocida como:",
+    "cuestion": "CalSisSw-T8-10-Pregunta: La serie de normas ISO/IEC 33000 es la evolución moderna de la antigua norma de evaluación de procesos conocida como:",
     "opciones": [
-      "A. Entradas de la evaluación, Actividades de evaluación, Salidas de la evaluación y Participantes/Responsabilidades.",
-      "B. Largely achieved (Ampliamente alcanzado: del 50% al 85% de cumplimiento).",
-      "C. Que el proceso alcance sus resultados definidos (RPs).",
+      "A. CMM (Capability Maturity Model) clásico.",
+      "B. CMMI-DEV v1.3.",
+      "C. ISO/IEC 12207.",
       "D. ISO/IEC 15504 (SPICE)."
     ],
     "solucion": "D"
@@ -1002,55 +1002,55 @@
   {
     "cuestion": "CalSisSw-T8-11-Pregunta: En la norma ISO/IEC 33002, los cuatro elementos en los que se estructura una evaluación de procesos son:",
     "opciones": [
-      "A. Entradas de la evaluación, Actividades de evaluación, Salidas de la evaluación y Participantes/Responsabilidades.",
-      "B. Consiste en que la persona u entidad que solicita, autoriza y proporciona los recursos para la evaluación.",
-      "C. Que el proceso alcance sus resultados definidos (RPs).",
-      "D. ISO/IEC 15504 (SPICE)."
+      "A. Entradas, actividades, salidas y participantes de la evaluación.",
+      "B. Patrocinador de la evaluación, responsable de solicitarla y aportar sus recursos.",
+      "C. Resultados del proceso (RP) que deben alcanzarse para cumplir el atributo.",
+      "D. Niveles de capacidad y escalas de calificación de los atributos de proceso."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T9-01-Pregunta: El paradigma Goal Question Metric (GQM), desarrollado por Basili y Rombach, propone una estructura de medición de 3 niveles:",
+    "cuestion": "CalSisSw-T9-01-Pregunta: El paradigma Goal Question Metric (GQM), desarrollado por Basili y Rombach, propone una estructura de medición en tres niveles:",
     "opciones": [
-      "A. 1. Planificación, 2. Definición, 3. Recopilación de datos, 4. Interpretación.",
-      "B. Nivel Conceptual (Goal / Objetivo), Nivel Operativo (Question / Pregunta) y Nivel Cuantitativo (Metric / Métrica).",
-      "C. El número de caminos linealmente independientes a través del grafo de flujo de control de un programa.",
-      "D. Indica que permiten clasificar y determinar qué operaciones matemáticas y estadísticas son válidas sobre los datos recolectados."
+      "A. Planificación, definición, recopilación de datos e interpretación.",
+      "B. Nivel conceptual (goal), nivel operativo (question) y nivel cuantitativo (metric).",
+      "C. Número de caminos linealmente independientes en el grafo de control de un programa.",
+      "D. Tipos de escala que permiten clasificar qué operaciones matemáticas son válidas sobre los datos."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T9-02-Pregunta: En la plantilla de definición de metas de GQM, los 5 elementos fundamentales para caracterizar un objetivo de medición son:",
+    "cuestion": "CalSisSw-T9-02-Pregunta: En la plantilla de definición de metas de GQM, ¿cuáles son los cinco elementos para caracterizar un objetivo de medición?",
     "opciones": [
-      "A. Objetivo, indicador, métrica, herramienta y presupuesto.",
-      "B. Planificación, definición, recopilación de datos e interpretación.",
+      "A. Objetivo, indicador, métrica, herramienta y presupuesto asignado al programa.",
+      "B. Planificación, definición, recopilación de datos e interpretación de resultados.",
       "C. Objeto de estudio, propósito, enfoque de calidad, perspectiva y contexto.",
-      "D. Producto, proceso, proyecto, proveedor y cliente."
+      "D. Producto, proceso, proyecto, proveedor y cliente implicados en la medición."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T9-03-Pregunta: Las 4 fases principales para la implantación de un programa de medición basado en GQM son:",
+    "cuestion": "CalSisSw-T9-03-Pregunta: Las cuatro fases principales para implantar un programa de medición basado en GQM son:",
     "opciones": [
-      "A. Objeto de estudio, Propósito, Enfoque de calidad, Perspectiva y Contexto.",
-      "B. Indica que permiten clasificar y determinar qué operaciones matemáticas y estadísticas son válidas sobre los datos recolectados.",
-      "C. Nivel Conceptual (Goal / Objetivo), Nivel Operativo (Question / Pregunta) y Nivel Cuantitativo (Metric / Métrica).",
-      "D. 1. Planificación, 2. Definición, 3. Recopilación de datos, 4. Interpretación."
+      "A. Objeto de estudio, propósito, enfoque de calidad, perspectiva y contexto.",
+      "B. Nivel conceptual, nivel operativo y nivel cuantitativo.",
+      "C. Definir, medir, analizar, mejorar y controlar.",
+      "D. Planificación, definición, recopilación de datos e interpretación."
     ],
     "solucion": "D"
   },
   {
     "cuestion": "CalSisSw-T9-04-Pregunta: La metodología Practical Software Measurement (PSM) categoriza las necesidades de información de medición en 7 áreas clave, entre las que se incluyen:",
     "opciones": [
-      "A. Planificación y progreso, Recursos y costes, Tamaño y estabilidad del producto, Calidad del producto, Desempeño del proceso, Efectividad tecnológica y Satisfacción del cliente.",
-      "B. Indica que permiten clasificar y determinar qué operaciones matemáticas y estadísticas son válidas sobre los datos recolectados.",
-      "C. 1. Planificación, 2. Definición, 3. Recopilación de datos, 4. Interpretación.",
-      "D. Indica que un modelo de calidad específico enfocado a evaluar portales y sitios web combinando dimensiones técnicas y de usabilidad."
+      "A. Planificación y progreso, recursos y costes, tamaño del producto, calidad y satisfacción del cliente.",
+      "B. Complejidad ciclomática, falta de cohesión, acoplamiento entre objetos, herencia y número de hijos.",
+      "C. Tolerancia a fallos del hardware, consumo energético, impacto ambiental, coste de licencias y accesibilidad web.",
+      "D. Usabilidad web, carga de páginas, posicionamiento en buscadores, fiabilidad del servidor y costes de hosting."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T9-05-Pregunta: En el conjunto de métricas para programación orientada a objetos MOOSE (Chidamber y Kemerer), la métrica 'WMC' (Weighted Methods per Class) mide:",
+    "cuestion": "CalSisSw-T9-05-Pregunta: En el conjunto de métricas para programación orientada a objetos MOOSE (Chidamber y Kemerer), la métrica «WMC» (Weighted Methods per Class) mide:",
     "opciones": [
       "A. El número de métodos que pueden responder a un mensaje enviado a un objeto.",
       "B. La suma de las complejidades de los métodos de una clase.",
@@ -1060,22 +1060,22 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T9-06-Pregunta: En el conjunto de métricas MOOSE (Chidamber y Kemerer), la métrica 'DIT' (Depth of Inheritance Tree) indica:",
+    "cuestion": "CalSisSw-T9-06-Pregunta: En el conjunto MOOSE, la métrica «DIT» (Depth of Inheritance Tree) indica:",
     "opciones": [
       "A. El número de clases que heredan directamente de una clase.",
-      "B. El número de métodos definidos en una clase.",
+      "B. El número de métodos definidos en una clase y sus subclases.",
       "C. La longitud máxima del camino desde la raíz de la jerarquía hasta la clase.",
-      "D. El número de métodos que pueden responder a un mensaje."
+      "D. El número de métodos que pueden responder a un mensaje enviado a la clase."
     ],
     "solucion": "C"
   },
   {
     "cuestion": "CalSisSw-T4-12-Pregunta: La Ingeniería del Software Empírica (ESE) y la Ingeniería del Software Basada en Evidencias (EBSE) buscan:",
     "opciones": [
-      "A. Indica que estudios que recopilan, evalúan y sintetizan toda la evidencia de estudios primarios existentes sobre una pregunta de investigación.",
-      "B. Seguir e implementar modas tecnológicas o metodológicas de forma masiva e impulsiva sin disponer de evidencias empíricas sobre su eficacia real.",
-      "C. El número de caminos linealmente independientes a través de la estructura de control de un programa.",
-      "D. Tomar decisiones de desarrollo e ingeniería fundamentadas en la experimentación rigurosa, recolección de evidencias científicas y estudios primarios/secundarios."
+      "A. Reunir, evaluar y sintetizar toda la evidencia de estudios primarios sobre una pregunta de investigación.",
+      "B. Seguir modas tecnológicas de forma masiva, sin evidencias sobre su eficacia.",
+      "C. Reducir el número de métricas necesarias para medir un proyecto software.",
+      "D. Tomar decisiones de ingeniería fundamentadas en experimentación rigurosa y evidencia científica."
     ],
     "solucion": "D"
   },
@@ -1822,15 +1822,15 @@
   {
     "cuestion": "CalSisSw-T1-19-Pregunta: ¿Qué dificultad destaca Shewhart al abordar la calidad desde una perspectiva subjetiva?",
     "opciones": [
-      "A. Depende de lo que cada persona valora, por lo que resulta difícil medirla directamente.",
-      "B. Es una característica exclusivamente económica.",
-      "C. Solo puede evaluarse después de la fabricación.",
-      "D. Depende únicamente del número de defectos."
+      "A. Depende de lo que valora cada persona, por lo que es difícil medirla directamente.",
+      "B. Es una característica exclusivamente económica, que no guarda relación con el producto.",
+      "C. Solo puede evaluarse una vez que el producto ya ha sido fabricado y entregado.",
+      "D. Depende únicamente del número de defectos encontrados durante las pruebas de aceptación."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T1-20-Pregunta: Un equipo quiere convertir una necesidad subjetiva como «que la aplicación sea fácil de usar» en criterios que pueda comprobar. ¿Qué enfoque sigue la propuesta de Shewhart?",
+    "cuestion": "CalSisSw-T1-20-Pregunta: Un equipo quiere convertir una necesidad subjetiva, como «que la aplicación sea fácil de usar», en criterios que pueda comprobar. ¿Qué enfoque propone Shewhart?",
     "opciones": [
       "A. Considerar que la calidad solo puede medirse después de la entrega.",
       "B. Traducir la necesidad en características observables y medibles.",
@@ -1843,18 +1843,18 @@
     "cuestion": "CalSisSw-T1-21-Pregunta: ¿Qué relación establece Deming entre la calidad y el trabajo de los empleados?",
     "opciones": [
       "A. La calidad depende exclusivamente de la inspección final.",
-      "B. La calidad se consigue eliminando la participación de los trabajadores.",
+      "B. La calidad se consigue reduciendo la participación de los trabajadores.",
       "C. La calidad permite que los trabajadores se sientan orgullosos de su trabajo.",
-      "D. La calidad consiste en cumplir el presupuesto aunque no se satisfagan los requisitos."
+      "D. La calidad consiste en cumplir el presupuesto, aunque no se satisfagan los requisitos."
     ],
     "solucion": "C"
   },
   {
     "cuestion": "CalSisSw-T1-22-Pregunta: ¿Qué alcance tiene la definición de calidad de Feigenbaum?",
     "opciones": [
-      "A. Se centra únicamente en la percepción estética del usuario.",
-      "B. Considera exclusivamente el cumplimiento de requisitos legales.",
-      "C. Se limita a la ausencia de defectos de fabricación.",
+      "A. Se centra únicamente en la percepción estética que tiene el usuario del producto.",
+      "B. Considera exclusivamente el cumplimiento de los requisitos legales y normativos.",
+      "C. Se limita a la ausencia de defectos en el proceso de fabricación del producto.",
       "D. Integra características de marketing, ingeniería, fabricación y mantenimiento."
     ],
     "solucion": "D"
@@ -1872,15 +1872,15 @@
   {
     "cuestion": "CalSisSw-T1-24-Pregunta: Según Taguchi, ¿qué indica una mayor calidad desde el punto de vista de la sociedad?",
     "opciones": [
-      "A. Que el coste de fabricación es el más bajo posible.",
-      "B. Que el producto causa una menor pérdida a la sociedad tras su entrega.",
-      "C. Que el producto tiene más funcionalidades, aunque no se utilicen.",
-      "D. Que el producto cumple únicamente las especificaciones internas."
+      "A. Que el coste de fabricación sea el más bajo posible.",
+      "B. Que el producto cause una menor pérdida a la sociedad tras su entrega.",
+      "C. Que el producto tenga más funcionalidades, aunque no se utilicen.",
+      "D. Que el producto cumpla únicamente las especificaciones internas."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T1-25-Pregunta: ¿Qué tienen en común las definiciones de calidad de EOQ e ISO 9000?",
+    "cuestion": "CalSisSw-T1-25-Pregunta: ¿Qué tienen en común las definiciones de calidad de la EOQ y de ISO 9000?",
     "opciones": [
       "A. Consideran que la calidad solo puede medirse mediante costes.",
       "B. Se centran exclusivamente en la satisfacción de los empleados.",
@@ -1900,22 +1900,22 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T1-27-Pregunta: Una empresa desarrolla un sistema con un presupuesto y una tecnología limitados. Al evaluar su calidad, ¿qué significa tener en cuenta que está sujeta a restricciones?",
+    "cuestion": "CalSisSw-T1-27-Pregunta: Una empresa desarrolla un sistema con presupuesto y tecnología limitados. Al evaluar su calidad, ¿qué implica tener en cuenta esas restricciones?",
     "opciones": [
       "A. Que la calidad debe valorarse considerando límites técnicos, económicos y de contexto.",
-      "B. Que la calidad deja de ser multidimensional.",
-      "C. Que cualquier restricción justifica incumplir los requisitos.",
-      "D. Que solo se deben evaluar las funciones solicitadas por el cliente."
+      "B. Que la calidad deja de ser un concepto multidimensional a efectos de evaluación.",
+      "C. Que cualquier restricción justifica incumplir los requisitos acordados con el cliente.",
+      "D. Que solo deben evaluarse las funciones que el cliente ha solicitado expresamente."
     ],
     "solucion": "A"
   },
   {
     "cuestion": "CalSisSw-T1-28-Pregunta: ¿Qué significa que la calidad sea multidimensional?",
     "opciones": [
-      "A. Que se limita a la calidad interna del código.",
+      "A. Que se limita a la calidad interna del código fuente y de su arquitectura.",
       "B. Que comprende distintas dimensiones, como funcionalidad, oportunidad y coste.",
-      "C. Que solo se puede representar con una única métrica.",
-      "D. Que todas sus dimensiones son independientes entre sí."
+      "C. Que solo puede representarse de forma adecuada con una única métrica global.",
+      "D. Que todas sus dimensiones son independientes entre sí y no se influyen."
     ],
     "solucion": "B"
   },
@@ -1923,8 +1923,8 @@
     "cuestion": "CalSisSw-T1-29-Pregunta: En las vistas de Garvin, ¿qué caracteriza a la perspectiva trascendental?",
     "opciones": [
       "A. La reduce a la relación entre precio y prestaciones.",
-      "B. La define según el propósito concreto del usuario.",
-      "C. Entiende la calidad como excelencia innata o reconocible.",
+      "B. La define según el propósito concreto que tiene el usuario.",
+      "C. La entiende como una excelencia innata o reconocible.",
       "D. La mide exclusivamente mediante requisitos de fabricación."
     ],
     "solucion": "C"
@@ -1934,13 +1934,13 @@
     "opciones": [
       "A. La perspectiva basada en el producto.",
       "B. La perspectiva trascendental.",
-      "C. La perspectiva basada en la fabricación.",
+      "C. La perspectiva basada en el valor.",
       "D. La perspectiva basada en el usuario."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T1-31-Pregunta: Durante una auditoría, se comprueba si el software cumple exactamente las especificaciones técnicas aprobadas, aunque el cliente considere que no son las más útiles. ¿Qué perspectiva de calidad está aplicando la organización?",
+    "cuestion": "CalSisSw-T1-31-Pregunta: Durante una auditoría se comprueba si el software cumple exactamente las especificaciones técnicas aprobadas, aunque el cliente considere que no son las más útiles. ¿Qué perspectiva de calidad aplica la organización?",
     "opciones": [
       "A. La perspectiva basada en el fabricante.",
       "B. La perspectiva trascendental.",
@@ -1955,7 +1955,7 @@
       "A. Ambas representan exactamente el mismo concepto.",
       "B. La programada se especifica; la realizada es la que finalmente se implementa.",
       "C. La programada es la que percibe el usuario; la realizada es la certificada.",
-      "D. La programada se mide tras la entrega; la realizada antes del diseño."
+      "D. La programada se mide tras la entrega; la realizada se define antes del diseño."
     ],
     "solucion": "B"
   },
@@ -1974,20 +1974,20 @@
     "opciones": [
       "A. La calidad que se recoge en los documentos internos de diseño.",
       "B. La calidad que determina exclusivamente el proveedor.",
-      "C. La calidad que el equipo ha conseguido implementar.",
+      "C. La calidad que el equipo ha conseguido implementar en el producto.",
       "D. La calidad que necesita y espera el usuario."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T1-35-Pregunta: Tras detectar que varios proyectos repiten los mismos defectos, la dirección decide revisar periódicamente los procesos y aplicar cambios a partir de los resultados. ¿Qué principio está poniendo en práctica?",
+    "cuestion": "CalSisSw-T1-35-Pregunta: Tras detectar que varios proyectos repiten los mismos defectos, la dirección decide revisar periódicamente los procesos y aplicar cambios a partir de los resultados. ¿Qué principio pone en práctica?",
     "opciones": [
-      "A. La mejora continua.",
-      "B. La conformidad documental.",
-      "C. La inspección final del producto.",
-      "D. La calidad trascendental."
+      "A. La conformidad documental de cada proyecto con las normas.",
+      "B. La inspección final del producto antes de su entrega.",
+      "C. La mejora continua de los procesos a partir de los resultados.",
+      "D. La calidad trascendental, basada en la excelencia innata."
     ],
-    "solucion": "A"
+    "solucion": "C"
   },
   {
     "cuestion": "CalSisSw-T1-36-Pregunta: ¿Qué relación plantea la visión de Taguchi entre variabilidad y calidad?",
@@ -2000,7 +2000,7 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T2-21-Pregunta: Durante una revisión, el equipo necesita mostrar las etapas desde que un usuario comunica un defecto hasta que se cierra la incidencia, incluyendo decisiones y posibles caminos. ¿Qué herramienta debe utilizar?",
+    "cuestion": "CalSisSw-T2-21-Pregunta: Durante una revisión, el equipo necesita mostrar las etapas desde que un usuario comunica un defecto hasta que se cierra la incidencia, con sus decisiones y caminos posibles. ¿Qué herramienta debe usar?",
     "opciones": [
       "A. Diagrama de dispersión.",
       "B. Diagrama de concentración.",
@@ -2012,25 +2012,25 @@
   {
     "cuestion": "CalSisSw-T2-22-Pregunta: En un proyecto se detecta que las entregas llegan tarde. El equipo quiere organizar las posibles causas en categorías como personas, métodos, herramientas y entorno. ¿Qué debe construir?",
     "opciones": [
-      "A. Una hoja de chequeo.",
-      "B. Un diagrama de Pareto.",
-      "C. Un histograma.",
+      "A. Una hoja de chequeo de incidencias.",
+      "B. Un diagrama de Pareto de incidencias.",
+      "C. Un histograma de tiempos de entrega.",
       "D. Un diagrama causa-efecto de Ishikawa."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T2-23-Pregunta: Al elaborar un diagrama causa-efecto, ¿qué debería hacer primero el equipo antes de desglosar las causas?",
+    "cuestion": "CalSisSw-T2-23-Pregunta: Al elaborar un diagrama causa-efecto, ¿qué debe hacer primero el equipo antes de desglosar las causas?",
     "opciones": [
       "A. Definir con precisión el efecto o problema que se quiere analizar.",
-      "B. Asignar una puntuación a cada solución.",
-      "C. Ordenar las causas por frecuencia en un histograma.",
-      "D. Calcular los límites de control del proceso."
+      "B. Asignar una puntuación a cada posible solución propuesta por el equipo.",
+      "C. Ordenar las causas por frecuencia de aparición en un histograma.",
+      "D. Calcular los límites de control estadístico del proceso analizado."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T2-24-Pregunta: Un equipo registra 100 incidencias y observa que 3 categorías concentran la mayoría. Quiere priorizar visualmente esas categorías antes de abordar las restantes. ¿Qué herramienta resulta más adecuada?",
+    "cuestion": "CalSisSw-T2-24-Pregunta: Un equipo registra 100 incidencias y observa que tres categorías concentran la mayoría. Quiere priorizar visualmente esas categorías antes de abordar las restantes. ¿Qué herramienta es más adecuada?",
     "opciones": [
       "A. Diagrama de árbol.",
       "B. Diagrama de Pareto.",
@@ -2040,7 +2040,7 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T2-25-Pregunta: Durante dos semanas, los técnicos anotan cada vez que aparece un tipo concreto de defecto, utilizando las mismas categorías y criterios. ¿Qué instrumento están utilizando?",
+    "cuestion": "CalSisSw-T2-25-Pregunta: Durante dos semanas, los técnicos anotan cada vez que aparece un tipo concreto de defecto, usando las mismas categorías y criterios. ¿Qué instrumento utilizan?",
     "opciones": [
       "A. Un mapa conceptual.",
       "B. Un diagrama de árbol.",
@@ -2054,27 +2054,27 @@
     "opciones": [
       "A. La solución final y el presupuesto de implantación.",
       "B. Los límites de control estadístico de todos los procesos.",
-      "C. El orden de prioridad de las causas sin medirlas.",
+      "C. El orden de prioridad de las causas, sin medirlas.",
       "D. El problema, los datos necesarios y el plan de recogida."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T2-27-Pregunta: Un proceso de compilación presenta variaciones diarias. El responsable registra una medida periódica y quiere distinguir variaciones normales de señales de que el proceso ha cambiado. ¿Qué herramienta debe consultar?",
+    "cuestion": "CalSisSw-T2-27-Pregunta: Un proceso de compilación presenta variaciones diarias. El responsable registra una medida periódica y quiere distinguir las variaciones normales de las señales de que el proceso ha cambiado. ¿Qué herramienta debe consultar?",
     "opciones": [
-      "A. Un gráfico de control.",
-      "B. Un diagrama de afinidad.",
-      "C. Un diagrama de árbol.",
-      "D. Un histograma."
+      "A. Gráfico de control.",
+      "B. Diagrama de afinidad.",
+      "C. Diagrama de árbol.",
+      "D. Histograma."
     ],
     "solucion": "A"
   },
   {
     "cuestion": "CalSisSw-T2-28-Pregunta: ¿Qué elementos deben establecerse para interpretar un gráfico de control?",
     "opciones": [
-      "A. Las categorías de agrupación de tarjetas.",
+      "A. Las categorías de agrupación de las tarjetas.",
       "B. Los límites superior e inferior de control.",
-      "C. Los pesos de cada criterio de decisión.",
+      "C. Los pesos asignados a cada criterio de decisión.",
       "D. Los objetivos estratégicos y tácticos."
     ],
     "solucion": "B"
@@ -2090,9 +2090,9 @@
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T2-30-Pregunta: Al analizar los tiempos de respuesta de un servicio, el histograma muestra que no aparecen observaciones por encima de cierto umbral, aunque el proceso debería admitirlas. ¿Qué patrón podría estar observándose?",
+    "cuestion": "CalSisSw-T2-30-Pregunta: Al analizar los tiempos de respuesta de un servicio, el histograma no muestra observaciones por encima de cierto umbral, aunque el proceso debería admitirlas. ¿Qué patrón podría estar observándose?",
     "opciones": [
-      "A. Una correlación positiva.",
+      "A. Una correlación positiva entre variables.",
       "B. Un proceso necesariamente estable.",
       "C. Una relación causa-efecto demostrada.",
       "D. Una distribución truncada."
@@ -2100,27 +2100,27 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T2-31-Pregunta: Un equipo sospecha que cuanto mayor es el número de cambios urgentes, mayor es el número de defectos. ¿Qué herramienta permite explorar gráficamente si existe relación entre ambas variables?",
+    "cuestion": "CalSisSw-T2-31-Pregunta: Un equipo sospecha que cuantos más cambios urgentes hay, más defectos aparecen. ¿Qué herramienta permite explorar gráficamente si existe relación entre ambas variables?",
     "opciones": [
-      "A. Diagrama de dispersión.",
-      "B. Hoja de chequeo.",
-      "C. Diagrama de Pareto.",
-      "D. Diagrama de árbol."
+      "A. Diagrama de dispersión entre las dos variables.",
+      "B. Hoja de chequeo para registrar incidencias del equipo.",
+      "C. Diagrama de Pareto para ordenar las categorías de defectos.",
+      "D. Diagrama de árbol para descomponer las causas posibles."
     ],
     "solucion": "A"
   },
   {
     "cuestion": "CalSisSw-T2-32-Pregunta: Tras analizar un lote de dispositivos, el equipo quiere marcar sobre un esquema del producto las zonas donde aparecen con mayor frecuencia los defectos físicos. ¿Qué herramienta corresponde?",
     "opciones": [
-      "A. Diagrama de relaciones.",
-      "B. Diagrama de concentración.",
-      "C. Diagrama de afinidad.",
-      "D. Gráfico de control."
+      "A. Diagrama de relaciones entre causas y efectos del problema.",
+      "B. Diagrama de concentración sobre el esquema del producto.",
+      "C. Diagrama de afinidad para agrupar las observaciones del lote.",
+      "D. Gráfico de control para vigilar la variación del proceso."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T2-33-Pregunta: En una sesión de requisitos aparecen 40 necesidades de usuarios expresadas en notas adhesivas. El equipo necesita agruparlas por afinidad temática sin imponer categorías de antemano. ¿Qué herramienta debe aplicar?",
+    "cuestion": "CalSisSw-T2-33-Pregunta: En una sesión de requisitos aparecen 40 necesidades de usuarios en notas adhesivas. El equipo necesita agruparlas por afinidad temática sin imponer categorías de antemano. ¿Qué herramienta debe aplicar?",
     "opciones": [
       "A. Gráfico de control.",
       "B. Diagrama de matriz.",
@@ -2130,7 +2130,7 @@
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T2-34-Pregunta: Una empresa quiere relacionar las necesidades de los clientes con las características técnicas del producto y visualizar qué elementos están conectados. ¿Qué herramienta permite representar esos cruces?",
+    "cuestion": "CalSisSw-T2-34-Pregunta: Una empresa quiere relacionar las necesidades de los clientes con las características técnicas del producto y visualizar qué elementos están conectados. ¿Qué herramienta representa esos cruces?",
     "opciones": [
       "A. Histograma.",
       "B. Diagrama de concentración.",
@@ -2140,17 +2140,17 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T2-35-Pregunta: En una matriz que cruza requisitos de usuario con atributos técnicos, el equipo marca cada celda como relación fuerte, media o débil. ¿Qué está evaluando en cada intersección?",
+    "cuestion": "CalSisSw-T2-35-Pregunta: En una matriz que cruza requisitos de usuario con atributos técnicos, el equipo marca cada celda como relación fuerte, media o débil. ¿Qué evalúa en cada intersección?",
     "opciones": [
       "A. El grado de relación entre los elementos cruzados.",
-      "B. El orden cronológico de las tareas.",
-      "C. La frecuencia temporal de los defectos.",
-      "D. La distribución estadística de una variable."
+      "B. El orden cronológico en que se ejecutan las tareas del proyecto.",
+      "C. La frecuencia temporal con que aparecen los defectos en producción.",
+      "D. La distribución estadística de los valores de una variable."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T2-36-Pregunta: Un objetivo de proyecto es «mejorar la calidad de las entregas». El equipo lo descompone en acciones como automatizar pruebas, revisar código y formar desarrolladores. ¿Qué herramienta representa mejor esa descomposición jerárquica?",
+    "cuestion": "CalSisSw-T2-36-Pregunta: Un objetivo del proyecto es «mejorar la calidad de las entregas». El equipo lo descompone en acciones como automatizar pruebas, revisar código y formar desarrolladores. ¿Qué herramienta representa mejor esa descomposición jerárquica?",
     "opciones": [
       "A. Hoja de chequeo.",
       "B. Diagrama de árbol.",
@@ -2160,37 +2160,37 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T2-37-Pregunta: Antes de implantar un nuevo procedimiento, el equipo identifica qué podría salir mal en cada etapa y prepara acciones alternativas. ¿Qué herramienta de planificación preventiva está aplicando?",
+    "cuestion": "CalSisSw-T2-37-Pregunta: Antes de implantar un nuevo procedimiento, el equipo identifica qué podría salir mal en cada etapa y prepara acciones alternativas. ¿Qué herramienta de planificación preventiva aplica?",
     "opciones": [
-      "A. Histograma.",
-      "B. Diagrama de dispersión.",
-      "C. Diagrama de proceso de decisiones.",
-      "D. Diagrama de Pareto."
+      "A. Histograma de frecuencias de los posibles fallos.",
+      "B. Diagrama de dispersión entre fallos y acciones previstas.",
+      "C. Diagrama de proceso de decisiones para anticipar fallos.",
+      "D. Diagrama de Pareto de los fallos más frecuentes."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T2-38-Pregunta: En la primera ronda de una tormenta de ideas, una persona propone una solución poco convencional. ¿Qué regla debe aplicar el grupo en ese momento?",
+    "cuestion": "CalSisSw-T2-38-Pregunta: En la primera ronda de una tormenta de ideas, una persona propone una solución poco convencional. ¿Qué regla debe aplicar el grupo?",
     "opciones": [
       "A. Limitar la participación a la persona responsable del proceso.",
-      "B. Evaluar y descartar inmediatamente las propuestas inviables.",
-      "C. Permitir únicamente ideas respaldadas por datos cuantitativos.",
+      "B. Evaluar y descartar de inmediato las propuestas poco viables.",
+      "C. Admitir únicamente ideas respaldadas por datos cuantitativos.",
       "D. Evitar las críticas y posponer la valoración de las ideas."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T2-39-Pregunta: Un equipo está bloqueado al analizar un problema y decide abordarlo por turnos desde la perspectiva de los datos, las emociones, los riesgos, los beneficios, la creatividad y la organización del pensamiento. ¿Qué técnica está utilizando?",
+    "cuestion": "CalSisSw-T2-39-Pregunta: Un equipo bloqueado ante un problema decide abordarlo por turnos desde la perspectiva de los datos, las emociones, los riesgos, los beneficios, la creatividad y la organización del pensamiento. ¿Qué técnica utiliza?",
     "opciones": [
-      "A. Sombreros de pensamiento de De Bono.",
-      "B. Benchmarking.",
-      "C. Tormenta de ideas.",
-      "D. Diagrama de concentración."
+      "A. Sombreros de pensamiento de De Bono, por turnos y perspectivas.",
+      "B. Benchmarking con empresas de referencia del sector.",
+      "C. Tormenta de ideas para generar soluciones libremente.",
+      "D. Diagrama de concentración sobre el lugar de los defectos."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T2-40-Pregunta: Antes de liberar una nueva función de pago, el equipo analiza cómo podría fallar, qué efectos tendría cada fallo y qué medidas permitirían reducir su impacto. ¿Qué técnica aplica?",
+    "cuestion": "CalSisSw-T2-40-Pregunta: Antes de liberar una nueva función de pago, el equipo analiza cómo podría fallar, qué efectos tendría cada fallo y qué medidas reducirían su impacto. ¿Qué técnica aplica?",
     "opciones": [
       "A. Diagrama de afinidad.",
       "B. FMEA/AMFE.",
@@ -2200,27 +2200,27 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T3-13-Pregunta: ¿Cuál es la finalidad central de la Gestión de Calidad Total (TQM)?",
+    "cuestion": "CalSisSw-T3-13-Pregunta: ¿Cuál es la finalidad central de la gestión de la calidad total (TQM)?",
     "opciones": [
       "A. Limitar la calidad a la inspección del producto terminado.",
-      "B. Delegar la calidad exclusivamente en un departamento.",
-      "C. Integrar la calidad y la mejora continua en la organización.",
+      "B. Delegar la calidad exclusivamente en un departamento específico.",
+      "C. Integrar la calidad y la mejora continua en toda la organización.",
       "D. Sustituir la satisfacción del cliente por la reducción de costes."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T3-14-Pregunta: ¿Qué representa el ciclo PDCA dentro de la gestión de calidad?",
+    "cuestion": "CalSisSw-T3-14-Pregunta: ¿Qué representa el ciclo PDCA dentro de la gestión de la calidad?",
     "opciones": [
-      "A. Un modelo para clasificar procesos por madurez.",
-      "B. Un método de estimación del tamaño del software.",
-      "C. Una secuencia única que termina tras la primera auditoría.",
+      "A. Un modelo para clasificar los procesos según su nivel de madurez.",
+      "B. Un método para estimar el tamaño del software en líneas de código.",
+      "C. Una secuencia única de pasos que termina tras la primera auditoría.",
       "D. Un ciclo iterativo de planificación, ejecución, comprobación y actuación."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T3-15-Pregunta: Una organización necesita consultar los fundamentos y el vocabulario común de los sistemas de gestión de la calidad, no los requisitos para certificarse. ¿Qué norma de la familia ISO 9000 debe utilizar?",
+    "cuestion": "CalSisSw-T3-15-Pregunta: Una organización necesita consultar los fundamentos y el vocabulario común de los sistemas de gestión de la calidad, no los requisitos para certificarse. ¿Qué norma debe utilizar?",
     "opciones": [
       "A. ISO 9000.",
       "B. ISO 19011.",
@@ -2230,7 +2230,7 @@
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T3-16-Pregunta: Una empresa quiere certificar su sistema de gestión de calidad y necesita una norma que especifique requisitos auditables. ¿Cuál corresponde?",
+    "cuestion": "CalSisSw-T3-16-Pregunta: Una empresa quiere certificar su sistema de gestión de la calidad y necesita una norma que especifique requisitos auditables. ¿Cuál corresponde?",
     "opciones": [
       "A. ISO/IEC 25010.",
       "B. ISO 9001.",
@@ -2240,17 +2240,17 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T3-17-Pregunta: ¿Qué propósito tiene ISO 9004?",
+    "cuestion": "CalSisSw-T3-17-Pregunta: ¿Qué propósito tiene la norma ISO 9004?",
     "opciones": [
-      "A. Definir el proceso de evaluación de productos software.",
-      "B. Definir los requisitos certificables de un SGC.",
-      "C. Orientar a la organización hacia el éxito sostenido y la mejora del desempeño global.",
-      "D. Establecer las directrices para auditar sistemas de gestión."
+      "A. Definir el proceso de evaluación de productos software y sus criterios.",
+      "B. Definir los requisitos certificables de un sistema de gestión de la calidad.",
+      "C. Orientar a la organización hacia el éxito sostenido y la mejora de su desempeño global.",
+      "D. Establecer directrices para auditar sistemas de gestión y a sus auditores."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T3-18-Pregunta: Una organización no busca certificar su sistema, sino disponer de orientación para mejorar su desempeño global y alcanzar el éxito sostenido. ¿Qué norma de la familia ISO 9000 se ajusta a ese propósito?",
+    "cuestion": "CalSisSw-T3-18-Pregunta: Una organización no busca certificar su sistema, sino disponer de orientación para mejorar su desempeño global y alcanzar el éxito sostenido. ¿Qué norma se ajusta a ese propósito?",
     "opciones": [
       "A. ISO 9000.",
       "B. ISO/IEC 33002.",
@@ -2260,37 +2260,37 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T3-19-Pregunta: ¿Qué principio de gestión de calidad pone en el centro las necesidades y expectativas de quienes reciben el producto o servicio?",
+    "cuestion": "CalSisSw-T3-19-Pregunta: ¿Qué principio de gestión de la calidad sitúa en el centro las necesidades y expectativas de quienes reciben el producto o servicio?",
     "opciones": [
       "A. Enfoque al cliente.",
       "B. Enfoque basado en procesos.",
-      "C. Relaciones mutuamente beneficiosas con proveedores.",
+      "C. Relaciones mutuamente beneficiosas con los proveedores.",
       "D. Enfoque basado en hechos."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T3-20-Pregunta: Un departamento deja de gestionar por separado análisis, desarrollo y pruebas y empieza a controlar sus interacciones como partes de un mismo flujo de trabajo. ¿Qué principio de gestión de calidad está aplicando?",
+    "cuestion": "CalSisSw-T3-20-Pregunta: Un departamento deja de gestionar por separado análisis, desarrollo y pruebas, y empieza a controlar sus interacciones como partes de un mismo flujo de trabajo. ¿Qué principio aplica?",
     "opciones": [
-      "A. Gestión de las relaciones.",
-      "B. Enfoque basado en procesos.",
-      "C. Mejora continua.",
-      "D. Enfoque al cliente."
+      "A. Gestión de las relaciones con los proveedores y socios del negocio.",
+      "B. Enfoque basado en procesos, gestionando sus interacciones como un flujo.",
+      "C. Mejora continua de los productos y de los procesos de la organización.",
+      "D. Enfoque al cliente, centrando la gestión en sus necesidades y expectativas."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T3-21-Pregunta: ¿Qué principio de ISO 9000 requiere utilizar datos y análisis para tomar decisiones?",
+    "cuestion": "CalSisSw-T3-21-Pregunta: ¿Qué principio de ISO 9000 exige utilizar datos y análisis para tomar decisiones?",
     "opciones": [
-      "A. Enfoque al cliente.",
-      "B. Relaciones con proveedores.",
-      "C. Enfoque basado en hechos para la toma de decisiones.",
-      "D. Liderazgo."
+      "A. Enfoque al cliente, con atención a sus necesidades y expectativas.",
+      "B. Relaciones con los proveedores, basadas en el beneficio mutuo.",
+      "C. Enfoque basado en hechos para la toma de decisiones con datos reales.",
+      "D. Liderazgo, que establece la unidad de propósito de la dirección."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T3-22-Pregunta: La dirección asigna responsabilidades, comunica los objetivos de calidad y elimina obstáculos para que los equipos participen en las mejoras. ¿Qué principio está poniendo en práctica?",
+    "cuestion": "CalSisSw-T3-22-Pregunta: La dirección asigna responsabilidades, comunica los objetivos de calidad y elimina obstáculos para que los equipos participen en las mejoras. ¿Qué principio pone en práctica?",
     "opciones": [
       "A. Enfoque al cliente.",
       "B. Enfoque basado en procesos.",
@@ -2303,44 +2303,44 @@
     "cuestion": "CalSisSw-T3-23-Pregunta: ¿Qué persigue el principio de relaciones mutuamente beneficiosas con los proveedores?",
     "opciones": [
       "A. Favorecer relaciones que aporten valor a ambas partes.",
-      "B. Priorizar siempre el precio más bajo sin otros criterios.",
+      "B. Priorizar siempre el precio más bajo, sin otros criterios.",
       "C. Sustituir la evaluación de proveedores por acuerdos verbales.",
-      "D. Reducir toda comunicación con los proveedores."
+      "D. Reducir al mínimo la comunicación con los proveedores."
     ],
     "solucion": "A"
   },
   {
     "cuestion": "CalSisSw-T3-24-Pregunta: ¿Qué significa el enfoque de sistema para la gestión?",
     "opciones": [
-      "A. Eliminar los procesos que comparten recursos.",
+      "A. Eliminar los procesos que comparten recursos entre distintas áreas.",
       "B. Identificar, comprender y gestionar procesos interrelacionados como un sistema.",
-      "C. Centrar el sistema exclusivamente en la estructura organizativa.",
-      "D. Evaluar cada proceso sin considerar sus dependencias."
+      "C. Centrar el sistema exclusivamente en la estructura organizativa formal.",
+      "D. Evaluar cada proceso por separado, sin considerar sus dependencias mutuas."
     ],
     "solucion": "B"
   },
   {
     "cuestion": "CalSisSw-T3-25-Pregunta: ¿Qué enfoque caracteriza a Six Sigma en la mejora de procesos?",
     "opciones": [
-      "A. Aplicar únicamente inspección visual al producto final.",
-      "B. Aumentar la variabilidad para descubrir más defectos.",
-      "C. Reducir la variabilidad y los defectos mediante un método estructurado y basado en datos.",
-      "D. Sustituir las mediciones por valoraciones subjetivas."
+      "A. Aplicar únicamente inspección visual al producto final antes de su entrega al cliente.",
+      "B. Aumentar la variabilidad del proceso para descubrir defectos ocultos.",
+      "C. Reducir la variabilidad y los defectos con un método estructurado y basado en datos.",
+      "D. Sustituir las mediciones objetivas por valoraciones subjetivas del equipo."
     ],
     "solucion": "C"
   },
   {
     "cuestion": "CalSisSw-T3-26-Pregunta: ¿Qué significan las fases DMAIC de Six Sigma?",
     "opciones": [
-      "A. Detectar, Mantener, Asegurar, Inspeccionar y Corregir.",
-      "B. Definir, Modificar, Aprobar, Implantar y Cerrar.",
-      "C. Diseñar, Modelar, Automatizar, Integrar y Certificar.",
-      "D. Definir, Medir, Analizar, Mejorar y Controlar."
+      "A. Detectar, mantener, asegurar, inspeccionar y corregir.",
+      "B. Definir, modificar, aprobar, implantar y cerrar.",
+      "C. Diseñar, modelar, automatizar, integrar y certificar.",
+      "D. Definir, medir, analizar, mejorar y controlar."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T3-27-Pregunta: En un proyecto Six Sigma, el equipo ya ha medido los defectos y ahora utiliza diagramas de causa-efecto y análisis de datos para averiguar por qué se producen. ¿En qué fase de DMAIC está?",
+    "cuestion": "CalSisSw-T3-27-Pregunta: En un proyecto Six Sigma, el equipo ya ha medido los defectos y ahora usa diagramas causa-efecto y análisis de datos para averiguar por qué se producen. ¿En qué fase de DMAIC está?",
     "opciones": [
       "A. Analizar.",
       "B. Medir.",
@@ -2352,17 +2352,17 @@
   {
     "cuestion": "CalSisSw-T3-28-Pregunta: ¿En qué fase de DMAIC se comprueba que las mejoras implantadas se mantienen?",
     "opciones": [
-      "A. Definir.",
-      "B. Controlar.",
-      "C. Analizar.",
-      "D. Medir."
+      "A. Definir: delimitar el problema, el proceso y los objetivos del proyecto.",
+      "B. Controlar: seguimiento de indicadores para mantener las mejoras implantadas.",
+      "C. Analizar: identificar las causas raíz de los defectos detectados.",
+      "D. Medir: cuantificar la situación actual mediante datos y métricas."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T3-29-Pregunta: Una organización compara sus tiempos de resolución de incidencias con los de empresas referentes para detectar oportunidades de mejora. ¿Qué práctica está utilizando?",
+    "cuestion": "CalSisSw-T3-29-Pregunta: Una organización compara sus tiempos de resolución de incidencias con los de empresas referentes para detectar oportunidades de mejora. ¿Qué práctica utiliza?",
     "opciones": [
-      "A. Inspección final.",
+      "A. Inspección final del producto.",
       "B. Auditoría de certificación.",
       "C. Benchmarking.",
       "D. Control estadístico exclusivamente."
@@ -2373,19 +2373,19 @@
     "cuestion": "CalSisSw-T3-30-Pregunta: ¿Por qué la toma de decisiones basada en hechos es importante en TQM?",
     "opciones": [
       "A. Porque hace innecesario el seguimiento de los procesos.",
-      "B. Porque garantiza que todos los procesos tengan idénticos resultados.",
+      "B. Porque garantiza que todos los procesos tengan resultados idénticos.",
       "C. Porque evita tener que establecer objetivos.",
       "D. Porque permite fundamentar las mejoras en mediciones y evidencias."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T4-13-Pregunta: Un proyecto cambia de responsable varias veces y nadie asume la autoridad para coordinar decisiones, prioridades y entregas. ¿Qué tipo de proyecto fracasado describe la taxonomía estudiada?",
+    "cuestion": "CalSisSw-T4-13-Pregunta: Un proyecto cambia de responsable varias veces y nadie asume la autoridad para coordinar decisiones, prioridades y entregas. ¿Qué tipo de proyecto fracasado describe la taxonomía?",
     "opciones": [
-      "A. Proyecto de padre desconocido.",
-      "B. Proyecto agujero negro.",
-      "C. Proyecto gaudiniano.",
-      "D. Proyecto zoológico."
+      "A. Proyecto de padre desconocido, sin un jefe o liderazgo claramente definido.",
+      "B. Proyecto agujero negro, que consume recursos sin llegar a culminar jamás.",
+      "C. Proyecto gaudiniano, que pretende abarcar más de lo que puede asumir.",
+      "D. Proyecto zoológico, que acumula tecnologías sin verificar su compatibilidad."
     ],
     "solucion": "A"
   },
@@ -2420,7 +2420,7 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T4-17-Pregunta: Un responsable cambia repetidamente las prioridades y ordena implementar soluciones urgentes sin analizar sus consecuencias ni planificar el trabajo. ¿Qué tipo de proyecto fracasado se aproxima más?",
+    "cuestion": "CalSisSw-T4-17-Pregunta: Un responsable cambia repetidamente las prioridades y ordena implantar soluciones urgentes sin analizar sus consecuencias ni planificar el trabajo. ¿Qué tipo de proyecto fracasado se aproxima más?",
     "opciones": [
       "A. Proyecto compulsivo.",
       "B. Proyecto la máquina del tiempo.",
@@ -2430,7 +2430,7 @@
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T4-18-Pregunta: Una empresa mantiene una aplicación crítica con herramientas obsoletas que ya no responden a las necesidades actuales, aunque existen alternativas adecuadas. ¿Qué tipo de proyecto fracasado representa?",
+    "cuestion": "CalSisSw-T4-18-Pregunta: Una empresa mantiene una aplicación crítica con herramientas obsoletas que ya no responden a sus necesidades, aunque existen alternativas adecuadas. ¿Qué tipo de proyecto fracasado representa?",
     "opciones": [
       "A. Proyecto gran hermano.",
       "B. La máquina del tiempo.",
@@ -2482,10 +2482,10 @@
   {
     "cuestion": "CalSisSw-T4-23-Pregunta: En un mercado con pocos consumidores y pocos proveedores, ¿qué factor señala el tema como decisivo?",
     "opciones": [
-      "A. La diferenciación basada en calidad frente a muchos competidores.",
-      "B. El coste como principal elemento de competencia.",
-      "C. La capacidad técnica y de infraestructura para responder.",
-      "D. La rapidez de salida al mercado."
+      "A. La diferenciación basada en la calidad frente a muchos competidores.",
+      "B. El coste como principal elemento de competencia entre los proveedores.",
+      "C. La capacidad técnica y de infraestructura para responder a la demanda.",
+      "D. La rapidez de salida al mercado frente a los competidores existentes."
     ],
     "solucion": "C"
   },
@@ -2520,7 +2520,7 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T4-27-Pregunta: Según Wilkin y Castleman, ¿qué tres componentes influyen en la percepción de calidad de un SI?",
+    "cuestion": "CalSisSw-T4-27-Pregunta: Según Wilkin y Castleman, ¿qué tres componentes influyen en la percepción de calidad de un sistema de información?",
     "opciones": [
       "A. Calidad del proceso, calidad del proyecto y calidad del producto.",
       "B. Calidad del software, calidad del hardware y calidad del proveedor.",
@@ -2530,27 +2530,27 @@
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T4-28-Pregunta: Un sistema responde con rapidez y estabilidad, pero los datos que presenta son incompletos y el servicio de soporte es deficiente. Según Wilkin y Castleman, ¿qué dimensión parece estar funcionando peor?",
+    "cuestion": "CalSisSw-T4-28-Pregunta: Un sistema responde con rapidez y estabilidad, pero los datos que presenta están incompletos o desactualizados. Según Wilkin y Castleman, ¿qué dimensión está fallando?",
     "opciones": [
-      "A. Calidad del sistema.",
-      "B. Calidad organizativa.",
-      "C. Calidad del servicio.",
-      "D. Calidad de la información."
+      "A. Calidad del sistema, relativa a la rapidez y estabilidad técnica.",
+      "B. Calidad organizativa, relativa a la estructura y los procesos internos.",
+      "C. Calidad del servicio, relativa a la atención y al soporte al usuario.",
+      "D. Calidad de la información, por datos incompletos o desactualizados."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T4-29-Pregunta: Un sistema presenta tiempos de respuesta elevados y frecuentes interrupciones, aunque la información almacenada es correcta. ¿Qué dimensión del modelo de Wilkin y Castleman está más directamente afectada?",
+    "cuestion": "CalSisSw-T4-29-Pregunta: Un sistema presenta tiempos de respuesta elevados y frecuentes interrupciones, aunque la información almacenada es correcta. ¿Qué dimensión del modelo de Wilkin y Castleman se ve más afectada?",
     "opciones": [
-      "A. Calidad del sistema.",
-      "B. Calidad del servicio.",
-      "C. Calidad de la información.",
+      "A. Calidad de la información.",
+      "B. Calidad del sistema.",
+      "C. Calidad del servicio.",
       "D. Calidad de los procesos de negocio."
     ],
-    "solucion": "A"
+    "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T4-30-Pregunta: Los usuarios consideran que los datos son correctos y la aplicación funciona bien, pero las solicitudes de ayuda tardan días en atenderse. ¿Qué dimensión de calidad del SI está fallando?",
+    "cuestion": "CalSisSw-T4-30-Pregunta: Los usuarios consideran que los datos son correctos y la aplicación funciona bien, pero las solicitudes de ayuda tardan días en atenderse. ¿Qué dimensión de calidad del SI falla?",
     "opciones": [
       "A. Calidad del producto.",
       "B. Calidad del servicio.",
@@ -2560,12 +2560,12 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T4-31-Pregunta: Una organización evalúa un sistema de información y quiere analizar cómo la calidad del SI se relaciona con los procesos y con la calidad global de la empresa. ¿Qué modelo de los apuntes resulta pertinente?",
+    "cuestion": "CalSisSw-T4-31-Pregunta: Una organización evalúa un sistema de información y quiere analizar cómo la calidad del SI se relaciona con los procesos y con la calidad global de la empresa. ¿Qué modelo resulta pertinente?",
     "opciones": [
-      "A. El modelo de percepción de Wilkin y Castleman.",
-      "B. El modelo de calidad en uso de ISO/IEC 25010.",
+      "A. El modelo de percepción de calidad de Wilkin y Castleman.",
+      "B. El modelo de calidad en uso de ISO/IEC 25010, centrado en el usuario.",
       "C. El modelo de capas integradas de Stylianou y Kumar (diagrama de cebolla).",
-      "D. El modelo de costes de calidad."
+      "D. El modelo de costes de calidad, basado en prevención y fallos."
     ],
     "solucion": "C"
   },
@@ -2582,15 +2582,15 @@
   {
     "cuestion": "CalSisSw-T4-33-Pregunta: En el diagrama de cebolla, ¿qué añade la calidad de los sistemas informáticos respecto a la calidad del software?",
     "opciones": [
-      "A. Amplía el software incorporando los elementos del sistema informático.",
-      "B. Añade únicamente la satisfacción de los clientes externos.",
-      "C. Sustituye la calidad del software por la calidad del servicio.",
-      "D. Integra la calidad global de la organización."
+      "A. Añade solo la satisfacción de los clientes externos del sistema.",
+      "B. Sustituye la calidad del software por la calidad del servicio prestado.",
+      "C. Amplía el software incorporando los elementos del sistema informático.",
+      "D. Integra la calidad global de la organización en un único indicador."
     ],
-    "solucion": "A"
+    "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T4-34-Pregunta: En el diagrama de cebolla, una empresa analiza el impacto de la calidad de sus sistemas de información sobre el funcionamiento y los resultados de toda la organización. ¿Qué nivel está considerando?",
+    "cuestion": "CalSisSw-T4-34-Pregunta: En el diagrama de cebolla, una empresa analiza cómo la calidad de sus sistemas de información influye en el funcionamiento y los resultados de toda la organización. ¿Qué nivel considera?",
     "opciones": [
       "A. La calidad del sistema informático.",
       "B. La calidad global de la organización.",
@@ -2602,72 +2602,72 @@
   {
     "cuestion": "CalSisSw-T4-35-Pregunta: ¿Qué es la gestión del conocimiento (KM) en una organización software?",
     "opciones": [
-      "A. La gestión de los requisitos funcionales del producto.",
-      "B. La gestión exclusiva de licencias y herramientas de desarrollo.",
-      "C. La gestión de conocimientos, habilidades y activos para poder compartirlos y reutilizarlos.",
-      "D. La medición del rendimiento de los servidores."
+      "A. La gestión de los requisitos funcionales y no funcionales del producto.",
+      "B. La gestión de licencias y herramientas de desarrollo empleadas por el equipo.",
+      "C. La gestión de conocimientos, habilidades y activos para compartirlos y reutilizarlos.",
+      "D. La medición continua del rendimiento de los servidores de producción."
     ],
     "solucion": "C"
   },
   {
     "cuestion": "CalSisSw-T4-36-Pregunta: ¿Qué es Design Rationale?",
     "opciones": [
-      "A. Una técnica de medición de la productividad del equipo.",
+      "A. Una técnica de medición de la productividad del equipo de desarrollo.",
       "B. Una infraestructura para analizar y almacenar experiencias de distintos proyectos.",
       "C. Un modelo de mejora continua basado en ciclos de evaluación organizativa.",
-      "D. Un mecanismo para capturar y recuperar las razones de las decisiones tomadas durante el desarrollo."
+      "D. Un mecanismo para capturar y recuperar las razones de las decisiones tomadas."
     ],
     "solucion": "D"
   },
   {
     "cuestion": "CalSisSw-T4-37-Pregunta: Meses después de una decisión arquitectónica, un nuevo equipo necesita saber por qué se eligió una solución y qué alternativas se descartaron. ¿Qué práctica facilitaría recuperar esa información?",
     "opciones": [
-      "A. Design Rationale.",
-      "B. Control estadístico de procesos.",
-      "C. Benchmarking.",
-      "D. Gestión de configuración exclusivamente."
+      "A. Control estadístico de procesos.",
+      "B. Benchmarking.",
+      "C. Gestión de la configuración.",
+      "D. Design Rationale."
     ],
-    "solucion": "A"
+    "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T4-38-Pregunta: ¿Cuáles son los dos bucles de aprendizaje de la Fábrica de Experiencias?",
+    "cuestion": "CalSisSw-T4-38-Pregunta: ¿Cuáles son los dos bucles de aprendizaje de la Factoría de Experiencias?",
     "opciones": [
-      "A. Aprendizaje técnico y aprendizaje financiero.",
+      "A. Aprendizaje técnico y aprendizaje financiero de los equipos.",
       "B. Aprendizaje a nivel de proyecto y aprendizaje corporativo.",
-      "C. Aprendizaje individual y aprendizaje del cliente.",
-      "D. Aprendizaje de requisitos y aprendizaje de pruebas."
+      "C. Aprendizaje individual y aprendizaje del cliente sobre el producto.",
+      "D. Aprendizaje de requisitos y aprendizaje de pruebas del software."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T4-39-Pregunta: Una organización quiere que las lecciones aprendidas en varios proyectos se analicen, estructuren y almacenen para que puedan reutilizarse en otros proyectos. ¿Qué función debe asumir la Factoría de Experiencias?",
+    "cuestion": "CalSisSw-T4-39-Pregunta: Una organización quiere que las lecciones aprendidas en varios proyectos se analicen, estructuren y almacenen para reutilizarlas. ¿Qué función debe asumir la Factoría de Experiencias?",
     "opciones": [
-      "A. Gestionar únicamente las tareas diarias del proyecto.",
-      "B. Aprobar individualmente todas las decisiones de diseño.",
+      "A. Gestionar únicamente las tareas diarias del proyecto en curso.",
+      "B. Aprobar individualmente todas las decisiones de diseño del equipo.",
       "C. Analizar, empaquetar y almacenar la experiencia para su reutilización.",
-      "D. Sustituir los procesos de producción por auditorías."
+      "D. Sustituir los procesos de producción por auditorías periódicas del proceso."
     ],
     "solucion": "C"
   },
   {
     "cuestion": "CalSisSw-T4-40-Pregunta: Un proyecto analiza sus resultados para mejorar la ejecución actual, mientras que la organización transforma las lecciones aprendidas en activos reutilizables para futuros proyectos. ¿Qué distinción refleja?",
     "opciones": [
-      "A. Calidad realizada y calidad necesaria.",
-      "B. Corporate Learning y Project Learning, respectivamente.",
-      "C. Verificación y validación.",
-      "D. Project Learning y Corporate Learning, respectivamente."
+      "A. Calidad realizada y calidad necesaria, respectivamente.",
+      "B. Corporate learning y project learning, respectivamente.",
+      "C. Verificación y validación, respectivamente, del producto.",
+      "D. Project learning y corporate learning, respectivamente."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T4-41-Pregunta: ¿Qué tipo de conocimiento resulta más difícil de empaquetar según los apuntes?",
+    "cuestion": "CalSisSw-T4-41-Pregunta: Según los apuntes, ¿qué tipo de conocimiento resulta más difícil de empaquetar?",
     "opciones": [
-      "A. El conocimiento tácito no documentado.",
-      "B. El conocimiento explícito documentado.",
-      "C. Los artículos y presentaciones ya publicados.",
+      "A. Los artículos y presentaciones ya publicados.",
+      "B. El conocimiento explícito ya documentado.",
+      "C. El conocimiento tácito no documentado.",
       "D. Las políticas y procedimientos escritos."
     ],
-    "solucion": "A"
+    "solucion": "C"
   },
   {
     "cuestion": "CalSisSw-T5-15-Pregunta: ¿Qué modelo de ISO/IEC 25010 describe la calidad del producto software?",
@@ -2682,15 +2682,15 @@
   {
     "cuestion": "CalSisSw-T5-16-Pregunta: En una aplicación de nóminas, los usuarios pueden ejecutar todas las operaciones previstas, pero los resultados de los cálculos son incorrectos. ¿Qué característica de ISO/IEC 25010 debe evaluarse especialmente?",
     "opciones": [
-      "A. Portabilidad.",
-      "B. Compatibilidad.",
-      "C. Adecuación funcional.",
-      "D. Usabilidad."
+      "A. Portabilidad, relativa a la adaptación a otros entornos de ejecución.",
+      "B. Compatibilidad, relativa al intercambio con otros sistemas del entorno.",
+      "C. Adecuación funcional, relativa a que las funciones producen resultados correctos.",
+      "D. Usabilidad, relativa a la facilidad con que el usuario opera la aplicación."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T5-17-Pregunta: Una aplicación de gestión permite registrar clientes y emitir facturas, pero no incluye una función obligatoria para generar los informes fiscales especificados. ¿Qué subcaracterística está incumpliendo?",
+    "cuestion": "CalSisSw-T5-17-Pregunta: Una aplicación de gestión permite registrar clientes y emitir facturas, pero no incluye una función obligatoria para generar los informes fiscales especificados. ¿Qué subcaracterística incumple?",
     "opciones": [
       "A. Pertinencia funcional.",
       "B. Corrección funcional.",
@@ -2710,17 +2710,17 @@
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T5-19-Pregunta: Una API procesa correctamente las peticiones, pero consume mucha memoria y tarda demasiado cuando aumenta la carga. ¿Qué característica de calidad permite evaluar el rendimiento en relación con los recursos utilizados?",
+    "cuestion": "CalSisSw-T5-19-Pregunta: Una API procesa correctamente las peticiones, pero consume mucha memoria y tarda demasiado cuando aumenta la carga. ¿Qué característica permite evaluar el rendimiento en relación con los recursos utilizados?",
     "opciones": [
-      "A. Mantenibilidad.",
-      "B. Eficiencia de desempeño.",
-      "C. Fiabilidad.",
-      "D. Seguridad."
+      "A. Mantenibilidad, relativa a la facilidad para modificar y probar el producto.",
+      "B. Eficiencia de desempeño, relativa al uso de recursos bajo una carga dada.",
+      "C. Fiabilidad, relativa al funcionamiento correcto durante un periodo concreto.",
+      "D. Seguridad, relativa a la protección de los datos frente a accesos no autorizados."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T5-20-Pregunta: En condiciones normales de operación, un sistema presenta fallos de software con una frecuencia cada vez menor tras sucesivas versiones. ¿Qué subcaracterística de fiabilidad describe mejor su capacidad para cumplir las necesidades de fiabilidad?",
+    "cuestion": "CalSisSw-T5-20-Pregunta: En condiciones normales de operación, un sistema presenta fallos de software con una frecuencia cada vez menor tras sucesivas versiones. ¿Qué subcaracterística de fiabilidad describe mejor esa evolución?",
     "opciones": [
       "A. Recuperabilidad.",
       "B. Tolerancia a fallos.",
@@ -2730,7 +2730,7 @@
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T5-21-Pregunta: Una aplicación incorpora una interfaz compleja y los nuevos empleados necesitan demasiado tiempo para aprender a realizar las tareas habituales. ¿Qué subcaracterística de usabilidad deberían evaluar?",
+    "cuestion": "CalSisSw-T5-21-Pregunta: Una aplicación incorpora una interfaz compleja y los nuevos empleados necesitan demasiado tiempo para aprender las tareas habituales. ¿Qué subcaracterística de usabilidad deberían evaluar?",
     "opciones": [
       "A. Protección contra errores de usuario.",
       "B. Operabilidad.",
@@ -2760,12 +2760,12 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T5-24-Pregunta: Dos sistemas intercambian correctamente mensajes, pero el receptor no puede interpretar ni utilizar la información recibida. ¿Qué subcaracterística de compatibilidad no se está cumpliendo?",
+    "cuestion": "CalSisSw-T5-24-Pregunta: Dos sistemas intercambian correctamente mensajes, pero el receptor no puede interpretar ni utilizar la información recibida. ¿Qué subcaracterística de compatibilidad no se cumple?",
     "opciones": [
-      "A. Modularidad.",
-      "B. Coexistencia.",
-      "C. Interoperabilidad.",
-      "D. Adaptabilidad."
+      "A. Modularidad, relativa a la separación del sistema en componentes independientes.",
+      "B. Coexistencia, relativa a compartir recursos con otros productos del entorno.",
+      "C. Interoperabilidad, relativa a intercambiar y usar información entre sistemas.",
+      "D. Adaptabilidad, relativa a la capacidad de adaptarse a nuevos entornos."
     ],
     "solucion": "C"
   },
@@ -2780,7 +2780,7 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T5-26-Pregunta: Tras utilizar una aplicación, los usuarios manifiestan confianza, comodidad y satisfacción con la experiencia, aunque el tiempo de ejecución sea similar al de otras herramientas. ¿Qué característica del modelo de calidad en uso se está valorando?",
+    "cuestion": "CalSisSw-T5-26-Pregunta: Tras utilizar una aplicación, los usuarios manifiestan confianza, comodidad y satisfacción con la experiencia, aunque el tiempo de ejecución sea similar al de otras herramientas. ¿Qué característica del modelo de calidad en uso se valora?",
     "opciones": [
       "A. Satisfacción.",
       "B. Eficiencia.",
@@ -2802,19 +2802,19 @@
   {
     "cuestion": "CalSisSw-T5-28-Pregunta: Una empresa va a evaluar un producto software y todavía no ha decidido qué módulos entran en el alcance ni qué rigor exige el cliente. ¿Qué debe establecer primero según ISO/IEC 25040?",
     "opciones": [
-      "A. El informe final de evaluación.",
-      "B. Las acciones correctivas posteriores.",
-      "C. Los requisitos de la evaluación: propósito, alcance y rigor.",
-      "D. Los resultados de las pruebas automatizadas."
+      "A. El informe final de evaluación del producto.",
+      "B. Las acciones correctivas posteriores a la evaluación.",
+      "C. Los requisitos de evaluación: propósito, alcance y rigor.",
+      "D. Los resultados de las pruebas automatizadas ya ejecutadas."
     ],
     "solucion": "C"
   },
   {
     "cuestion": "CalSisSw-T6-06-Pregunta: En un proyecto se generan planes, diseños, código, casos de prueba y manuales de usuario. Según la definición de proceso software del SEI, ¿cómo se relacionan esos elementos con el proceso?",
     "opciones": [
-      "A. Sustituyen las actividades de gestión.",
-      "B. Son roles responsables de ejecutar las tareas.",
-      "C. Son exclusivamente herramientas de desarrollo.",
+      "A. Sustituyen a las actividades de gestión y a su planificación temporal.",
+      "B. Son los roles responsables de ejecutar cada tarea del proyecto.",
+      "C. Son exclusivamente herramientas de desarrollo y de soporte técnico.",
       "D. Son productos de trabajo asociados a las actividades del proceso."
     ],
     "solucion": "D"
@@ -2842,10 +2842,10 @@
   {
     "cuestion": "CalSisSw-T6-09-Pregunta: ¿Cuál es la responsabilidad principal del proceso de gestión?",
     "opciones": [
-      "A. Implementar directamente todas las funcionalidades.",
-      "B. Ejecutar exclusivamente las pruebas de aceptación.",
-      "C. Estimar, planificar y controlar los recursos necesarios para realizar la producción.",
-      "D. Diseñar la interfaz de usuario."
+      "A. Implementar directamente todas las funcionalidades del producto software.",
+      "B. Ejecutar exclusivamente las pruebas de aceptación con el cliente final.",
+      "C. Estimar, planificar y controlar los recursos necesarios para la producción.",
+      "D. Diseñar la interfaz de usuario y la experiencia de navegación del producto."
     ],
     "solucion": "C"
   },
@@ -2854,18 +2854,18 @@
     "opciones": [
       "A. El comportamiento organizacional.",
       "B. La economía y el marketing.",
-      "C. Los métodos de evaluación de producto.",
+      "C. Los métodos de evaluación del producto.",
       "D. La tecnología de desarrollo software."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T6-11-Pregunta: ¿Qué elemento relacionado con el proceso software se ocupa del uso de la tecnología y de la realización de actividades?",
+    "cuestion": "CalSisSw-T6-11-Pregunta: ¿Qué elemento del proceso software se ocupa del uso de la tecnología y de la realización de las actividades?",
     "opciones": [
-      "A. Los métodos y técnicas de desarrollo software.",
-      "B. El comportamiento organizacional.",
-      "C. La economía y el marketing.",
-      "D. La infraestructura comercial."
+      "A. Los métodos y técnicas de desarrollo software, que guían la realización de actividades.",
+      "B. El comportamiento organizacional de las personas que participan en el proceso.",
+      "C. La economía y el marketing, que condicionan los plazos y costes del producto.",
+      "D. La infraestructura comercial de distribución y venta del producto final."
     ],
     "solucion": "A"
   },
@@ -2875,32 +2875,32 @@
       "A. A los productos de trabajo.",
       "B. Al comportamiento organizacional.",
       "C. A la tecnología de desarrollo.",
-      "D. A la economía y marketing."
+      "D. A la economía y el marketing."
     ],
     "solucion": "B"
   },
   {
     "cuestion": "CalSisSw-T6-13-Pregunta: ¿Por qué la economía y el marketing se relacionan con el proceso software?",
     "opciones": [
-      "A. Porque determinan el lenguaje de programación.",
-      "B. Porque sustituyen la planificación del proyecto.",
-      "C. Porque el producto debe cumplir plazos y costes y satisfacer las necesidades del cliente.",
-      "D. Porque describen las tareas técnicas de codificación."
+      "A. Porque determinan el lenguaje de programación que debe emplear el equipo.",
+      "B. Porque sustituyen a la planificación del proyecto y a sus hitos de control.",
+      "C. Porque el producto debe cumplir plazos y costes, y satisfacer al cliente.",
+      "D. Porque describen las tareas técnicas de codificación y de pruebas unitarias."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T6-14-Pregunta: ¿Qué beneficio aporta el modelado de procesos respecto a la comunicación?",
+    "cuestion": "CalSisSw-T6-14-Pregunta: ¿Qué beneficio aporta el modelado de procesos en relación con la comunicación?",
     "opciones": [
-      "A. Sustituye la gestión de los recursos.",
-      "B. Elimina la necesidad de definir actividades.",
-      "C. Garantiza que no existan cambios durante el proyecto.",
+      "A. Sustituye a la gestión de los recursos humanos y materiales del proyecto.",
+      "B. Elimina la necesidad de definir con detalle las actividades del proceso.",
+      "C. Garantiza que no existan cambios durante la ejecución de todo el proyecto.",
       "D. Facilita el entendimiento y la comunicación sobre cómo se desarrolla el proceso."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T6-15-Pregunta: En un modelo de proceso se representan las actividades que se ejecutan, sus entradas y salidas y los flujos entre ellas. ¿Qué perspectiva se está describiendo?",
+    "cuestion": "CalSisSw-T6-15-Pregunta: Un modelo de proceso representa las actividades que se ejecutan, sus entradas y salidas, y los flujos entre ellas. ¿Qué perspectiva describe?",
     "opciones": [
       "A. Funcional.",
       "B. Informativa.",
@@ -2910,27 +2910,27 @@
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T6-16-Pregunta: Un modelo especifica que la revisión de requisitos solo puede comenzar cuando se ha aprobado el documento de especificación. ¿Qué perspectiva recoge principalmente esta condición temporal y de dependencia?",
+    "cuestion": "CalSisSw-T6-16-Pregunta: Un modelo especifica que la revisión de requisitos solo puede comenzar cuando se ha aprobado el documento de especificación. ¿Qué perspectiva recoge principalmente esta condición de secuencia?",
     "opciones": [
-      "A. Organizacional.",
-      "B. Comportamental.",
-      "C. Funcional.",
-      "D. Informativa."
+      "A. Organizacional: reparto de responsabilidades entre personas y equipos.",
+      "B. Comportamental: secuencia, condiciones y dependencias entre actividades.",
+      "C. Funcional: actividades, entradas y salidas del modelo de proceso.",
+      "D. Informativa: documentos, registros y componentes que se utilizan o generan."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T6-17-Pregunta: En un proceso de desarrollo, se asigna la revisión de código a un desarrollador senior y la aprobación final al responsable de calidad. ¿Qué perspectiva del modelo de proceso refleja esa distribución?",
+    "cuestion": "CalSisSw-T6-17-Pregunta: En un proceso de desarrollo, la revisión de código se asigna a un desarrollador senior y la aprobación final al responsable de calidad. ¿Qué perspectiva del modelo refleja esa distribución?",
     "opciones": [
-      "A. Comportamental.",
-      "B. Funcional.",
-      "C. Organizacional.",
-      "D. Informativa."
+      "A. Comportamental: secuencia, condiciones y dependencias entre actividades.",
+      "B. Funcional: actividades, entradas y salidas del modelo de proceso.",
+      "C. Organizacional: reparto de responsabilidades entre personas y equipos.",
+      "D. Informativa: documentos, registros y componentes que se utilizan o generan."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T6-18-Pregunta: Un modelo identifica los documentos, modelos, registros y componentes que cada actividad utiliza o genera. ¿Qué perspectiva está representando?",
+    "cuestion": "CalSisSw-T6-18-Pregunta: Un modelo identifica los documentos, modelos, registros y componentes que cada actividad utiliza o genera. ¿Qué perspectiva representa?",
     "opciones": [
       "A. Comportamental.",
       "B. Organizacional.",
@@ -2940,7 +2940,7 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T6-19-Pregunta: ¿Qué significa SPEM?",
+    "cuestion": "CalSisSw-T6-19-Pregunta: ¿Qué significan las siglas SPEM?",
     "opciones": [
       "A. Software Process Engineering Metamodel.",
       "B. Software Product Evaluation Method.",
@@ -2950,7 +2950,7 @@
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T6-20-Pregunta: Una organización quiere describir de forma común los roles, tareas y productos de trabajo de sus procesos para compartirlos y adaptarlos entre proyectos. ¿Qué estándar/metamodelo puede utilizar?",
+    "cuestion": "CalSisSw-T6-20-Pregunta: Una organización quiere describir de forma común los roles, tareas y productos de trabajo de sus procesos para compartirlos y adaptarlos entre proyectos. ¿Qué estándar o metamodelo puede utilizar?",
     "opciones": [
       "A. GQM.",
       "B. SPEM.",
@@ -2970,7 +2970,7 @@
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T6-22-Pregunta: En SPEM, ¿qué elemento describe el trabajo o actividad que debe realizarse?",
+    "cuestion": "CalSisSw-T6-22-Pregunta: En SPEM, ¿qué elemento describe el trabajo o la actividad que debe realizarse?",
     "opciones": [
       "A. Proceso de adquisición.",
       "B. Producto de trabajo.",
@@ -2983,24 +2983,24 @@
     "cuestion": "CalSisSw-T6-23-Pregunta: En SPEM, ¿qué se considera un producto de trabajo?",
     "opciones": [
       "A. Un elemento utilizado como entrada o generado como resultado de una tarea.",
-      "B. La persona responsable de una actividad.",
-      "C. El calendario completo del proyecto.",
-      "D. La actividad que debe ejecutarse."
+      "B. La persona responsable de una actividad dentro del proceso definido.",
+      "C. El calendario completo del proyecto con sus hitos y fechas previstas.",
+      "D. La actividad que debe ejecutarse dentro de la secuencia del proceso."
     ],
     "solucion": "A"
   },
   {
     "cuestion": "CalSisSw-T6-24-Pregunta: ¿Qué ventaja aporta SPEM al reutilizar procesos definidos?",
     "opciones": [
-      "A. Obliga a utilizar un único ciclo de vida.",
+      "A. Obliga a utilizar un único ciclo de vida para todos los proyectos.",
       "B. Permite adaptar contenidos y procesos a las necesidades de cada proyecto.",
-      "C. Sustituye los roles por herramientas automáticas.",
-      "D. Impide modificar procesos entre proyectos."
+      "C. Sustituye los roles de las personas por herramientas automáticas.",
+      "D. Impide modificar los procesos entre proyectos distintos de la organización."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T6-25-Pregunta: En un proceso SPEM, «Analista de requisitos» se asigna a la actividad de especificar requisitos y es responsable de su resultado. ¿Qué tipo de elemento representa «Analista de requisitos»?",
+    "cuestion": "CalSisSw-T6-25-Pregunta: En un proceso SPEM, «analista de requisitos» se asigna a la actividad de especificar requisitos y responde de su resultado. ¿Qué tipo de elemento es «analista de requisitos»?",
     "opciones": [
       "A. Producto de trabajo.",
       "B. Tarea.",
@@ -3010,7 +3010,7 @@
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T6-26-Pregunta: En un proceso SPEM, «Inspeccionar la especificación de requisitos» describe una actividad que debe ejecutarse. ¿Qué elemento representa?",
+    "cuestion": "CalSisSw-T6-26-Pregunta: En un proceso SPEM, «inspeccionar la especificación de requisitos» describe una actividad que debe ejecutarse. ¿Qué elemento representa?",
     "opciones": [
       "A. Proceso de ciclo de vida.",
       "B. Rol.",
@@ -3020,17 +3020,17 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T6-27-Pregunta: Al finalizar una tarea de diseño, el equipo genera un documento de arquitectura que será utilizado en la implementación. En SPEM, ¿cómo se clasifica ese documento?",
+    "cuestion": "CalSisSw-T6-27-Pregunta: Al finalizar una tarea de diseño, el equipo genera un documento de arquitectura que se usará en la implementación. En SPEM, ¿cómo se clasifica ese documento?",
     "opciones": [
-      "A. Producto de trabajo.",
-      "B. Tarea.",
-      "C. Rol.",
-      "D. Guía de adaptación."
+      "A. Producto de trabajo: artefacto de entrada o salida de una tarea.",
+      "B. Tarea: actividad concreta que debe ejecutarse dentro del proceso.",
+      "C. Rol: responsable que participa en la ejecución de una tarea.",
+      "D. Guía de adaptación: directrices para ajustar el proceso al proyecto."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T6-28-Pregunta: ¿Qué beneficio del modelado de procesos está relacionado con comparar alternativas de proceso?",
+    "cuestion": "CalSisSw-T6-28-Pregunta: ¿Qué beneficio del modelado de procesos se relaciona con comparar alternativas de proceso?",
     "opciones": [
       "A. La eliminación de la gestión.",
       "B. El soporte a la mejora del proceso.",
@@ -3042,19 +3042,19 @@
   {
     "cuestion": "CalSisSw-T6-29-Pregunta: ¿Qué beneficio del modelado se relaciona con ejecutar actividades mediante herramientas de soporte?",
     "opciones": [
-      "A. La definición de productos de trabajo.",
-      "B. La perspectiva informativa.",
-      "C. La provisión de soporte automático a la ejecución.",
-      "D. La perspectiva organizacional."
+      "A. La definición detallada de los productos de trabajo que genera el proceso.",
+      "B. La perspectiva informativa, que describe los artefactos y sus relaciones.",
+      "C. La provisión de soporte automático a la ejecución de las actividades del proceso.",
+      "D. La perspectiva organizacional, que describe los roles y sus responsabilidades."
     ],
     "solucion": "C"
   },
   {
     "cuestion": "CalSisSw-T6-30-Pregunta: ¿Por qué un modelo de proceso debe contener suficiente información?",
     "opciones": [
-      "A. Para sustituir todas las actividades de gestión.",
-      "B. Para convertirlo en un producto ejecutable necesariamente.",
-      "C. Para impedir que se adapte a otros proyectos.",
+      "A. Para sustituir todas las actividades de gestión del proyecto.",
+      "B. Para convertirlo necesariamente en un producto software ejecutable.",
+      "C. Para impedir que se adapte a las particularidades de otros proyectos.",
       "D. Para que el proceso pueda representarse, entenderse y comunicarse."
     ],
     "solucion": "D"
@@ -3062,25 +3062,25 @@
   {
     "cuestion": "CalSisSw-T6-31-Pregunta: En SPEM, un rol participa en una tarea y produce un documento que después utiliza otra tarea. ¿Cuál es la interpretación correcta de esos tres elementos?",
     "opciones": [
-      "A. El rol es quién, la tarea es el trabajo y el producto de trabajo es el artefacto utilizado o generado.",
-      "B. Los tres términos describen indistintamente una actividad.",
-      "C. El rol es el documento, la tarea es quién lo realiza y el producto de trabajo es la fase.",
-      "D. El rol es el orden temporal, la tarea es la herramienta y el producto es el responsable."
+      "A. Los tres términos describen indistintamente una misma actividad del proceso.",
+      "B. El rol es el documento, la tarea quien lo realiza y el producto de trabajo la fase.",
+      "C. El rol indica quién, la tarea es el trabajo y el producto de trabajo el artefacto.",
+      "D. El rol es el orden temporal, la tarea la herramienta y el producto el responsable."
     ],
-    "solucion": "A"
+    "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T6-32-Pregunta: En una tarea de SPEM, un desarrollador es responsable de realizar una actividad y genera un informe que será utilizado en otra actividad. ¿Qué afirmación describe correctamente la relación?",
+    "cuestion": "CalSisSw-T6-32-Pregunta: En una tarea de SPEM, un desarrollador es responsable de realizar una actividad y genera un informe que será utilizado en otra. ¿Qué afirmación describe correctamente la relación?",
     "opciones": [
-      "A. El rol y el producto de trabajo son elementos equivalentes.",
-      "B. El rol ejecuta o asume la responsabilidad de la tarea; el informe es un producto de trabajo.",
-      "C. La tarea es el responsable y el rol es el resultado documental.",
-      "D. El informe es el rol y la actividad es el producto de trabajo."
+      "A. El rol y el producto de trabajo son elementos equivalentes dentro del modelo.",
+      "B. El rol asume la responsabilidad de la tarea; el informe es un producto de trabajo.",
+      "C. La tarea es el responsable, y el rol es el resultado documental generado.",
+      "D. El informe es el rol, y la actividad es el producto de trabajo generado."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T6-33-Pregunta: En la definición de un proceso, se necesita indicar qué perfil profesional tiene las competencias para revisar los requisitos y quién responde de esa actividad. ¿Qué elemento de SPEM debe definirse?",
+    "cuestion": "CalSisSw-T6-33-Pregunta: Al definir un proceso hay que indicar qué perfil profesional tiene las competencias para revisar los requisitos y quién responde de esa actividad. ¿Qué elemento de SPEM debe definirse?",
     "opciones": [
       "A. Fase.",
       "B. Producto de trabajo.",
@@ -3092,9 +3092,9 @@
   {
     "cuestion": "CalSisSw-T6-34-Pregunta: ¿Qué tipo de soporte puede proporcionar un modelo de procesos a la gestión?",
     "opciones": [
-      "A. Garantiza que todos los proyectos tengan la misma duración.",
-      "B. Elimina la necesidad de monitorizar el proceso.",
-      "C. Sustituye la planificación por ejecución automática.",
+      "A. Garantizar que todos los proyectos tengan la misma duración.",
+      "B. Eliminar la necesidad de monitorizar el proceso.",
+      "C. Sustituir la planificación por ejecución automática.",
       "D. Soporte y control de la gestión del proceso."
     ],
     "solucion": "D"
@@ -3103,74 +3103,74 @@
     "cuestion": "CalSisSw-T6-35-Pregunta: ¿Cuál es una razón para reutilizar procesos bien definidos?",
     "opciones": [
       "A. Aprovechar prácticas efectivas y adaptarlas a nuevos proyectos.",
-      "B. Impedir la comparación de procesos alternativos.",
-      "C. Eliminar la necesidad de gestionar productos de trabajo.",
-      "D. Evitar que los equipos comprendan el proceso."
+      "B. Impedir la comparación de procesos alternativos entre distintos equipos.",
+      "C. Eliminar la necesidad de gestionar los productos de trabajo generados.",
+      "D. Evitar que los equipos comprendan con claridad el proceso definido."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T6-36-Pregunta: ¿Qué relación existe entre proceso software y productos de trabajo?",
+    "cuestion": "CalSisSw-T6-36-Pregunta: ¿Qué relación existe entre el proceso software y los productos de trabajo?",
     "opciones": [
-      "A. Los productos de trabajo son exclusivamente personas.",
-      "B. El proceso produce o manipula elementos como planes, diseños, código, pruebas y manuales.",
-      "C. Los productos de trabajo no forman parte del proceso.",
-      "D. Los productos de trabajo son siempre herramientas externas."
+      "A. Los productos de trabajo son exclusivamente personas que ejecutan el proceso.",
+      "B. El proceso produce o manipula planes, diseños, código, pruebas y manuales.",
+      "C. Los productos de trabajo no forman parte del proceso y se gestionan aparte.",
+      "D. Los productos de trabajo son siempre herramientas externas al equipo."
     ],
     "solucion": "B"
   },
   {
     "cuestion": "CalSisSw-T6-37-Pregunta: Una empresa quiere comparar dos formas de organizar las pruebas antes de decidir cuál implantar. ¿Qué perspectiva o beneficio del modelado de procesos le permite analizar alternativas?",
     "opciones": [
-      "A. Generación automática de código fuente.",
-      "B. Sustitución de la gestión del proyecto.",
-      "C. Soporte a la mejora del proceso.",
-      "D. Eliminación de la necesidad de roles."
+      "A. La generación automática de código fuente.",
+      "B. La sustitución de la gestión del proyecto.",
+      "C. El soporte a la mejora del proceso.",
+      "D. La eliminación de la necesidad de roles."
     ],
     "solucion": "C"
   },
   {
     "cuestion": "CalSisSw-T6-38-Pregunta: Un modelo establece que una tarea genera un informe y que ese informe es entrada de la siguiente actividad. ¿Qué diferencia permite entender la perspectiva informativa frente a la comportamental?",
     "opciones": [
-      "A. La informativa asigna personas; la comportamental asigna herramientas.",
-      "B. Ambas perspectivas son equivalentes.",
-      "C. La informativa representa objetivos; la comportamental representa costes.",
-      "D. La informativa representa los artefactos y sus relaciones; la comportamental representa secuencias, condiciones y estados."
+      "A. La informativa asigna personas a las tareas, y la comportamental asigna herramientas.",
+      "B. Ambas perspectivas son equivalentes y describen exactamente la misma información.",
+      "C. La informativa representa objetivos de negocio, y la comportamental representa costes.",
+      "D. La informativa describe artefactos y sus relaciones; la comportamental, secuencias y estados."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T6-39-Pregunta: Un equipo crea una descripción reutilizable de su proceso de pruebas y posteriormente la adapta a proyectos con distinto tamaño y criticidad. ¿Qué capacidad de SPEM está aprovechando?",
+    "cuestion": "CalSisSw-T6-39-Pregunta: Un equipo crea una descripción reutilizable de su proceso de pruebas y la adapta después a proyectos de distinto tamaño y criticidad. ¿Qué capacidad de SPEM aprovecha?",
     "opciones": [
-      "A. Definir y reutilizar contenidos o patrones de proceso.",
-      "B. Medir directamente la satisfacción del usuario.",
-      "C. Certificar el producto software.",
-      "D. Generar automáticamente todos los casos de prueba."
+      "A. Definir y reutilizar contenidos y patrones de proceso entre proyectos distintos.",
+      "B. Medir directamente la satisfacción del usuario final con cada nueva entrega.",
+      "C. Certificar el producto software frente a una norma de calidad externa y reconocida.",
+      "D. Generar automáticamente todos los casos de prueba necesarios para el proyecto."
     ],
     "solucion": "A"
   },
   {
     "cuestion": "CalSisSw-T6-40-Pregunta: ¿Qué problema pretende resolver una descripción común de procesos como la que ofrece SPEM?",
     "opciones": [
-      "A. La falta de herramientas de medición de producto.",
+      "A. La falta de herramientas de medición para evaluar la calidad del producto.",
       "B. La falta de una forma común de representar cómo se desarrolla un proyecto.",
-      "C. La inexistencia de modelos de calidad en uso.",
-      "D. La ausencia de lenguajes de programación estandarizados."
+      "C. La inexistencia de modelos de calidad en uso para usuarios finales.",
+      "D. La ausencia de lenguajes de programación estandarizados para el equipo."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T6-41-Pregunta: ¿Cuál de las siguientes afirmaciones es correcta sobre un proceso software?",
+    "cuestion": "CalSisSw-T6-41-Pregunta: ¿Cuál de las siguientes afirmaciones sobre un proceso software es correcta?",
     "opciones": [
-      "A. Se limita a la fase de implementación.",
-      "B. Solo comprende las actividades de gestión económica.",
-      "C. Incluye actividades y prácticas para desarrollar y mantener software y sus productos asociados.",
-      "D. Es únicamente la secuencia de instrucciones del programa."
+      "A. Se limita a la fase de implementación y a la escritura del código fuente.",
+      "B. Solo comprende las actividades de gestión económica y financiera del proyecto.",
+      "C. Incluye actividades y prácticas para desarrollar y mantener software y sus productos.",
+      "D. Es únicamente la secuencia de instrucciones que ejecuta el programa informático."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T7-11-Pregunta: Una organización necesita un marco común que describa los procesos desde la adquisición y el desarrollo hasta la operación y el mantenimiento del software. ¿Qué estándar del ciclo de vida proporciona ese marco?",
+    "cuestion": "CalSisSw-T7-11-Pregunta: Una organización necesita un marco común que describa los procesos desde la adquisición y el desarrollo hasta la operación y el mantenimiento del software. ¿Qué estándar lo proporciona?",
     "opciones": [
       "A. ISO/IEC 33002.",
       "B. ISO 9004.",
@@ -3190,7 +3190,7 @@
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T7-13-Pregunta: Una empresa encarga el desarrollo de un sistema a un proveedor externo. ¿Qué proceso de acuerdo de ISO/IEC 12207 debe realizar la organización que necesita el producto?",
+    "cuestion": "CalSisSw-T7-13-Pregunta: Una empresa encarga el desarrollo de un sistema a un proveedor externo. ¿Qué proceso de acuerdo de ISO/IEC 12207 debe llevar a cabo la organización que necesita el producto?",
     "opciones": [
       "A. Verificación.",
       "B. Adquisición.",
@@ -3200,12 +3200,12 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T7-14-Pregunta: Una organización mantiene un repositorio de conocimiento, gestiona la formación del personal y administra la cartera de proyectos. ¿En qué categoría de ISO/IEC 12207 se ubican estas actividades?",
+    "cuestion": "CalSisSw-T7-14-Pregunta: Una organización mantiene un repositorio de conocimiento, gestiona la formación del personal y administra su cartera de proyectos. ¿En qué categoría de ISO/IEC 12207 se ubican estas actividades?",
     "opciones": [
-      "A. Procesos de gestión técnica.",
-      "B. Procesos de acuerdo.",
-      "C. Procesos organizacionales de proyecto.",
-      "D. Procesos técnicos."
+      "A. Procesos de gestión técnica, que controlan la ejecución y los riesgos del proyecto.",
+      "B. Procesos de acuerdo, que regulan la adquisición y el suministro de productos.",
+      "C. Procesos organizacionales de proyecto, que dan soporte a la gestión de la organización.",
+      "D. Procesos técnicos, que construyen, verifican y mantienen el producto software."
     ],
     "solucion": "C"
   },
@@ -3230,17 +3230,17 @@
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T7-17-Pregunta: Un proyecto tiene requisitos muy estables y una secuencia de fases con revisiones formales al finalizar cada una. ¿Qué modelo de ciclo de vida representa mejor esta organización?",
+    "cuestion": "CalSisSw-T7-17-Pregunta: Un proyecto tiene requisitos muy estables y una secuencia de fases con revisiones formales al terminar cada una. ¿Qué modelo de ciclo de vida lo representa mejor?",
     "opciones": [
       "A. Modelo incremental.",
-      "B. Modelo en cascada.",
+      "B. Modelo en espiral.",
       "C. Modelo ágil.",
-      "D. Modelo en espiral."
+      "D. Modelo en cascada."
     ],
-    "solucion": "B"
+    "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T7-18-Pregunta: Un cliente conoce con precisión los requisitos y espera pocos cambios durante el desarrollo. El contrato exige aprobar cada fase antes de iniciar la siguiente. ¿Qué modelo de ciclo de vida se ajusta mejor a este contexto?",
+    "cuestion": "CalSisSw-T7-18-Pregunta: Un cliente conoce con precisión los requisitos y espera pocos cambios durante el desarrollo. El contrato exige aprobar cada fase antes de iniciar la siguiente. ¿Qué modelo se ajusta mejor?",
     "opciones": [
       "A. Modelo en espiral.",
       "B. Modelo incremental.",
@@ -3250,7 +3250,7 @@
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T7-19-Pregunta: Un cliente recibe primero una versión que incluye las funciones esenciales y, posteriormente, nuevas versiones que incorporan funcionalidades adicionales. ¿Qué modelo describe este desarrollo?",
+    "cuestion": "CalSisSw-T7-19-Pregunta: Un cliente recibe primero una versión con las funciones esenciales y, después, nuevas versiones que incorporan funcionalidades adicionales. ¿Qué modelo describe este desarrollo?",
     "opciones": [
       "A. Modelo en espiral.",
       "B. Modelo de generación automática.",
@@ -3260,7 +3260,7 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T7-20-Pregunta: Un proveedor necesita entregar pronto una primera versión operativa y añadir funcionalidades en entregas sucesivas. ¿Qué modelo de ciclo de vida ofrece esta posibilidad de forma explícita?",
+    "cuestion": "CalSisSw-T7-20-Pregunta: Un proveedor necesita entregar pronto una primera versión operativa y añadir funcionalidades en entregas sucesivas. ¿Qué modelo ofrece esta posibilidad de forma explícita?",
     "opciones": [
       "A. Modelo incremental.",
       "B. Modelo en cascada.",
@@ -3280,7 +3280,7 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T7-22-Pregunta: En un proyecto con alta incertidumbre tecnológica, el equipo revisa objetivos, alternativas y riesgos antes de decidir qué construir en la siguiente iteración. ¿Qué modelo está aplicando?",
+    "cuestion": "CalSisSw-T7-22-Pregunta: En un proyecto con alta incertidumbre tecnológica, el equipo revisa objetivos, alternativas y riesgos antes de decidir qué construir en la siguiente iteración. ¿Qué modelo aplica?",
     "opciones": [
       "A. Modelo incremental puro.",
       "B. Modelo de generación automática.",
@@ -3290,7 +3290,7 @@
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T7-23-Pregunta: Un equipo desarrolla un sistema orientado a objetos mediante iteraciones, solapa actividades de análisis y diseño y reutiliza bibliotecas de clases y componentes. ¿Qué rasgo de estos modelos está poniendo en práctica?",
+    "cuestion": "CalSisSw-T7-23-Pregunta: Un equipo desarrolla un sistema orientado a objetos mediante iteraciones, solapa actividades de análisis y diseño y reutiliza bibliotecas de clases. ¿Qué rasgo de estos modelos pone en práctica?",
     "opciones": [
       "A. Separación absoluta entre análisis y diseño.",
       "B. Eliminación de la validación con usuarios.",
@@ -3300,7 +3300,7 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T9-07-Pregunta: La dirección de un proyecto quiere utilizar mediciones para conocer el estado actual, anticipar problemas y valorar si las acciones correctivas han funcionado. ¿Qué propósito general de la medición del software refleja este uso?",
+    "cuestion": "CalSisSw-T9-07-Pregunta: La dirección de un proyecto quiere usar mediciones para conocer el estado actual, anticipar problemas y valorar si las acciones correctivas han funcionado. ¿Qué propósito general de la medición del software refleja este uso?",
     "opciones": [
       "A. Entender, controlar y mejorar los procesos y productos.",
       "B. Evitar recopilar datos durante el proyecto.",
@@ -3312,15 +3312,15 @@
   {
     "cuestion": "CalSisSw-T9-08-Pregunta: ¿Qué diferencia existe entre medición y métrica según los apuntes?",
     "opciones": [
-      "A. La medición solo se aplica a personas y la métrica solo a costes.",
-      "B. La medición asigna números o símbolos a atributos; una métrica es un método y escala cuantitativos para determinar una característica.",
-      "C. Ambos términos se definen como sinónimos exactos.",
-      "D. La medición es una herramienta comercial y la métrica un estándar de proceso."
+      "A. La medición solo se aplica a personas, y la métrica solo a los costes del proyecto.",
+      "B. La medición asigna números o símbolos a atributos; la métrica es el método y la escala para medir.",
+      "C. Ambos términos son sinónimos exactos y se usan indistintamente en los apuntes.",
+      "D. La medición es una herramienta comercial de pago, y la métrica un estándar de proceso."
     ],
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T9-09-Pregunta: En un inventario, los proyectos se clasifican por tecnología utilizada (Java, Python o C#), sin establecer que una categoría sea superior a otra. ¿Qué escala de medición se utiliza?",
+    "cuestion": "CalSisSw-T9-09-Pregunta: En un inventario, los proyectos se clasifican por tecnología (Java, Python o C#) sin que una categoría sea superior a otra. ¿Qué escala se utiliza?",
     "opciones": [
       "A. Ordinal.",
       "B. De razón.",
@@ -3330,7 +3330,7 @@
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T9-10-Pregunta: Un equipo clasifica la prioridad de defectos como baja, media, alta y crítica. Se conoce el orden, pero no que la distancia entre niveles sea equivalente. ¿Qué escala está utilizando?",
+    "cuestion": "CalSisSw-T9-10-Pregunta: Un equipo clasifica la prioridad de los defectos como baja, media, alta y crítica. Conoce el orden, pero no que la distancia entre niveles sea equivalente. ¿Qué escala usa?",
     "opciones": [
       "A. Nominal.",
       "B. Absoluta.",
@@ -3340,19 +3340,19 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T9-11-Pregunta: Se registran temperaturas en grados Celsius para estudiar la sala de servidores. ¿Por qué no puede afirmarse que 20 °C representa el doble de temperatura que 10 °C?",
+    "cuestion": "CalSisSw-T9-11-Pregunta: Se registran temperaturas en grados Celsius para estudiar la sala de servidores. ¿Por qué no puede afirmarse que 20 °C es el doble de temperatura que 10 °C?",
     "opciones": [
       "A. Porque no existe un cero absoluto que permita interpretar proporciones.",
-      "B. Porque los valores son categorías nominales.",
-      "C. Porque la escala no permite ordenar los valores.",
-      "D. Porque la escala solo admite números naturales."
+      "B. Porque los valores de temperatura son categorías nominales sin orden.",
+      "C. Porque la escala de temperaturas no permite ordenar los valores registrados.",
+      "D. Porque la escala de temperaturas solo admite números naturales enteros."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T9-12-Pregunta: Una herramienta registra el número de defectos encontrados por versión. Una versión con 20 defectos tiene el doble que otra con 10. ¿Qué propiedad de la escala hace válida esa comparación?",
+    "cuestion": "CalSisSw-T9-12-Pregunta: Una herramienta registra los defectos por versión. Una versión con 20 defectos tiene el doble que otra con 10. ¿Qué propiedad de la escala hace válida esa comparación?",
     "opciones": [
-      "A. La ausencia de orden.",
+      "A. La ausencia de orden entre los valores.",
       "B. La existencia de un cero absoluto.",
       "C. La equivalencia de categorías nominales.",
       "D. La imposibilidad de comparar proporciones."
@@ -3362,15 +3362,15 @@
   {
     "cuestion": "CalSisSw-T9-13-Pregunta: ¿Qué caracteriza a una escala absoluta?",
     "opciones": [
-      "A. Solo permite expresar valoraciones subjetivas.",
-      "B. No dispone de cero absoluto.",
+      "A. Solo permite expresar valoraciones subjetivas de los evaluadores del proyecto.",
+      "B. No dispone de un cero absoluto que sirva de referencia para comparar valores.",
       "C. Utiliza números naturales para contar elementos con una unidad única y natural.",
-      "D. Utiliza categorías sin orden."
+      "D. Utiliza categorías sin ningún orden entre los elementos de la clasificación."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T9-14-Pregunta: En un proyecto se registra el lenguaje utilizado por cada módulo, sin ordenar los lenguajes por calidad ni rendimiento. ¿Qué escala describe esos datos?",
+    "cuestion": "CalSisSw-T9-14-Pregunta: En un proyecto se registra el lenguaje usado por cada módulo, sin ordenar los lenguajes por calidad ni rendimiento. ¿Qué escala describe esos datos?",
     "opciones": [
       "A. Intervalo.",
       "B. Razón.",
@@ -3383,14 +3383,14 @@
     "cuestion": "CalSisSw-T9-15-Pregunta: Los usuarios valoran la facilidad de uso como «baja», «media» o «alta». ¿Qué puede concluirse directamente de esos datos?",
     "opciones": [
       "A. Que las categorías pueden ordenarse, pero no se conoce la distancia exacta entre ellas.",
-      "B. Que la distancia entre baja y media es igual a la de media y alta.",
-      "C. Que alta representa el triple de baja.",
-      "D. Que existe un cero absoluto."
+      "B. Que la distancia entre baja y media es igual a la distancia entre media y alta.",
+      "C. Que la categoría alta representa el triple de la categoría baja en facilidad.",
+      "D. Que la escala de facilidad de uso tiene un cero absoluto de referencia."
     ],
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T9-16-Pregunta: Un responsable de calidad define primero qué quiere conocer sobre el proyecto, después formula preguntas para concretar ese objetivo y finalmente selecciona medidas para responderlas. ¿Qué estructura metodológica está siguiendo?",
+    "cuestion": "CalSisSw-T9-16-Pregunta: Un responsable de calidad define primero qué quiere conocer del proyecto, formula preguntas para concretar ese objetivo y selecciona medidas para responderlas. ¿Qué estructura metodológica sigue?",
     "opciones": [
       "A. MOOSE.",
       "B. GQM.",
@@ -3400,9 +3400,9 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T9-17-Pregunta: Una organización quiere medir si la tasa de defectos de sus versiones ha disminuido tras introducir revisiones. En GQM, ¿qué representa el nivel Goal?",
+    "cuestion": "CalSisSw-T9-17-Pregunta: Una organización quiere medir si la tasa de defectos de sus versiones ha disminuido tras introducir revisiones. En GQM, ¿qué representa el nivel «goal»?",
     "opciones": [
-      "A. La herramienta usada para registrar defectos.",
+      "A. La herramienta usada para registrar los defectos.",
       "B. La pregunta concreta que se responde con los datos.",
       "C. El objetivo de medición que orienta el análisis.",
       "D. El valor numérico obtenido por cada métrica."
@@ -3412,15 +3412,15 @@
   {
     "cuestion": "CalSisSw-T9-18-Pregunta: Para evaluar el objetivo «reducir los defectos», el equipo formula preguntas como «¿qué módulos concentran más defectos?» y «¿cómo evoluciona la tasa por versión?». ¿Qué nivel de GQM está construyendo?",
     "opciones": [
-      "A. Goal.",
-      "B. Indicator.",
-      "C. Metric.",
-      "D. Question."
+      "A. Goal: el objetivo general que se quiere alcanzar con la medición.",
+      "B. Indicator: la representación que facilita interpretar los datos.",
+      "C. Metric: el valor medido que se obtiene de cada dato recogido.",
+      "D. Question: la pregunta concreta que concreta el objetivo de medición."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T9-19-Pregunta: Para responder a la pregunta «¿cómo evoluciona la tasa de defectos?», el equipo calcula defectos por cada mil líneas de código. En GQM, ¿qué representa ese cálculo?",
+    "cuestion": "CalSisSw-T9-19-Pregunta: Para responder a «¿cómo evoluciona la tasa de defectos?», el equipo calcula los defectos por cada mil líneas de código. En GQM, ¿qué representa ese cálculo?",
     "opciones": [
       "A. Metric.",
       "B. Context.",
@@ -3430,12 +3430,12 @@
     "solucion": "A"
   },
   {
-    "cuestion": "CalSisSw-T9-20-Pregunta: Al formular un objetivo GQM, el equipo identifica qué objeto se estudia, con qué propósito, desde qué enfoque de calidad, desde qué perspectiva y en qué contexto. ¿Qué está completando?",
+    "cuestion": "CalSisSw-T9-20-Pregunta: Al formular un objetivo GQM, el equipo identifica el objeto estudiado, el propósito, el enfoque de calidad, la perspectiva y el contexto. ¿Qué está completando?",
     "opciones": [
-      "A. La fase de recopilación de datos.",
-      "B. La plantilla de definición de objetivos.",
-      "C. El informe final de evaluación.",
-      "D. La escala de medición."
+      "A. La fase de recopilación de datos del programa de medición.",
+      "B. La plantilla de definición de objetivos GQM con sus cinco elementos.",
+      "C. El informe final de evaluación que se presenta a la dirección.",
+      "D. La escala de medición que se aplica a cada una de las métricas."
     ],
     "solucion": "B"
   },
@@ -3450,22 +3450,22 @@
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T9-22-Pregunta: En la fase de definición de GQM, un equipo ya ha seleccionado el proyecto y el área de mejora. ¿Qué trabajo debe realizar a continuación?",
+    "cuestion": "CalSisSw-T9-22-Pregunta: En la fase de definición de GQM, el equipo ya ha seleccionado el proyecto y el área de mejora. ¿Qué trabajo debe hacer a continuación?",
     "opciones": [
-      "A. Presentar el informe final a la dirección.",
-      "B. Recopilar datos sin haber definido qué se medirá.",
-      "C. Cerrar el programa de medición.",
-      "D. Definir objetivos, preguntas e hipótesis y establecer las métricas."
+      "A. Presentar el informe final de resultados a la dirección del proyecto.",
+      "B. Recopilar datos de forma inmediata sin haber definido qué se medirá.",
+      "C. Cerrar el programa de medición y archivar la documentación generada.",
+      "D. Definir objetivos, preguntas y métricas que los respondan."
     ],
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T9-23-Pregunta: Antes de comenzar la recopilación de datos de GQM, el equipo forma a los participantes y prepara los mecanismos de recogida. ¿Qué objetivo persigue esta actividad?",
+    "cuestion": "CalSisSw-T9-23-Pregunta: Antes de empezar la recopilación de datos de GQM, el equipo forma a los participantes y prepara los mecanismos de recogida. ¿Qué objetivo persigue esta actividad?",
     "opciones": [
-      "A. Asegurar que la obtención de datos se realice de forma consistente con el plan de medición.",
-      "B. Cambiar los objetivos de medición después de cada observación.",
-      "C. Sustituir las preguntas por indicadores.",
-      "D. Interpretar resultados que todavía no se han recogido."
+      "A. Asegurar que la obtención de datos sea coherente con el plan de medición.",
+      "B. Ajustar los objetivos de medición tras cada observación registrada en el proyecto.",
+      "C. Sustituir las preguntas del plan de medición por indicadores de rendimiento.",
+      "D. Interpretar y publicar resultados que todavía no se han recogido ni validado."
     ],
     "solucion": "A"
   },
@@ -3480,21 +3480,21 @@
     "solucion": "B"
   },
   {
-    "cuestion": "CalSisSw-T9-25-Pregunta: ¿Qué finalidad tiene GQ(I)M al introducir explícitamente indicadores?",
+    "cuestion": "CalSisSw-T9-25-Pregunta: ¿Qué finalidad tiene GQ(I)M al introducir explícitamente los indicadores?",
     "opciones": [
-      "A. Convertir las métricas en actividades de desarrollo.",
-      "B. Sustituir los objetivos por métricas aisladas.",
-      "C. Proporcionar indicadores que faciliten interpretar y representar la información para responder preguntas.",
-      "D. Eliminar la necesidad de preguntas."
+      "A. Convertir las métricas en actividades de desarrollo que se integran en el proyecto.",
+      "B. Sustituir los objetivos de medición por métricas aisladas que no responden a preguntas.",
+      "C. Facilitar la interpretación y representación de la información para responder preguntas.",
+      "D. Eliminar la necesidad de formular preguntas, porque los datos ya responden por sí solos."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T9-26-Pregunta: Una empresa selecciona las métricas no por disponibilidad inmediata, sino porque necesita responder preguntas de gestión sobre costes, progreso, calidad y satisfacción. ¿Qué enfoque describe mejor PSM?",
+    "cuestion": "CalSisSw-T9-26-Pregunta: Una empresa elige sus métricas no por su disponibilidad inmediata, sino porque necesita responder a preguntas de gestión sobre costes, progreso, calidad y satisfacción. ¿Qué enfoque describe mejor PSM?",
     "opciones": [
-      "A. Medición de la satisfacción estética de la interfaz.",
-      "B. Evaluación de conformidad para obtener una certificación ISO.",
-      "C. Medición exclusiva de líneas de código.",
+      "A. Medición de la satisfacción estética de la interfaz según la opinión de los usuarios.",
+      "B. Evaluación de conformidad para obtener una certificación ISO del sistema de gestión.",
+      "C. Medición exclusiva de líneas de código fuente, sin considerar otros aspectos del proyecto.",
       "D. Medición centrada en necesidades de información para apoyar decisiones de gestión."
     ],
     "solucion": "D"
@@ -3522,15 +3522,15 @@
   {
     "cuestion": "CalSisSw-T9-29-Pregunta: Un equipo entrega más funcionalidades, pero también aumenta el esfuerzo empleado. Para comparar su rendimiento, ¿qué expresa la productividad del proyecto?",
     "opciones": [
-      "A. El número de personas asignadas al proyecto.",
-      "B. La cantidad de defectos críticos pendientes.",
+      "A. El número de personas asignadas al proyecto, independientemente de su dedicación.",
+      "B. La cantidad de defectos críticos pendientes de resolver en la versión actual.",
       "C. La relación entre el resultado producido y los recursos o esfuerzo empleados.",
-      "D. La duración total sin considerar el resultado."
+      "D. La duración total del proyecto, sin considerar el resultado producido por el equipo."
     ],
     "solucion": "C"
   },
   {
-    "cuestion": "CalSisSw-T9-30-Pregunta: En una revisión se comparan módulos por el número de líneas de código fuente, sin ponderar su complejidad ni funcionalidad. ¿Qué métrica se está utilizando?",
+    "cuestion": "CalSisSw-T9-30-Pregunta: En una revisión se comparan módulos por su número de líneas de código fuente, sin ponderar su complejidad ni su funcionalidad. ¿Qué métrica se utiliza?",
     "opciones": [
       "A. WMC.",
       "B. DIT.",
@@ -3540,7 +3540,7 @@
     "solucion": "D"
   },
   {
-    "cuestion": "CalSisSw-T9-31-Pregunta: Una clase tiene varios métodos con complejidades distintas. El equipo calcula la suma de las complejidades de sus métodos para estimar el esfuerzo de comprensión y prueba. ¿Qué métrica MOOSE está utilizando?",
+    "cuestion": "CalSisSw-T9-31-Pregunta: Una clase tiene varios métodos con complejidades distintas, y el equipo necesita un indicador global de esa complejidad para estimar el esfuerzo de comprensión y prueba. ¿Qué métrica MOOSE usa?",
     "opciones": [
       "A. WMC.",
       "B. NOC.",
