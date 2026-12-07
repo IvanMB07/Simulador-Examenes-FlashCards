@@ -187,6 +187,16 @@ button.danger{background:linear-gradient(110deg,#ff896c,#db4c50)!important;color
 .exam-mode-label{color:var(--amber-bright);font-weight:750}
 .timer-pill{margin-left:auto;display:inline-flex;align-items:center;gap:7px;padding:5px 10px;border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.035);color:var(--text)}
 .timer-pill strong{font-variant-numeric:tabular-nums}
+.voice-toggle{display:inline-flex;align-items:center;gap:7px;padding:5px 10px;border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.035);color:var(--muted);font-size:.78rem;font-weight:700;transition:all .15s}
+.voice-toggle:hover:not(:disabled){border-color:var(--amber);color:var(--amber-bright);background:rgba(255,148,24,.1)}
+.voice-toggle[aria-pressed="true"]{border-color:var(--amber);background:linear-gradient(110deg,rgba(255,145,20,.24),rgba(255,145,20,.07));color:var(--amber-bright)}
+.voice-toggle[aria-pressed="true"] .voice-icon{color:var(--amber-bright)}
+.voice-toggle:disabled{opacity:.42;cursor:not-allowed}
+.voice-toggle.voice-error{border-color:var(--red);background:rgba(255,108,120,.15);color:var(--red)}
+.voice-toggle.voice-error .voice-icon{color:var(--red)}
+.voice-icon{font-size:1rem}
+.voice-label{display:none}
+@media(min-width:480px){.voice-label{display:inline}}
 .progress-track{display:flex;align-items:center;gap:12px;margin:13px 0 20px}
 .progress{height:8px;flex:1;margin:0;overflow:hidden;border-radius:99px;background:#49362a}
 .progress div{height:100%;width:0;border-radius:inherit;background:linear-gradient(90deg,#ff8a08,#ffc05d);transition:width .2s}

@@ -1,5 +1,6 @@
 import { StorageAdapter, ProfileManager, ExamHistory, SessionStore, FailedQuestionStore, ExamEngine, QuestionHistoryStore, extractTopic, getAvailableTopics, shuffle, correctOptionIndices } from '../common/simulador-core.js';
 import { isFirebaseConfigured } from '../common/firebase/firebase-config.js';
+import { VoiceAnswerService } from '../common/voice-answer-service.js';
 
 const CONFIG = {
   id: 'CalSisSw',
@@ -43,6 +44,7 @@ let keyboardOptionIndex = 0;
 let finishConfirmationAt = 0;
 let finishToastTimer = null;
 let activeReviewFilter = 'all';
+let voiceService = null;
 const DEFAULT_PREFERENCES = { selectedTopics: [], orderByTopic: false, shuffleAnswers: false, autoAdvanceExam: false };
 function readPreferences() {
   return { ...DEFAULT_PREFERENCES, ...storage.read('preferences',profiles.activeId,{}) };
@@ -161,6 +163,15 @@ function requestFinish() {
   finishToastTimer=setTimeout(()=>{finishConfirmationAt=0;$('finishConfirmToast').hidden=true;},3500);
 }
 
+function showToast(message) {
+  const toast=$('finishConfirmToast');
+  if(!toast)return;
+  toast.textContent=message;
+  toast.hidden=false;
+  clearTimeout(finishToastTimer);
+  finishToastTimer=setTimeout(()=>{toast.hidden=true;},4000);
+}
+
 function show(id) {
   ['menu','exam','results','history'].forEach(view=>$(view).hidden=view!==id);
   document.body.dataset.view=id;
@@ -175,6 +186,7 @@ function navigateToView(view,targetId=null) {
     engine=null;
     state=null;
   }
+  if(voiceService){voiceService.dispose();voiceService=null;}
   if (view==='history') {
     renderHistory();
     show('history');
@@ -255,9 +267,15 @@ function renderHome() {
 }
 function update(stateValue, finished=null) {
   state=stateValue;
-  if(finished){lastResult=finished;renderResults(finished);renderHome();show('results');return;}
+  if(finished){
+    lastResult=finished;
+    if(voiceService){voiceService.deactivate();}
+    renderResults(finished);renderHome();show('results');return;
+  }
   if(!state)return;
   show('exam');
+  // Actualizar índice de pregunta actual en el servicio de voz
+  if(voiceService){voiceService.setCurrentQuestionIndex(state.current);}
   const q=state.questions[state.current];
   $('questionCount').textContent=`Pregunta ${state.current+1} de ${state.questions.length}`;
   const questionId=q.id??q.codigo??'';
@@ -314,6 +332,7 @@ function update(stateValue, finished=null) {
 }
 function start(mode,restored=null){
   if(engine)engine.dispose();
+  if(voiceService){voiceService.dispose();voiceService=null;}
   if(mode==='exam'&&questions.length<CONFIG.examQuestionCount){
     alert('El examen requiere '+CONFIG.examQuestionCount+' preguntas. Actualmente hay '+questions.length+'.');
     return;
@@ -333,6 +352,62 @@ function start(mode,restored=null){
     preferencesProvider:readPreferences,
     onChange:update
   });
+  // Inicializar servicio de voz
+  voiceService=new VoiceAnswerService({
+    lang:'es-ES',
+    validOptions:['A','B','C','D'],
+    onResult:(index)=>engine?.answer(index),
+    onError:(err)=>{
+      const btn=$('voiceToggle');
+      if(!btn)return;
+      if(err.fatal){
+        // Solo deshabilitar permanentemente para errores "irrecuperables" sin acción del usuario
+        const permanentErrors=['not-allowed','audio-capture','bad-grammar','language-not-supported','service-not-allowed'];
+        const isPermanent=permanentErrors.includes(err.code);
+        if(isPermanent){
+          btn.disabled=true;
+          btn.setAttribute('aria-pressed','false');
+          btn.title=err.message;
+          btn.classList.add('voice-error');
+        }else{
+          // Errores recuperables (network agotado, etc.): permitir reintento manual
+          btn.disabled=false;
+          btn.setAttribute('aria-pressed','false');
+          btn.title=err.message+' Pulsa para reintentar.';
+          btn.classList.add('voice-error');
+        }
+        showToast(err.message);
+      }else{
+        // Error no fatal (network con reintentos): mantener botón activo
+        btn.disabled=false;
+        btn.title=err.message;
+        btn.classList.add('voice-error');
+      }
+    },
+    onStateChange:(active,err)=>{
+      const btn=$('voiceToggle');
+      if(!btn)return;
+      btn.setAttribute('aria-pressed',String(active));
+      if(err){
+        btn.title=err.message;
+        btn.classList.add('voice-error');
+      }else{
+        btn.classList.remove('voice-error');
+        btn.title=active?'Voz activada. Pulsa para desactivar.':'Voz desactivada. Pulsa para activar.';
+      }
+    }
+  });
+  // Mostrar/ocultar botón según soporte de API
+  const btn=$('voiceToggle');
+  if(btn){
+    btn.hidden=!voiceService.isSupported;
+    if(voiceService.isSupported){
+      btn.disabled=false;
+      btn.setAttribute('aria-pressed','false');
+      btn.title='Voz desactivada. Pulsa para activar.';
+      btn.classList.remove('voice-error');
+    }
+  }
   try {
     engine.start(mode,restored);
   } catch(error) {
@@ -499,6 +574,7 @@ $('startOfficialExam').addEventListener('click',()=>start('official'));
 $('previous').addEventListener('click',()=>engine.move(-1));
 $('next').addEventListener('click',()=>engine.move(1));
 $('finish').addEventListener('click',requestFinish);
+$('voiceToggle')?.addEventListener('click',()=>voiceService?.toggle());
 $('toggleAllTopics').addEventListener('click',()=>{
   const checkboxes=[...$('topicFilters').querySelectorAll('input[type="checkbox"]')];
   const available=checkboxes.map(input=>Number(input.value)).filter(Number.isInteger);
