@@ -397,17 +397,9 @@ function start(mode,restored=null){
       }
     }
   });
-  // Mostrar/ocultar botón según soporte de API
+  // Reconocimiento por voz aparcado: mantener el control oculto.
   const btn=$('voiceToggle');
-  if(btn){
-    btn.hidden=!voiceService.isSupported;
-    if(voiceService.isSupported){
-      btn.disabled=false;
-      btn.setAttribute('aria-pressed','false');
-      btn.title='Voz desactivada. Pulsa para activar.';
-      btn.classList.remove('voice-error');
-    }
-  }
+  if(btn) btn.hidden=true;
   try {
     engine.start(mode,restored);
   } catch(error) {
