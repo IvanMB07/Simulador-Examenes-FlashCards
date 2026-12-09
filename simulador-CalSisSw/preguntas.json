@@ -3568,5 +3568,605 @@
       "D. DIT."
     ],
     "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF83-Pregunta: David Garvin clasificó las definiciones de calidad en cinco enfoques. ¿En cuál encaja la definición 'calidad es la conformidad con las especificaciones'?",
+    "opciones": [
+      "A. Enfoque trascendente.",
+      "B. Enfoque basado en el usuario.",
+      "C. Enfoque basado en la fabricación.",
+      "D. Enfoque basado en el valor."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF84-Pregunta: Uno de los 14 puntos de Deming para la gestión de la calidad recomienda…",
+    "opciones": [
+      "A. Aumentar la inspección final para detectar todos los defectos.",
+      "B. Dejar de depender de la inspección masiva e incorporar la calidad desde el principio.",
+      "C. Fijar cuotas numéricas de producción para cada trabajador.",
+      "D. Elegir siempre al proveedor más barato."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF85-Pregunta: ¿Qué autor acuñó el concepto de 'Control Total de la Calidad' (Total Quality Control), que extiende la responsabilidad de la calidad a todos los departamentos de la empresa?",
+    "opciones": [
+      "A. Armand V. Feigenbaum.",
+      "B. Walter A. Shewhart.",
+      "C. Genichi Taguchi.",
+      "D. Philip B. Crosby."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF86-Pregunta: Además del diagrama causa-efecto, Kaoru Ishikawa es conocido por impulsar…",
+    "opciones": [
+      "A. Los gráficos de control estadístico.",
+      "B. La regla del 80-20.",
+      "C. Los círculos de calidad.",
+      "D. El modelo de excelencia EFQM."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF87-Pregunta: ¿A qué autor se asocian el lema 'cero defectos' y la idea de que 'la calidad es gratis'?",
+    "opciones": [
+      "A. Joseph M. Juran.",
+      "B. Philip B. Crosby.",
+      "C. W. Edwards Deming.",
+      "D. Kaoru Ishikawa."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF88-Pregunta: Walter A. Shewhart, considerado el padre del control estadístico de la calidad, es conocido especialmente por…",
+    "opciones": [
+      "A. Los gráficos de control.",
+      "B. El diagrama de Pareto.",
+      "C. La función de pérdida.",
+      "D. Los círculos de calidad."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF89-Pregunta: En el modelo de costes de la calidad, la formación del equipo en buenas prácticas de desarrollo es un coste de…",
+    "opciones": [
+      "A. Evaluación.",
+      "B. Fallos internos.",
+      "C. Fallos externos.",
+      "D. Prevención."
+    ],
+    "solucion": "D"
+  },
+  {
+    "cuestion": "CalSisSw-OF90-Pregunta: El coste de corregir un error que un cliente ha detectado en producción, incluyendo el soporte y la distribución del parche, se clasifica como coste de…",
+    "opciones": [
+      "A. Fallos externos.",
+      "B. Fallos internos.",
+      "C. Prevención.",
+      "D. Evaluación."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF91-Pregunta: ¿Qué herramienta de calidad representa con barras la distribución de frecuencias de una variable, por ejemplo, cuántos tickets se resuelven en 1, 2, 3… días?",
+    "opciones": [
+      "A. Diagrama de dispersión.",
+      "B. Histograma.",
+      "C. Hoja de chequeo.",
+      "D. Diagrama de afinidad."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF92-Pregunta: En un gráfico de control, varios puntos fuera de los límites de control indican que…",
+    "opciones": [
+      "A. El proceso está bajo control estadístico.",
+      "B. Los límites de control están mal calculados y hay que ampliarlos.",
+      "C. Hay causas especiales (asignables) de variación que conviene investigar.",
+      "D. Se cumplen siempre las especificaciones del cliente."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF93-Pregunta: Tras una sesión en la que se han generado decenas de ideas sobre un problema, ¿qué herramienta sirve para organizarlas en grupos naturales según su relación?",
+    "opciones": [
+      "A. Diagrama de afinidad.",
+      "B. Gráfico de control.",
+      "C. Diagrama de Pareto.",
+      "D. Histograma."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF94-Pregunta: ¿Cuál es una regla básica de la tormenta de ideas (brainstorming)?",
+    "opciones": [
+      "A. Cada idea se evalúa y descarta en el momento en que se propone.",
+      "B. Solo propone ideas el responsable del equipo.",
+      "C. Hay que aportar únicamente ideas respaldadas por datos.",
+      "D. No se critican las ideas durante la fase de generación."
+    ],
+    "solucion": "D"
+  },
+  {
+    "cuestion": "CalSisSw-OF95-Pregunta: Una empresa de software compara su proceso de atención al cliente con el de una aerolínea líder en ese proceso. ¿Qué tipo de benchmarking está haciendo?",
+    "opciones": [
+      "A. Benchmarking interno.",
+      "B. Benchmarking competitivo.",
+      "C. Benchmarking funcional o genérico.",
+      "D. No es benchmarking, porque no son del mismo sector."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF96-Pregunta: De la familia ISO 9000, ¿qué norma establece los requisitos de un sistema de gestión de la calidad y es la que se usa para certificar a una organización?",
+    "opciones": [
+      "A. ISO 9000.",
+      "B. ISO 9001.",
+      "C. ISO 9004.",
+      "D. ISO 19011."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF97-Pregunta: ¿Cuál de los siguientes NO es uno de los principios de gestión de la calidad de ISO 9000?",
+    "opciones": [
+      "A. Enfoque al cliente.",
+      "B. Enfoque a procesos.",
+      "C. Liderazgo.",
+      "D. Inspección del 100% del producto final."
+    ],
+    "solucion": "D"
+  },
+  {
+    "cuestion": "CalSisSw-OF98-Pregunta: Según ISO 9000, ¿qué diferencia hay entre una 'corrección' y una 'acción correctiva'?",
+    "opciones": [
+      "A. Son sinónimos.",
+      "B. La corrección elimina la no conformidad detectada y la acción correctiva elimina su causa para evitar que se repita.",
+      "C. La corrección la hace el cliente y la acción correctiva, el proveedor.",
+      "D. La acción correctiva se aplica antes de que exista la no conformidad."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF99-Pregunta: ¿Qué norma ofrece directrices para aplicar ISO 9001 específicamente al software?",
+    "opciones": [
+      "A. ISO/IEC 90003.",
+      "B. ISO/IEC 27001.",
+      "C. ISO/IEC 25040.",
+      "D. ISO 14001."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF100-Pregunta: En el modelo EFQM, la lógica de evaluación y mejora se conoce como RADAR. ¿Qué representan sus siglas?",
+    "opciones": [
+      "A. Riesgos, Auditoría, Diagnóstico, Acción y Revisión.",
+      "B. Requisitos, Análisis, Diseño, Aceptación y Retirada.",
+      "C. Resultados, Enfoque, Despliegue, Evaluación y Revisión.",
+      "D. Recursos, Actividades, Datos, Análisis y Resultados."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF101-Pregunta: En Six Sigma, un proceso que trabaja a nivel 'seis sigma' produce aproximadamente…",
+    "opciones": [
+      "A. 6 defectos por cada 100 unidades.",
+      "B. 6 defectos por cada 1.000 oportunidades.",
+      "C. Ningún defecto.",
+      "D. 3,4 defectos por millón de oportunidades."
+    ],
+    "solucion": "D"
+  },
+  {
+    "cuestion": "CalSisSw-OF102-Pregunta: En ISO/IEC 25010, la capacidad del sistema para seguir funcionando como se espera aunque haya fallos de hardware o software es la subcaracterística…",
+    "opciones": [
+      "A. Tolerancia a fallos, dentro de Fiabilidad.",
+      "B. Coexistencia, dentro de Compatibilidad.",
+      "C. Capacidad, dentro de Eficiencia de desempeño.",
+      "D. Integridad, dentro de Seguridad."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF103-Pregunta: Un requisito dice: 'la búsqueda debe responder en menos de 2 segundos con 500 usuarios concurrentes'. ¿A qué característica de ISO/IEC 25010 se refiere principalmente?",
+    "opciones": [
+      "A. Usabilidad.",
+      "B. Fiabilidad.",
+      "C. Eficiencia de desempeño (comportamiento temporal).",
+      "D. Mantenibilidad."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF104-Pregunta: Que una aplicación pueda funcionar compartiendo servidor y recursos con otras aplicaciones sin perjudicarlas corresponde, en ISO/IEC 25010, a la subcaracterística…",
+    "opciones": [
+      "A. Interoperabilidad.",
+      "B. Coexistencia.",
+      "C. Adaptabilidad.",
+      "D. Modularidad."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF105-Pregunta: En ISO/IEC 25010, garantizar que solo las personas autorizadas pueden acceder a los datos corresponde a la subcaracterística…",
+    "opciones": [
+      "A. Autenticidad.",
+      "B. No repudio.",
+      "C. Responsabilidad.",
+      "D. Confidencialidad."
+    ],
+    "solucion": "D"
+  },
+  {
+    "cuestion": "CalSisSw-OF106-Pregunta: ¿Qué subcaracterística de la Mantenibilidad en ISO/IEC 25010 mide la facilidad para establecer criterios de prueba y ejecutar pruebas sobre el sistema?",
+    "opciones": [
+      "A. Capacidad de ser probado (testeabilidad).",
+      "B. Analizabilidad.",
+      "C. Reusabilidad.",
+      "D. Madurez."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF107-Pregunta: Las medidas de calidad interna del software se caracterizan porque…",
+    "opciones": [
+      "A. Solo se pueden obtener con el sistema en producción.",
+      "B. Se aplican sobre el producto estático (código, diseño, especificaciones) sin necesidad de ejecutarlo.",
+      "C. Miden la satisfacción del usuario final.",
+      "D. Solo las puede tomar un auditor externo."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF108-Pregunta: La familia SQuaRE (ISO/IEC 25000) se organiza en divisiones. ¿Qué división define las medidas de calidad del producto y de calidad en uso?",
+    "opciones": [
+      "A. 2500n - Gestión de la calidad.",
+      "B. 2501n - Modelo de calidad.",
+      "C. 2502n - Medición de la calidad.",
+      "D. 2504n - Evaluación de la calidad."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF109-Pregunta: La familia ISO/IEC 25000 (SQuaRE) sustituye y unifica dos normas anteriores. ¿Cuáles?",
+    "opciones": [
+      "A. ISO 9001 e ISO 9004.",
+      "B. ISO/IEC 12207 e ISO/IEC 15288.",
+      "C. ISO/IEC 15504 e ISO/IEC 33000.",
+      "D. ISO/IEC 9126 e ISO/IEC 14598."
+    ],
+    "solucion": "D"
+  },
+  {
+    "cuestion": "CalSisSw-OF110-Pregunta: ¿Cuál es el principal inconveniente del modelo en cascada clásico?",
+    "opciones": [
+      "A. Los errores de requisitos suelen descubrirse tarde, cuando corregirlos es muy costoso.",
+      "B. Genera demasiadas versiones intermedias para el cliente.",
+      "C. No permite documentar el sistema.",
+      "D. Solo sirve para proyectos con metodologías ágiles."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF111-Pregunta: En el modelo en V, ¿con qué nivel de pruebas se corresponde la fase de especificación de requisitos de usuario?",
+    "opciones": [
+      "A. Pruebas unitarias.",
+      "B. Pruebas de integración.",
+      "C. Pruebas de aceptación.",
+      "D. Pruebas de regresión."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF112-Pregunta: Un prototipo desechable (throw-away) se construye principalmente para…",
+    "opciones": [
+      "A. Convertirse poco a poco en el sistema final.",
+      "B. Aclarar y validar requisitos dudosos, y luego descartarse.",
+      "C. Sustituir a la documentación del proyecto.",
+      "D. Medir el rendimiento final del sistema en producción."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF113-Pregunta: En el Proceso Unificado (RUP), ¿en qué fase se establece y valida la línea base de la arquitectura del sistema?",
+    "opciones": [
+      "A. Inicio.",
+      "B. Elaboración.",
+      "C. Construcción.",
+      "D. Transición."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF114-Pregunta: El modelo de ciclo de vida transformacional se basa en…",
+    "opciones": [
+      "A. Obtener el código automáticamente a partir de una especificación formal mediante transformaciones sucesivas.",
+      "B. Transformar el equipo de desarrollo en equipos autoorganizados.",
+      "C. Migrar sistemas heredados a la nube.",
+      "D. Desarrollar el sistema en iteraciones de duración fija."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF115-Pregunta: En Scrum, ¿qué rol se encarga de que el equipo entienda y aplique Scrum y de ayudar a eliminar los impedimentos?",
+    "opciones": [
+      "A. Product Owner.",
+      "B. Jefe de proyecto.",
+      "C. Scrum Master.",
+      "D. Stakeholder."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF116-Pregunta: En Scrum, la responsabilidad de maximizar el valor del producto y de ordenar el Product Backlog recae en…",
+    "opciones": [
+      "A. El Product Owner.",
+      "B. El Scrum Master.",
+      "C. Los Developers.",
+      "D. El cliente final, directamente."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF117-Pregunta: ¿Cuál es el propósito de la Retrospectiva del Sprint en Scrum?",
+    "opciones": [
+      "A. Enseñar el incremento al cliente para que lo acepte.",
+      "B. Estimar las historias de usuario del siguiente sprint.",
+      "C. Sincronizar el trabajo diario del equipo.",
+      "D. Analizar cómo ha ido el sprint (personas, procesos y herramientas) y acordar mejoras."
+    ],
+    "solucion": "D"
+  },
+  {
+    "cuestion": "CalSisSw-OF118-Pregunta: En Scrum, la 'Definición de Hecho' (Definition of Done) es…",
+    "opciones": [
+      "A. La fecha límite de entrega del proyecto.",
+      "B. Una descripción formal del estado que debe cumplir un incremento para considerarse terminado.",
+      "C. El listado de tareas de cada desarrollador.",
+      "D. El documento de requisitos firmado por el cliente."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF119-Pregunta: ¿Qué práctica de eXtreme Programming (XP) consiste en que dos desarrolladores trabajen juntos en un mismo ordenador, uno escribiendo código y otro revisándolo?",
+    "opciones": [
+      "A. Integración continua.",
+      "B. Refactorización.",
+      "C. Programación en parejas.",
+      "D. Propiedad colectiva del código."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF120-Pregunta: ¿Cuál es el mecanismo central de Kanban para mejorar el flujo de trabajo?",
+    "opciones": [
+      "A. Limitar el trabajo en curso (WIP) en cada columna del tablero.",
+      "B. Trabajar en sprints de duración fija.",
+      "C. Asignar un Scrum Master a cada equipo.",
+      "D. Estimar todas las tareas en puntos de historia."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF121-Pregunta: La familia ISO/IEC 33000 sustituyó a una norma de evaluación de procesos anterior, conocida también como SPICE. ¿Cuál?",
+    "opciones": [
+      "A. ISO/IEC 12207.",
+      "B. ISO/IEC 9126.",
+      "C. ISO/IEC 15504.",
+      "D. ISO/IEC 20000."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF122-Pregunta: ¿Qué norma ISO define perfiles de ciclo de vida del software adaptados a entidades muy pequeñas (VSE), de hasta 25 personas?",
+    "opciones": [
+      "A. ISO/IEC 27001.",
+      "B. ISO/IEC 29110.",
+      "C. ISO 9004.",
+      "D. ISO/IEC 25010."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF123-Pregunta: ¿Cuál de estas normas NO es un estándar de procesos del ciclo de vida o de evaluación de procesos software?",
+    "opciones": [
+      "A. ISO/IEC 12207.",
+      "B. ISO/IEC 33000.",
+      "C. ISO/IEC 29110.",
+      "D. ISO/IEC 27001."
+    ],
+    "solucion": "D"
+  },
+  {
+    "cuestion": "CalSisSw-OF124-Pregunta: ¿Qué organización desarrolló originalmente el modelo CMMI, con financiación del Departamento de Defensa de EE. UU.?",
+    "opciones": [
+      "A. El Software Engineering Institute (SEI) de la Universidad Carnegie Mellon.",
+      "B. La Organización Internacional de Normalización (ISO).",
+      "C. El Project Management Institute (PMI).",
+      "D. El Object Management Group (OMG)."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF125-Pregunta: En CMMI, una organización en el nivel de madurez 1 (Inicial) se caracteriza por…",
+    "opciones": [
+      "A. Procesos estandarizados en toda la organización.",
+      "B. Procesos gestionados cuantitativamente.",
+      "C. Procesos impredecibles y reactivos, cuyo éxito depende del esfuerzo de personas concretas.",
+      "D. No haber entregado nunca un proyecto."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF126-Pregunta: En CMMI, el nivel de madurez 2 (Gestionado) se caracteriza principalmente porque…",
+    "opciones": [
+      "A. Los procesos se planifican, ejecutan, miden y controlan a nivel de proyecto.",
+      "B. La organización tiene un conjunto de procesos estándar para todos los proyectos.",
+      "C. Se aplican técnicas estadísticas para predecir el rendimiento.",
+      "D. Se innova continuamente en los procesos."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF127-Pregunta: En CMMI v1.3, ¿qué diferencia hay entre la representación continua y la escalonada?",
+    "opciones": [
+      "A. La continua solo se aplica a servicios y la escalonada, a desarrollo.",
+      "B. La continua mide niveles de capacidad por área de proceso y la escalonada, niveles de madurez de la organización.",
+      "C. La escalonada no admite evaluaciones oficiales.",
+      "D. No hay diferencia: son nombres distintos para lo mismo."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF128-Pregunta: ¿Qué modelo del SEI se centra en el ingeniero individual y le enseña a registrar su tiempo, el tamaño de su código y sus defectos para mejorar su propio trabajo?",
+    "opciones": [
+      "A. TSP.",
+      "B. CMMI-DEV.",
+      "C. PSP.",
+      "D. SPICE."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF129-Pregunta: En la escala de capacidad de ISO/IEC 33020, ¿cómo se denomina el nivel 4?",
+    "opciones": [
+      "A. Establecido.",
+      "B. Optimizado.",
+      "C. Gestionado.",
+      "D. Predecible."
+    ],
+    "solucion": "D"
+  },
+  {
+    "cuestion": "CalSisSw-OF130-Pregunta: Una evaluación de procesos según ISO/IEC 33000 se estructura en dos dimensiones. ¿Cuáles son?",
+    "opciones": [
+      "A. La dimensión de procesos (qué se evalúa) y la de capacidad (cómo de bien se realiza).",
+      "B. La dimensión económica y la técnica.",
+      "C. La dimensión del producto y la del usuario.",
+      "D. La dimensión interna y la externa."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF131-Pregunta: Según ISO/IEC 33020, ¿qué se necesita para que un proceso alcance el nivel de capacidad 3?",
+    "opciones": [
+      "A. Que todos sus atributos de proceso estén solo 'parcialmente' alcanzados.",
+      "B. Que los atributos del nivel 3 estén al menos 'ampliamente' alcanzados y los de los niveles 1 y 2, 'totalmente' alcanzados.",
+      "C. Que el proceso tenga certificación ISO 9001.",
+      "D. Que los atributos del nivel 3 estén 'totalmente' alcanzados, aunque los del nivel 2 no lo estén."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF132-Pregunta: El enfoque GQM (Goal-Question-Metric) de Basili propone definir las métricas…",
+    "opciones": [
+      "A. Recogiendo todos los datos posibles y analizándolos después.",
+      "B. Copiando las métricas de otras organizaciones.",
+      "C. De forma descendente: primero los objetivos, luego las preguntas y por último las métricas que las responden.",
+      "D. A partir de las herramientas de medición disponibles."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF133-Pregunta: ¿Cuál es una característica de los Puntos de Función de Albrecht?",
+    "opciones": [
+      "A. Miden la funcionalidad que se entrega al usuario y son independientes del lenguaje de programación.",
+      "B. Cuentan las líneas de código fuente.",
+      "C. Miden la complejidad ciclomática de cada módulo.",
+      "D. Solo se pueden calcular cuando el sistema está terminado."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF134-Pregunta: Se clasifica la severidad de los defectos como 'crítica', 'alta', 'media' o 'baja'. ¿Qué tipo de escala de medida es?",
+    "opciones": [
+      "A. Nominal.",
+      "B. Ordinal.",
+      "C. De intervalo.",
+      "D. De ratio (proporción)."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF135-Pregunta: Según la clasificación de Fenton de las entidades que se pueden medir, la experiencia de los programadores es un atributo de…",
+    "opciones": [
+      "A. Los productos.",
+      "B. Los procesos.",
+      "C. Los recursos.",
+      "D. Los requisitos."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF136-Pregunta: ¿Cuál de las siguientes es una medida del proceso y no del producto software?",
+    "opciones": [
+      "A. Número de líneas de código.",
+      "B. Complejidad ciclomática de un módulo.",
+      "C. Número de clases del diseño.",
+      "D. Esfuerzo empleado en la fase de pruebas."
+    ],
+    "solucion": "D"
+  },
+  {
+    "cuestion": "CalSisSw-OF137-Pregunta: En las métricas orientadas a objetos de Chidamber y Kemerer (MOOSE), ¿qué mide DIT?",
+    "opciones": [
+      "A. La profundidad de una clase en el árbol de herencia.",
+      "B. El número de métodos de una clase.",
+      "C. El acoplamiento entre clases.",
+      "D. La falta de cohesión de los métodos."
+    ],
+    "solucion": "A"
+  },
+  {
+    "cuestion": "CalSisSw-OF138-Pregunta: En las definiciones clásicas de Boehm, ¿qué pregunta responde la 'verificación'?",
+    "opciones": [
+      "A. ¿Estamos construyendo el producto correcto?",
+      "B. ¿Estamos construyendo el producto correctamente?",
+      "C. ¿Está el cliente satisfecho con el precio?",
+      "D. ¿Se ha entregado el producto a tiempo?"
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF139-Pregunta: En una inspección formal de Fagan, ¿qué rol planifica y dirige las reuniones de inspección?",
+    "opciones": [
+      "A. El autor del producto.",
+      "B. El cliente.",
+      "C. El moderador.",
+      "D. El jefe de proyecto."
+    ],
+    "solucion": "C"
+  },
+  {
+    "cuestion": "CalSisSw-OF140-Pregunta: En el modelo SECI de Nonaka y Takeuchi, el proceso que convierte conocimiento tácito en explícito (por ejemplo, documentando la experiencia de un experto) se llama…",
+    "opciones": [
+      "A. Socialización.",
+      "B. Combinación.",
+      "C. Internalización.",
+      "D. Externalización."
+    ],
+    "solucion": "D"
+  },
+  {
+    "cuestion": "CalSisSw-OF141-Pregunta: En Ingeniería del Software Empírica, ¿qué tipo de estudio investiga un fenómeno en su contexto real (por ejemplo, un proyecto de una empresa) sin controlar las variables?",
+    "opciones": [
+      "A. Experimento controlado.",
+      "B. Caso de estudio.",
+      "C. Simulación.",
+      "D. Demostración formal."
+    ],
+    "solucion": "B"
+  },
+  {
+    "cuestion": "CalSisSw-OF142-Pregunta: ¿Qué organización publica el metamodelo SPEM (Software & Systems Process Engineering Metamodel)?",
+    "opciones": [
+      "A. El Object Management Group (OMG).",
+      "B. El Software Engineering Institute (SEI).",
+      "C. ISO/IEC JTC 1.",
+      "D. El IEEE Computer Society."
+    ],
+    "solucion": "A"
   }
 ]
