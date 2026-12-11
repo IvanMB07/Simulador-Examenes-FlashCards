@@ -71,7 +71,7 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,su
 .sidebar-foot-dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px rgba(112,213,154,.6)}
 
 /* 4. Contenedor principal y tipografía */
-.shell{width:100%;max-width:1440px;min-width:0;margin:0 auto;padding:30px clamp(22px,4vw,58px) 46px}
+.shell{width:min(100%,1440px);max-width:1440px;min-width:0;margin:0 auto;padding:30px clamp(16px,3.2vw,48px) 46px}
 .top{display:flex;align-items:flex-start;gap:24px;padding:5px 0 25px}
 .back{display:inline-flex;align-items:center;gap:7px;flex:0 0 auto;margin:10px 0 0;color:#e1c9b8;text-decoration:none;font-size:.9rem}
 .back:hover{color:var(--amber-bright)}
