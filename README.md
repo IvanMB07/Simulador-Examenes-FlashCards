@@ -48,6 +48,8 @@ Simuladores de Estudio
 ├── sw.js                      Service worker y caché PWA
 ├── common/
 │   ├── simulador-core.js      Lógica compartida de estudio
+│   ├── base.css               Estilos base compartidos por los 9 simuladores
+│   ├── shell-template.html    Estructura HTML común (plantilla de referencia)
 │   └── firebase/
 │       ├── firebase-config.js Configuración del proyecto
 │       └── firebase-sync.js   Adaptador de sincronización
