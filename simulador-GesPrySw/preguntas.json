@@ -1,1 +1,2502 @@
-[]
+[
+    {
+        "cuestion": "GesPrySw-T1-01-Pregunta: En Scrum, ¿qué principio explica que el equipo ajuste su forma de trabajar cuando detecta una desviación relevante?",
+        "opciones": [
+            "A. Transparencia.",
+            "B. Adaptación.",
+            "C. Compromiso.",
+            "D. Inspección."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-02-Pregunta: Un equipo hace visibles el estado del trabajo, los criterios de terminado y los problemas encontrados. ¿Qué pilar está aplicando?",
+        "opciones": [
+            "A. Adaptación.",
+            "B. Transparencia.",
+            "C. Inspección.",
+            "D. Enfoque."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-03-Pregunta: ¿Qué pilar de Scrum consiste en examinar periódicamente los artefactos y el progreso hacia los objetivos?",
+        "opciones": [
+            "A. Inspección.",
+            "B. Transparencia.",
+            "C. Apertura.",
+            "D. Adaptación."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-04-Pregunta: ¿Cuál es la relación correcta entre los valores del Manifiesto Ágil y los elementos situados a la derecha?",
+        "opciones": [
+            "A. Se valoran los elementos de la derecha, pero se priorizan los de la izquierda.",
+            "B. Ambos lados tienen que recibir siempre la misma prioridad.",
+            "C. Los elementos de la derecha se consideran innecesarios en cualquier proyecto.",
+            "D. Los elementos de la izquierda solo se aplican cuando no hay contrato."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-05-Pregunta: ¿Qué prioridad expresa el valor ágil «software funcionando sobre documentación exhaustiva»?",
+        "opciones": [
+            "A. Sustituir toda documentación por conversaciones informales.",
+            "B. Priorizar los documentos contractuales sobre los incrementos operativos.",
+            "C. Aplazar la entrega de software hasta completar toda la documentación.",
+            "D. Dar prioridad a disponer de software operativo sin considerar inútil la documentación."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-06-Pregunta: ¿Qué práctica permite que Scrum controle empíricamente la evolución del proyecto?",
+        "opciones": [
+            "A. Sustituir las revisiones por informes elaborados únicamente por la dirección.",
+            "B. Fijar todos los requisitos al inicio y evitar cambios posteriores.",
+            "C. Combinar revisión de iteraciones, desarrollo incremental y desarrollo evolutivo.",
+            "D. Realizar una única entrega completa al finalizar el proyecto."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T1-07-Pregunta: Al terminar cada Sprint existe una parte operativa del producto que puede evaluarse. ¿Qué enfoque describe esta situación?",
+        "opciones": [
+            "A. Desarrollo exclusivamente documental.",
+            "B. Desarrollo incremental.",
+            "C. Desarrollo basado en una única entrega final.",
+            "D. Desarrollo en cascada."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-08-Pregunta: ¿Qué caracteriza al desarrollo evolutivo en Scrum según los apuntes?",
+        "opciones": [
+            "A. Asume la inestabilidad y utiliza técnicas que permiten que el producto evolucione.",
+            "B. Considera que los requisitos deben permanecer invariables.",
+            "C. Organiza el trabajo en fases secuenciales sin retroalimentación.",
+            "D. Evita revisar el producto hasta que finalice el proyecto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-09-Pregunta: ¿Cuál es una característica del Scrum Team?",
+        "opciones": [
+            "A. Es autoorganizado y multifuncional.",
+            "B. Sus integrantes solo pueden cubrir una especialidad concreta.",
+            "C. Depende de un jefe que asigna individualmente todas las tareas.",
+            "D. Está dividido obligatoriamente en subequipos jerárquicos."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-10-Pregunta: ¿Qué significa que un equipo Scrum sea autoorganizado, según el material?",
+        "opciones": [
+            "A. Dispone de margen para decidir cómo organizar el trabajo.",
+            "B. El Product Owner deja de priorizar el trabajo pendiente.",
+            "C. El equipo puede modificar por sí mismo el propósito del negocio.",
+            "D. Cada integrante define unilateralmente los objetivos del producto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-11-Pregunta: Una organización incorpora perfiles con distintas competencias para poder completar el trabajo del producto dentro del equipo. ¿Qué característica refleja?",
+        "opciones": [
+            "A. Autodirección.",
+            "B. Jerarquización.",
+            "C. Multifuncionalidad.",
+            "D. Especialización aislada."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T1-12-Pregunta: ¿Quién representa los intereses relacionados con el producto y busca maximizar su valor?",
+        "opciones": [
+            "A. Stakeholders como conjunto.",
+            "B. Product Owner.",
+            "C. Scrum Master.",
+            "D. Desarrolladores."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-13-Pregunta: El Product Owner recibe peticiones de distintos clientes y las transforma en elementos comprensibles para el equipo. ¿Qué función está desempeñando?",
+        "opciones": [
+            "A. Ejecutar las pruebas de aceptación del incremento.",
+            "B. Asignar tareas técnicas individuales a los desarrolladores.",
+            "C. Facilitar exclusivamente las reuniones diarias.",
+            "D. Actuar como nexo entre clientes y equipo de desarrollo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-14-Pregunta: ¿Qué responsabilidad corresponde al Product Owner respecto al Product Backlog?",
+        "opciones": [
+            "A. Decidir cómo se implementa cada tarea del Sprint.",
+            "B. Estimar individualmente el esfuerzo técnico de cada historia.",
+            "C. Dirigir las reuniones diarias para sincronizar a los desarrolladores.",
+            "D. Gestionar la pila y ordenar sus elementos según el valor y las necesidades del producto."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-15-Pregunta: En una historia de usuario, ¿quién debe estimar el esfuerzo necesario para desarrollarla?",
+        "opciones": [
+            "A. El Scrum Master.",
+            "B. Los stakeholders.",
+            "C. El Product Owner.",
+            "D. Los desarrolladores."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-16-Pregunta: ¿Quién es responsable de expresar el valor que aporta una historia de usuario al producto?",
+        "opciones": [
+            "A. El Product Owner.",
+            "B. Los desarrolladores.",
+            "C. El responsable de pruebas.",
+            "D. El Scrum Master."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-17-Pregunta: ¿Cuál es la finalidad de la Definición de Hecho (Done) en el material de la asignatura?",
+        "opciones": [
+            "A. Determinar qué historias tienen mayor valor de negocio.",
+            "B. Establecer qué condiciones debe cumplir el trabajo para considerarse terminado.",
+            "C. Establecer el orden de prioridad de las tareas del Sprint.",
+            "D. Describir las necesidades de todos los interesados externos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-18-Pregunta: ¿Qué afirmación describe correctamente a los desarrolladores en Scrum?",
+        "opciones": [
+            "A. Son responsables de aprobar la financiación del proyecto.",
+            "B. Son responsables de implantar Scrum en la cultura organizativa.",
+            "C. Son responsables de generar un incremento terminado.",
+            "D. Son responsables de representar a todos los clientes."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T1-19-Pregunta: Según los apuntes, ¿qué ocurre con los títulos y subequipos dentro del grupo de desarrolladores?",
+        "opciones": [
+            "A. Se crean subequipos obligatorios por especialidad.",
+            "B. Cada desarrollador recibe un título jerárquico permanente.",
+            "C. El Product Owner asigna títulos en función de la antigüedad.",
+            "D. No se establecen títulos diferenciadores ni subequipos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-20-Pregunta: ¿Qué responsabilidad caracteriza al Scrum Master?",
+        "opciones": [
+            "A. Priorizar directamente los elementos del Product Backlog.",
+            "B. Definir el contenido funcional de cada incremento.",
+            "C. Velar por el funcionamiento del framework Scrum en la organización.",
+            "D. Representar a los usuarios en las decisiones de negocio."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T1-21-Pregunta: Un equipo encuentra un bloqueo externo que impide avanzar. ¿Qué actuación se asocia al Scrum Master?",
+        "opciones": [
+            "A. Estimar de nuevo todas las historias del Product Backlog.",
+            "B. Reasignar unilateralmente el objetivo del producto.",
+            "C. Ayudar a eliminar el impedimento.",
+            "D. Aceptar el incremento en nombre del cliente."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T1-22-Pregunta: ¿Cuál de las siguientes afirmaciones sobre los stakeholders coincide con los apuntes?",
+        "opciones": [
+            "A. Gestionan directamente el Sprint Backlog.",
+            "B. Aportan retroalimentación y sugerencias, pero no constituyen un rol de Scrum.",
+            "C. Son un rol formal que sustituye al Product Owner.",
+            "D. Tienen autoridad para asignar tareas a los desarrolladores."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-23-Pregunta: ¿Qué representa el Product Backlog?",
+        "opciones": [
+            "A. El conjunto de incrementos ya aceptados por los usuarios.",
+            "B. La relación cerrada de tareas técnicas de un único Sprint.",
+            "C. El registro de impedimentos que gestiona el Scrum Master.",
+            "D. Una lista evolutiva de requisitos, funcionalidades y mejoras del producto."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-24-Pregunta: ¿Cómo deben tratarse los elementos situados en la parte superior del Product Backlog?",
+        "opciones": [
+            "A. Deben estar mejor definidos porque son los más prioritarios.",
+            "B. Deben posponerse hasta que se cierre la planificación del proyecto.",
+            "C. Deben incluir únicamente tareas técnicas de infraestructura.",
+            "D. Deben permanecer menos detallados que los elementos inferiores."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-25-Pregunta: ¿Por qué el Product Backlog se considera un documento vivo?",
+        "opciones": [
+            "A. Porque evoluciona y se detalla a medida que avanza el proyecto.",
+            "B. Porque se sustituye por completo al inicio de cada Sprint.",
+            "C. Porque deja de modificarse tras la primera planificación.",
+            "D. Porque solo contiene elementos ya desarrollados."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-26-Pregunta: ¿Cuál de estos datos forma parte de la información básica de una historia de usuario?",
+        "opciones": [
+            "A. Un identificador único y una descripción.",
+            "B. La lista completa de riesgos corporativos.",
+            "C. La fecha de cierre definitivo del proyecto.",
+            "D. El nombre del proveedor que ejecutará la historia."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-27-Pregunta: ¿Qué diferencia de responsabilidad se establece entre estimación y valor de una historia?",
+        "opciones": [
+            "A. El Scrum Master determina ambos atributos en la planificación.",
+            "B. Los desarrolladores estiman el esfuerzo y el Product Owner determina el valor.",
+            "C. Los stakeholders estiman el esfuerzo y el Scrum Master asigna el valor.",
+            "D. El Product Owner estima el esfuerzo y los desarrolladores asignan el valor."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-28-Pregunta: ¿Qué es el Sprint Backlog?",
+        "opciones": [
+            "A. El registro de decisiones estratégicas de la organización.",
+            "B. La relación de incrementos terminados y entregados al cliente.",
+            "C. La lista de trabajo que el equipo realizará durante el Sprint para alcanzar su objetivo.",
+            "D. El inventario completo de requisitos y mejoras del producto."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T1-29-Pregunta: ¿Qué relación existe entre Product Backlog y Sprint Backlog?",
+        "opciones": [
+            "A. El Sprint Backlog contiene todos los elementos futuros del producto.",
+            "B. El equipo descompone elementos seleccionados del Product Backlog en trabajo del Sprint.",
+            "C. El Product Backlog se obtiene sumando las tareas terminadas del Sprint.",
+            "D. Ambos artefactos contienen necesariamente los mismos elementos y nivel de detalle."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-30-Pregunta: ¿Qué representa el Incremento en Scrum?",
+        "opciones": [
+            "A. El conjunto de tareas pendientes que se trasladan al siguiente Sprint.",
+            "B. El informe de resultados de la retrospectiva del equipo.",
+            "C. La previsión de funcionalidades que todavía no se han seleccionado.",
+            "D. La suma del trabajo terminado durante el Sprint y de los incrementos anteriores, integrada y utilizable."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-31-Pregunta: ¿Qué condición debe cumplir un incremento para considerarse terminado?",
+        "opciones": [
+            "A. Debe haber sido presentado en la reunión diaria.",
+            "B. Debe satisfacer la Definición de Hecho aplicable.",
+            "C. Debe incluir todas las funcionalidades previstas para el producto completo.",
+            "D. Debe contar con una estimación de esfuerzo inferior a la prevista."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-32-Pregunta: ¿Qué afirmación sobre el Sprint es correcta?",
+        "opciones": [
+            "A. Es un artefacto que almacena las historias de usuario priorizadas.",
+            "B. Es una técnica de estimación que sustituye a la planificación.",
+            "C. Es un evento contenedor de los demás eventos de Scrum.",
+            "D. Es una reunión que se celebra únicamente al final del desarrollo."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T1-33-Pregunta: ¿Qué se aborda principalmente durante la Planificación del Sprint?",
+        "opciones": [
+            "A. Qué problemas aparecieron durante el Sprint y cómo mejorar el siguiente.",
+            "B. Por qué el Sprint es valioso, qué puede hacerse y cómo se realizará el trabajo.",
+            "C. Qué tareas se han completado desde la última reunión diaria.",
+            "D. Qué valor se ha obtenido y qué cambios deben introducirse en el proceso."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-34-Pregunta: ¿Cuál es el propósito de la reunión diaria?",
+        "opciones": [
+            "A. Revisar el valor global del producto y actualizar su estrategia.",
+            "B. Aceptar formalmente el incremento con los stakeholders.",
+            "C. Evaluar el proceso de trabajo y acordar mejoras organizativas.",
+            "D. Inspeccionar el progreso hacia el objetivo del Sprint y adaptar el plan de trabajo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-35-Pregunta: ¿Qué resultado se busca en la Revisión del Sprint?",
+        "opciones": [
+            "A. Comprobar el cumplimiento de las reglas internas de la organización.",
+            "B. Evaluar exclusivamente el rendimiento individual de cada desarrollador.",
+            "C. Definir en detalle todas las tareas del Sprint siguiente.",
+            "D. Inspeccionar el resultado del Sprint y adaptar el Product Backlog si procede."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-36-Pregunta: ¿En qué se centra la Retrospectiva del Sprint?",
+        "opciones": [
+            "A. En mejorar la calidad y efectividad del equipo y su forma de trabajar.",
+            "B. En presentar a los stakeholders el incremento desarrollado.",
+            "C. En priorizar las funcionalidades según el retorno de inversión.",
+            "D. En obtener la aceptación comercial del producto por parte del cliente."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-37-Pregunta: Un equipo analiza problemas de comunicación y acuerda cambiar su forma de colaboración. ¿En qué evento debe tratar este asunto?",
+        "opciones": [
+            "A. Planificación del Sprint.",
+            "B. Reunión diaria.",
+            "C. Revisión del Sprint.",
+            "D. Retrospectiva del Sprint."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-38-Pregunta: ¿Qué diferencia principal existe entre la Revisión y la Retrospectiva del Sprint?",
+        "opciones": [
+            "A. La Revisión sincroniza el trabajo diario y la Retrospectiva acepta el incremento.",
+            "B. La Revisión examina el producto y su adaptación; la Retrospectiva examina cómo trabaja el equipo.",
+            "C. La Revisión define el Sprint y la Retrospectiva determina el valor de las historias.",
+            "D. La Revisión estima el esfuerzo y la Retrospectiva prioriza el Product Backlog."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-39-Pregunta: ¿Qué caracteriza al Planning Poker?",
+        "opciones": [
+            "A. Es una técnica para calcular automáticamente la duración a partir de líneas de código.",
+            "B. Es una reunión en la que el Scrum Master asigna horas a cada desarrollador.",
+            "C. Es una votación del Product Owner para priorizar requisitos sin intervención técnica.",
+            "D. Es una técnica colaborativa de estimación en la que los participantes expresan y comparan estimaciones."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-40-Pregunta: ¿Qué ventaja aporta revelar simultáneamente las estimaciones en Planning Poker?",
+        "opciones": [
+            "A. Evita que el equipo discuta las diferencias de criterio.",
+            "B. Sustituye la necesidad de comprender el trabajo que se estima.",
+            "C. Reduce la influencia de la primera cifra expresada por un participante.",
+            "D. Permite que el Product Owner imponga una estimación única."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T1-41-Pregunta: En Planning Poker, aparecen estimaciones muy diferentes para una misma historia. ¿Qué actuación es coherente con la técnica?",
+        "opciones": [
+            "A. Elegir automáticamente la estimación más alta.",
+            "B. Calcular la media sin discutir por qué existen diferencias.",
+            "C. Adoptar siempre la cifra del desarrollador con más antigüedad.",
+            "D. Explicar los supuestos y debatir las diferencias antes de volver a estimar."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-42-Pregunta: ¿Qué plantea el AI Teammate Framework de Scrum.org (2025) sobre la integración de IA?",
+        "opciones": [
+            "A. Gestionar modelo, contexto, interacción mediante prompts y gobernanza.",
+            "B. Sustituir los eventos Scrum por decisiones autónomas de agentes.",
+            "C. Delegar al modelo la responsabilidad de priorizar el producto.",
+            "D. Considerar que la IA aprende orgánicamente y tiene motivación propia."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-43-Pregunta: En el AI Teammate Framework, ¿qué actividad corresponde a Model Management?",
+        "opciones": [
+            "A. Elegir el modelo o herramienta de IA adecuada para una tarea concreta.",
+            "B. Redactar instrucciones estructuradas para interactuar con la IA.",
+            "C. Proporcionar a la IA la información contextual del proyecto.",
+            "D. Revisar que el uso de IA sea seguro, útil y eficiente."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-44-Pregunta: Un equipo prepara documentación del proyecto para que una herramienta de IA entienda sus restricciones y decisiones previas. ¿Qué práctica está aplicando?",
+        "opciones": [
+            "A. Model Management.",
+            "B. Context Management.",
+            "C. Prompt Engineering.",
+            "D. Governance Management."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-45-Pregunta: ¿Qué finalidad tiene Governance Management en el AI Teammate Framework?",
+        "opciones": [
+            "A. Comprobar que el uso de IA sigue aportando valor y no introduce riesgos innecesarios.",
+            "B. Seleccionar el modelo con mayor capacidad para cualquier tarea.",
+            "C. Proporcionar a la IA el contexto funcional del producto.",
+            "D. Convertir la intención humana en instrucciones estructuradas."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-46-Pregunta: ¿Qué idea central transmite el Agile AI Manifesto descrito en los apuntes?",
+        "opciones": [
+            "A. La retroalimentación continua deja de ser necesaria cuando se incorpora IA.",
+            "B. La interacción entre personas pierde importancia al automatizarse el trabajo.",
+            "C. La IA amplifica la capacidad del equipo, pero las decisiones requieren juicio humano.",
+            "D. La IA debe asumir la responsabilidad final sobre las decisiones del producto."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T1-47-Pregunta: Según el Agile AI Manifesto, ¿por qué aumenta el valor de la conversación cara a cara?",
+        "opciones": [
+            "A. Porque elimina la necesidad de inspeccionar los incrementos.",
+            "B. Porque permite sustituir la documentación del Product Backlog.",
+            "C. Porque la IA no interpreta por sí sola el contexto humano complejo.",
+            "D. Porque convierte a los stakeholders en miembros del equipo Scrum."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T1-48-Pregunta: ¿Qué particularidad atribuye el material al Scrum Guide Expansion Pack (SGEP, 2025)?",
+        "opciones": [
+            "A. Mantiene sin cambios los roles y artefactos y elimina la IA del equipo.",
+            "B. Es la guía oficial de Scrum.org que sustituye a la Scrum Guide.",
+            "C. Propone tratar la IA como actor y añade figuras y artefactos específicos.",
+            "D. Establece que los equipos Scrum deben estar formados solo por agentes automatizados."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T1-49-Pregunta: ¿Qué artefacto introduce el SGEP según los apuntes?",
+        "opciones": [
+            "A. AI Product Backlog.",
+            "B. Definition of Outcome Done.",
+            "C. Automated Increment Review.",
+            "D. Sprint Goal Baseline."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-50-Pregunta: ¿Qué condición sobre la composición del equipo plantea el SGEP al considerar desarrolladores automatizados?",
+        "opciones": [
+            "A. El Product Owner debe ser necesariamente un agente de IA.",
+            "B. Los stakeholders deben asumir las tareas de desarrollo.",
+            "C. Debe existir al menos una persona humana en el equipo.",
+            "D. Todos los integrantes deben ser agentes automatizados."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T2-01-Pregunta: En la relación entre estrategia de negocio, sistemas de información y tecnologías de información, ¿qué papel ocupan las necesidades de información?",
+        "opciones": [
+            "A. Conectan los sistemas de información con los proveedores tecnológicos.",
+            "B. Conectan las tecnologías de información con el presupuesto operativo.",
+            "C. Conectan la estructura organizativa con las políticas de personal.",
+            "D. Conectan la estrategia del negocio con el sistema de información."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-02-Pregunta: ¿Qué caracteriza la fase de Inicio en la utilización de TI?",
+        "opciones": [
+            "A. La extensión generalizada de peticiones informáticas entre departamentos.",
+            "B. La implantación de controles para contener un crecimiento caótico.",
+            "C. La incorporación efectiva de las TI a los objetivos de la organización.",
+            "D. La mecanización de pocas actividades estructuradas bajo el liderazgo de pocas personas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-03-Pregunta: Una empresa recibe peticiones de soluciones informáticas de cada vez más departamentos y usuarios. ¿En qué fase de utilización de TI se encuentra?",
+        "opciones": [
+            "A. Madurez.",
+            "B. Formalización o control.",
+            "C. Inicio.",
+            "D. Expansión o contagio."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-04-Pregunta: La dirección introduce procedimientos para controlar las solicitudes tecnológicas y evitar un crecimiento desordenado. ¿Qué fase refleja?",
+        "opciones": [
+            "A. Formalización o control.",
+            "B. Inicio.",
+            "C. Expansión o contagio.",
+            "D. Madurez."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-05-Pregunta: ¿Qué distingue la fase de Madurez en la utilización de TI?",
+        "opciones": [
+            "A. La introducción de controles para frenar el crecimiento de aplicaciones.",
+            "B. La mecanización inicial de actividades aisladas por un grupo reducido.",
+            "C. La aparición de solicitudes informáticas en nuevos departamentos.",
+            "D. La incorporación efectiva de las TI a los sistemas de información, alineada con los objetivos organizativos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-06-Pregunta: ¿Qué elementos fundamentales debe establecer un plan?",
+        "opciones": [
+            "A. Una previsión financiera sin actividades ni calendario.",
+            "B. Una descripción de la situación pasada y una lista de responsables externos.",
+            "C. Una colección de tareas técnicas sin relación con objetivos.",
+            "D. Una meta y el camino de acciones necesario para alcanzarla."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-07-Pregunta: ¿Cuál es una pregunta que ayuda a concretar un plan?",
+        "opciones": [
+            "A. Qué herramientas están de moda y qué proveedor las comercializa.",
+            "B. Qué debe hacerse, quién lo hará y cuándo se realizará.",
+            "C. Qué resultados se obtuvieron en proyectos que no guardan relación.",
+            "D. Qué tareas pueden eliminarse sin revisar los objetivos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-08-Pregunta: ¿Cuál de las siguientes actividades figura entre las tareas principales de planificación?",
+        "opciones": [
+            "A. Codificar los módulos y ejecutar las pruebas unitarias.",
+            "B. Aprobar el producto terminado y gestionar sus incidencias de producción.",
+            "C. Identificar actores, definir roles y delimitar responsabilidades.",
+            "D. Negociar contratos de soporte después de cerrar el proyecto."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T2-09-Pregunta: En la jerarquía de planificaciones, ¿qué nivel se orienta a largo plazo y es responsabilidad de la alta dirección?",
+        "opciones": [
+            "A. Funcional.",
+            "B. Estratégico.",
+            "C. Operativo.",
+            "D. Táctico."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-10-Pregunta: Una unidad de negocio define durante los próximos dos años las capacidades necesarias para aplicar la estrategia corporativa. ¿Qué nivel está desarrollando?",
+        "opciones": [
+            "A. Táctico.",
+            "B. De ejecución técnica.",
+            "C. Estratégico.",
+            "D. Operativo."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-11-Pregunta: Un supervisor establece objetivos de corto plazo y organiza tareas concretas para su equipo. ¿Qué nivel de planificación representa?",
+        "opciones": [
+            "A. Táctico.",
+            "B. Corporativo.",
+            "C. Estratégico.",
+            "D. Operativo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-12-Pregunta: ¿Qué horizonte temporal asocian los apuntes al nivel estratégico?",
+        "opciones": [
+            "A. Entre ocho y diez años.",
+            "B. Entre uno y tres años.",
+            "C. Entre tres y ocho años.",
+            "D. Hasta un año."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T2-13-Pregunta: ¿Qué horizonte temporal se atribuye al nivel táctico?",
+        "opciones": [
+            "A. Entre tres y ocho años.",
+            "B. Menos de un mes.",
+            "C. Entre uno y tres años.",
+            "D. Entre cinco y ocho años."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T2-14-Pregunta: ¿Qué rasgo distingue a los planes operativos?",
+        "opciones": [
+            "A. Establecen las capacidades de negocio necesarias para desplegar estrategias.",
+            "B. Definen metas corporativas a largo plazo para toda la organización.",
+            "C. Determinan políticas institucionales de aplicación general.",
+            "D. Se centran en tareas y resultados a corto plazo para equipos o áreas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-15-Pregunta: ¿A qué nivel pertenecen las políticas, entendidas como marcos para tomar decisiones?",
+        "opciones": [
+            "A. Estratégico.",
+            "B. De proyecto.",
+            "C. Táctico.",
+            "D. Operativo."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-16-Pregunta: ¿Qué tipo de plan identifica objetivos de mercado y cómo penetrar en ellos?",
+        "opciones": [
+            "A. Plan de personal.",
+            "B. Plan de prueba o evaluación.",
+            "C. Plan de marketing.",
+            "D. Plan de trabajo."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T2-17-Pregunta: ¿Qué caracteriza a un plan de negocio dentro de la clasificación de los apuntes?",
+        "opciones": [
+            "A. Distribuye recursos humanos entre turnos de trabajo.",
+            "B. Formula metas de negocio y define cómo conseguirlas.",
+            "C. Establece criterios de prueba para un entregable.",
+            "D. Organiza tareas concretas asociadas a un equipo."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-18-Pregunta: ¿Qué objetivo tiene un plan operacional dentro del nivel táctico?",
+        "opciones": [
+            "A. Definir la estrategia corporativa de adquisiciones.",
+            "B. Organizar la venta a corto plazo en un mercado concreto.",
+            "C. Favorecer una operativa eficiente del negocio.",
+            "D. Establecer la guía de ejecución de una tarea individual."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T2-19-Pregunta: ¿Cuál de estos ejemplos corresponde a un plan operativo?",
+        "opciones": [
+            "A. Un plan corporativo de fusiones.",
+            "B. Una política institucional de financiación.",
+            "C. Un calendario y presupuesto de un proyecto.",
+            "D. Una estrategia de investigación y desarrollo."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T2-20-Pregunta: ¿Qué propiedad de un buen plan exige que todas sus partes estén desarrolladas?",
+        "opciones": [
+            "A. Conciso.",
+            "B. Completo.",
+            "C. Consistente.",
+            "D. Rastreable."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-21-Pregunta: Un plan evita incluir detalles que no aportan valor y mantiene la información necesaria de forma breve. ¿Qué propiedad cumple?",
+        "opciones": [
+            "A. Rastreable.",
+            "B. Conciso.",
+            "C. Completo.",
+            "D. Viable."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-22-Pregunta: Un cronograma asigna una tarea a dos equipos en fechas incompatibles. ¿Qué propiedad del plan está incumpliendo?",
+        "opciones": [
+            "A. Concisión.",
+            "B. Consistencia.",
+            "C. Completitud.",
+            "D. Rastreabilidad."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-23-Pregunta: Un plan propone una tecnología que la organización no puede implantar técnica ni económicamente. ¿Qué propiedad falla?",
+        "opciones": [
+            "A. Concisión.",
+            "B. Rastreabilidad.",
+            "C. Viabilidad.",
+            "D. Completitud."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T2-24-Pregunta: ¿Qué significa que un plan sea rastreable?",
+        "opciones": [
+            "A. Que se pueda seguir con facilidad la relación entre requisitos y cumplimiento de metas.",
+            "B. Que sus estimaciones no puedan modificarse durante la ejecución.",
+            "C. Que todas sus actividades tengan una duración idéntica.",
+            "D. Que se limite a los elementos de mayor coste."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-25-Pregunta: ¿Cuál es el objetivo del modelo de Boar en el tema?",
+        "opciones": [
+            "A. Determinar la complejidad de las funciones de un sistema.",
+            "B. Definir los eventos y artefactos de un equipo Scrum.",
+            "C. Ayudar a realizar la planificación estratégica de las tecnologías de información.",
+            "D. Calcular el esfuerzo de desarrollo a partir de líneas de código."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T2-26-Pregunta: ¿Qué tres áreas principales estructuran el proceso de planificación estratégica del modelo de Boar?",
+        "opciones": [
+            "A. Valoración, estrategia y ejecución.",
+            "B. Planificación, desarrollo y mantenimiento.",
+            "C. Análisis, diseño e implementación.",
+            "D. Inicio, expansión y madurez."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-27-Pregunta: En el modelo de Boar, ¿qué se realiza durante la Valoración?",
+        "opciones": [
+            "A. Se definen las historias de usuario del producto.",
+            "B. Se seleccionan las respuestas a los riesgos del proyecto.",
+            "C. Se ejecutan y monitorizan los programas de implementación.",
+            "D. Se analiza la situación actual y la situación previsible de la organización."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-28-Pregunta: ¿Qué propósito tiene el área de Estrategia en el modelo de Boar?",
+        "opciones": [
+            "A. Registrar los resultados de la implementación ya realizada.",
+            "B. Comprobar el cumplimiento de los planes de garantía.",
+            "C. Determinar qué herramientas se usarán para medir el rendimiento.",
+            "D. Identificar qué debe hacerse para pasar de la posición actual a la futura."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-29-Pregunta: ¿Qué actividad caracteriza al área de Ejecución del modelo de Boar?",
+        "opciones": [
+            "A. Establecer únicamente la visión de la organización futura.",
+            "B. Poner en marcha y monitorizar la estrategia mediante programas y proyectos.",
+            "C. Definir las políticas institucionales antes de valorar la situación.",
+            "D. Analizar exclusivamente la posición actual de la organización."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-30-Pregunta: ¿Cómo debe interpretarse el modelo de Boar pese a que su representación pueda parecer lineal?",
+        "opciones": [
+            "A. Como un proceso de ejecución sin retroalimentación entre áreas.",
+            "B. Como un proceso iterativo basado en el descubrimiento continuo.",
+            "C. Como una planificación que termina antes de definir objetivos.",
+            "D. Como una secuencia rígida que solo permite avanzar una vez por cada etapa."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-31-Pregunta: ¿Qué función cumplen las directivas y asunciones en el proceso descrito del modelo de Boar?",
+        "opciones": [
+            "A. Determinan el orden de las historias del Product Backlog.",
+            "B. Describen los resultados finales de los proyectos ejecutados.",
+            "C. Delimitan el marco de actuación y condicionan la valoración y las decisiones.",
+            "D. Sustituyen el análisis de la situación y fijan automáticamente los objetivos."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T2-32-Pregunta: Tras analizar la organización, se identifican sus fortalezas y debilidades. ¿En qué parte del modelo de Boar encaja este trabajo?",
+        "opciones": [
+            "A. En la Valoración.",
+            "B. En el Plan de Cambio.",
+            "C. En la supervisión de programas.",
+            "D. En la Ejecución."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-33-Pregunta: ¿Qué representa la futura posición dentro del modelo de Boar?",
+        "opciones": [
+            "A. El estado al que la organización pretende llegar mediante la estrategia.",
+            "B. La descripción de las capacidades actuales de la organización.",
+            "C. El registro de los proyectos que ya se han completado.",
+            "D. La relación de restricciones legales que condicionan la empresa."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-34-Pregunta: ¿Qué relación existe entre objetivos y movimientos estratégicos?",
+        "opciones": [
+            "A. Los movimientos describen la situación actual y los objetivos registran los recursos consumidos.",
+            "B. Los movimientos establecen políticas y los objetivos definen las restricciones legales.",
+            "C. Los objetivos sustituyen a los programas de implementación y los movimientos los auditan.",
+            "D. Los objetivos describen lo que se quiere alcanzar y los movimientos permiten avanzar hacia ello."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-35-Pregunta: ¿Qué finalidad tiene el Plan de Cambio en el modelo de Boar?",
+        "opciones": [
+            "A. Definir las restricciones presupuestarias de la organización.",
+            "B. Comprobar que la solución técnica funciona y no falla.",
+            "C. Favorecer que las personas acepten y adopten la nueva estrategia.",
+            "D. Medir la posición actual antes de realizar el análisis."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T2-36-Pregunta: ¿Qué finalidad tiene el Plan de Garantía en el modelo de Boar?",
+        "opciones": [
+            "A. Conseguir que las personas acepten la nueva estrategia.",
+            "B. Identificar la posición futura de la organización.",
+            "C. Priorizar las iniciativas según el valor de negocio.",
+            "D. Asegurar que la solución funcione correctamente y no falle."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-37-Pregunta: En la planificación estratégica de SI, ¿qué expresa una decisión estratégica?",
+        "opciones": [
+            "A. Una elección de orientación que condiciona el rumbo y las actuaciones de la organización.",
+            "B. Una asignación diaria de tareas dentro de un equipo.",
+            "C. Una corrección técnica de un defecto detectado en producción.",
+            "D. Una estimación de esfuerzo para implementar una funcionalidad."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-38-Pregunta: ¿Qué relación debe existir entre la estrategia del negocio y la estrategia de los sistemas de información?",
+        "opciones": [
+            "A. La estrategia de SI debe definirse sin considerar las prioridades del negocio.",
+            "B. Deben estar alineadas para que los SI contribuyan a los objetivos del negocio.",
+            "C. La estrategia del negocio debe adaptarse exclusivamente a la tecnología disponible.",
+            "D. Ambas estrategias deben gestionarse de forma independiente para evitar dependencias."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-39-Pregunta: ¿Qué nivel de planificación se asocia a la escala corporativa en los ejemplos de los apuntes?",
+        "opciones": [
+            "A. Planes operativos.",
+            "B. Planes estratégicos.",
+            "C. Planes tácticos.",
+            "D. Planes de trabajo."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-40-Pregunta: Un plan de dotación de equipamiento para una unidad de negocio se clasifica en los apuntes como:",
+        "opciones": [
+            "A. Plan estratégico.",
+            "B. Plan de evaluación.",
+            "C. Plan operativo.",
+            "D. Plan táctico."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-41-Pregunta: Un plan de pruebas o evaluación de un proyecto se incluye entre los ejemplos de:",
+        "opciones": [
+            "A. Planes corporativos.",
+            "B. Planes estratégicos.",
+            "C. Planes operativos.",
+            "D. Planes de marketing."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T2-42-Pregunta: ¿Qué diferencia principal existe entre proyecto, programa y cartera en la gestión estratégica?",
+        "opciones": [
+            "A. Un proyecto es una iniciativa temporal; un programa coordina proyectos relacionados y una cartera agrupa inversiones para objetivos estratégicos.",
+            "B. Los tres términos designan el mismo conjunto de actividades con distinto horizonte.",
+            "C. Un proyecto es permanente; un programa es temporal y una cartera contiene solo recursos.",
+            "D. Un proyecto agrupa carteras; un programa ejecuta tareas y una cartera es un calendario."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-43-Pregunta: ¿Qué aporta la gestión de una cartera de proyectos a la organización?",
+        "opciones": [
+            "A. Permite detallar las tareas diarias de cada desarrollador.",
+            "B. Permite seleccionar y priorizar iniciativas de acuerdo con los objetivos estratégicos.",
+            "C. Permite sustituir la estrategia de negocio por un calendario técnico.",
+            "D. Permite ejecutar todos los proyectos propuestos sin establecer prioridades."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-44-Pregunta: ¿Qué problema puede aparecer si los proyectos no están alineados con la estrategia?",
+        "opciones": [
+            "A. Se garantiza que las soluciones tecnológicas sean más homogéneas.",
+            "B. Se pueden consumir recursos en iniciativas que no contribuyen a los objetivos del negocio.",
+            "C. Se elimina la necesidad de valorar las propuestas de inversión.",
+            "D. Se reduce necesariamente la cantidad de interesados del proyecto."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-45-Pregunta: ¿Qué se busca al realizar un procedimiento de alineamiento entre negocio y SI?",
+        "opciones": [
+            "A. Comprobar la correspondencia entre objetivos de negocio, necesidades de información y soluciones tecnológicas.",
+            "B. Sustituir la estrategia empresarial por un inventario de herramientas.",
+            "C. Trasladar todas las decisiones de negocio al área técnica.",
+            "D. Asegurar que todos los departamentos utilicen la misma aplicación."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-46-Pregunta: ¿Qué tipo de plan se dirige a disponer de una estructura y guías para realizar una o varias tareas?",
+        "opciones": [
+            "A. Plan de trabajo.",
+            "B. Plan de fusiones.",
+            "C. Plan de capitalización.",
+            "D. Plan de marketing."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-47-Pregunta: Una empresa define una política de obligado cumplimiento para las decisiones de inversión tecnológica. ¿En qué categoría de planes encaja?",
+        "opciones": [
+            "A. Política estratégica.",
+            "B. Plan de ventas.",
+            "C. Plan operativo de trabajo.",
+            "D. Plan táctico de personal."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-48-Pregunta: ¿Qué ejemplo pertenece a los planes estratégicos citados en el material?",
+        "opciones": [
+            "A. Un calendario de pruebas de un equipo.",
+            "B. Un plan corporativo de investigación y desarrollo.",
+            "C. Una guía para ejecutar una tarea concreta.",
+            "D. Un plan de personal de una unidad de negocio."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-49-Pregunta: ¿Qué ejemplo corresponde a un plan táctico según la escala indicada?",
+        "opciones": [
+            "A. Un plan de formación y aprendizaje para una unidad de negocio.",
+            "B. Un plan corporativo de fusiones.",
+            "C. Una guía de trabajo para una tarea individual.",
+            "D. Un calendario de ejecución de pruebas de un proyecto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-50-Pregunta: ¿Qué ejemplo corresponde a un plan operativo según la escala indicada?",
+        "opciones": [
+            "A. Una política general para la toma de decisiones.",
+            "B. Un plan de adquisiciones a escala empresarial.",
+            "C. Un plan de tareas y calendario de un proyecto o equipo.",
+            "D. Una estrategia corporativa de lanzamiento de productos."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-01-Pregunta: Según la definición presentada en el tema, ¿qué distingue a un proyecto de las operaciones habituales de una organización?",
+        "opciones": [
+            "A. Es una función repetitiva que se ejecuta sin fecha de finalización.",
+            "B. Es una actividad permanente que mantiene los servicios existentes.",
+            "C. Es un conjunto de tareas rutinarias que no produce resultados nuevos.",
+            "D. Es un esfuerzo temporal destinado a crear un producto o servicio único."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-02-Pregunta: ¿Cuál de las siguientes características comparten proyectos y operaciones?",
+        "opciones": [
+            "A. Tienen siempre una duración limitada y un resultado único.",
+            "B. Tienen objetivos temporales y entregables irrepetibles.",
+            "C. Se gestionan exclusivamente mediante una cartera de inversiones.",
+            "D. Se realizan con personas, recursos limitados y actividades planificadas y controladas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-03-Pregunta: ¿A qué ámbito de gestión pertenecen principalmente las operaciones permanentes?",
+        "opciones": [
+            "A. A la gestión de carteras.",
+            "B. A la gestión de procesos de negocio.",
+            "C. A la gestión de programas.",
+            "D. A la gestión de proyectos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-04-Pregunta: ¿Qué se entiende por gestión de proyectos en el tema?",
+        "opciones": [
+            "A. Administrar únicamente el presupuesto y los contratos de los proveedores.",
+            "B. Definir la estrategia corporativa y delegar su ejecución a los departamentos.",
+            "C. Supervisar la ejecución técnica sin intervenir en alcance ni recursos.",
+            "D. Aplicar conocimientos, habilidades, herramientas y técnicas a las actividades del proyecto para satisfacer sus requisitos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-05-Pregunta: ¿Qué conjunto de demandas concurrentes debe equilibrar la gestión de proyectos?",
+        "opciones": [
+            "A. Arquitectura, código, pruebas, despliegue, soporte y mantenimiento.",
+            "B. Requisitos, diseño, implementación, documentación, formación y auditoría.",
+            "C. Estrategia, marketing, ventas, financiación, producción y distribución.",
+            "D. Alcance, tiempo, costes, calidad, recursos y riesgos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-06-Pregunta: Un cliente solicita ampliar el alcance sin modificar la fecha de entrega ni los recursos. ¿Qué principio de gestión se pone de manifiesto?",
+        "opciones": [
+            "A. Un cambio en una demanda puede afectar a otras restricciones del proyecto.",
+            "B. El alcance puede ampliarse sin consecuencias si el proyecto está planificado.",
+            "C. La calidad depende únicamente de la cantidad de recursos disponibles.",
+            "D. Los riesgos solo cambian cuando se modifica el presupuesto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-07-Pregunta: Un producto se entrega dentro del plazo y presupuesto, pero no resuelve una necesidad real de los usuarios. Según el tema, ¿puede considerarse exitoso?",
+        "opciones": [
+            "A. No necesariamente, porque el éxito exige generar valor suficiente para justificar el esfuerzo y el coste.",
+            "B. No, porque el éxito depende exclusivamente de la satisfacción del equipo.",
+            "C. Sí, siempre que se hayan completado todos los entregables técnicos.",
+            "D. Sí, porque cumplir plazo y presupuesto determina por sí solo el éxito."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-08-Pregunta: ¿Cuál es una razón para planificar un proyecto software?",
+        "opciones": [
+            "A. Asegurar que todos los proyectos tengan la misma duración.",
+            "B. Identificar riesgos y dependencias antes de que condicionen la ejecución.",
+            "C. Evitar que los requisitos puedan cambiar durante el desarrollo.",
+            "D. Sustituir la necesidad de medir el avance del proyecto."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-09-Pregunta: ¿Qué rasgo de la naturaleza del software dificulta su planificación?",
+        "opciones": [
+            "A. Su carácter abstracto y la posible incompletitud de los requisitos.",
+            "B. La imposibilidad de modificar el software después de su entrega.",
+            "C. Su fabricación física mediante procesos industriales estables.",
+            "D. La uniformidad de las tecnologías empleadas en todos los proyectos."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-10-Pregunta: ¿Por qué un proyecto de desarrollo software puede parecerse a un proyecto de investigación?",
+        "opciones": [
+            "A. Porque utiliza exclusivamente experimentos de laboratorio.",
+            "B. Porque no requiere objetivos ni criterios de éxito.",
+            "C. Porque sus resultados se conocen con precisión antes de comenzar.",
+            "D. Porque puede existir incertidumbre sobre la solución y sobre cómo alcanzarla."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-11-Pregunta: ¿Qué particularidad del cambio en software destaca el material?",
+        "opciones": [
+            "A. El cambio afecta únicamente a la interfaz de usuario.",
+            "B. El cambio aparece solo cuando se modifica la plataforma tecnológica.",
+            "C. El cambio es excepcional y debe impedirse mediante contratos rígidos.",
+            "D. El cambio es inevitable y a menudo se percibe como fácil de realizar."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-12-Pregunta: ¿Qué enfoque de gestión representa PMBOK en el contraste presentado en el tema?",
+        "opciones": [
+            "A. Un enfoque exclusivamente adaptativo basado en sprints.",
+            "B. Un método heurístico para estimar el tamaño del software.",
+            "C. Un enfoque basado en planes y de carácter predictivo.",
+            "D. Un marco de trabajo centrado en limitar el trabajo en curso."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-13-Pregunta: ¿Qué organización elabora la guía PMBOK citada en el material?",
+        "opciones": [
+            "A. International Organization for Standardization (ISO).",
+            "B. Object Management Group (OMG).",
+            "C. Scrum.org.",
+            "D. Project Management Institute (PMI)."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-14-Pregunta: ¿En qué estaba enfocada la versión 6 de PMBOK descrita en los apuntes?",
+        "opciones": [
+            "A. En los procesos de dirección de proyectos.",
+            "B. En los eventos y artefactos de Scrum.",
+            "C. En la estimación paramétrica del esfuerzo software.",
+            "D. En principios y dominios de desempeño."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-15-Pregunta: ¿Cómo se organiza la versión 6 de PMBOK según el material?",
+        "opciones": [
+            "A. Marco conceptual, rol del director del proyecto y áreas de conocimiento.",
+            "B. Principios, dominios de desempeño y artefactos.",
+            "C. Inicio, elaboración, construcción y transición.",
+            "D. Valoración, estrategia y ejecución."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-16-Pregunta: ¿Cuántos grupos de procesos de dirección de proyectos se mencionan para PMBOK 6?",
+        "opciones": [
+            "A. Diez grupos de procesos.",
+            "B. Ocho grupos de procesos.",
+            "C. Cuatro grupos de procesos.",
+            "D. Cinco grupos de procesos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-17-Pregunta: ¿Cuántas áreas de conocimiento y procesos se citan para PMBOK 6?",
+        "opciones": [
+            "A. Cinco áreas de conocimiento que organizan 49 procesos.",
+            "B. Diez áreas de conocimiento que organizan 49 procesos.",
+            "C. Doce áreas de conocimiento que organizan 50 procesos.",
+            "D. Ocho áreas de conocimiento que organizan 42 procesos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-18-Pregunta: ¿Qué cambio de orientación se atribuye a PMBOK 7 en el tema?",
+        "opciones": [
+            "A. Vuelve a organizarse alrededor de 49 procesos agrupados en diez áreas.",
+            "B. Se centra en estimar líneas de código y puntos función.",
+            "C. Adopta un enfoque basado en principios y dominios de desempeño.",
+            "D. Sustituye los principios por una secuencia fija de fases."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-19-Pregunta: ¿Cuál es la finalidad de la visión de sistemas para la entrega de valor en PMBOK 7?",
+        "opciones": [
+            "A. Establecer una jerarquía fija entre los ocho dominios.",
+            "B. Reducir el proyecto a la ejecución de tareas técnicas.",
+            "C. Conectar la estrategia organizativa con el valor y los objetivos del negocio.",
+            "D. Separar los resultados del proyecto de las prioridades organizativas."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-20-Pregunta: ¿Qué describe un dominio de desempeño en PMBOK 7?",
+        "opciones": [
+            "A. Un grupo de actividades relacionadas fundamentales para entregar resultados del proyecto.",
+            "B. Un área funcional independiente que no interactúa con otras.",
+            "C. Un conjunto de entregables técnicos definido por el proveedor.",
+            "D. Una fase temporal obligatoria del ciclo de vida del proyecto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-21-Pregunta: ¿Cómo se relacionan los dominios de desempeño de PMBOK 7?",
+        "opciones": [
+            "A. Se ejecutan de forma secuencial y sin solapamientos.",
+            "B. Son interactivos, interrelacionados e interdependientes.",
+            "C. Se aplican de manera independiente según el tamaño del proyecto.",
+            "D. Se sustituyen unos a otros cuando cambia el enfoque de desarrollo."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-22-Pregunta: ¿Qué papel desempeñan los principios en relación con los dominios de desempeño?",
+        "opciones": [
+            "A. Se utilizan únicamente para evaluar el resultado final.",
+            "B. Orientan el trabajo que se realiza dentro de los dominios.",
+            "C. Definen el calendario y presupuesto de cada dominio.",
+            "D. Sustituyen las actividades y métodos de los dominios."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-23-Pregunta: ¿Qué significa el «mindset» de dirección de proyectos descrito en el tema?",
+        "opciones": [
+            "A. Un catálogo de herramientas técnicas para elaborar cronogramas.",
+            "B. Una estructura jerárquica de roles que asigna todas las tareas.",
+            "C. Un enfoque integral que guía cómo pensar, decidir y actuar para generar valor.",
+            "D. Un procedimiento fijo para calcular el coste de cada entregable."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-24-Pregunta: ¿Qué ciclo siguen las áreas de enfoque de la dirección de proyectos citadas en los apuntes?",
+        "opciones": [
+            "A. DMAIC: Define, Measure, Analyze, Improve, Control.",
+            "B. RUP: Inicio, Elaboración, Construcción y Transición.",
+            "C. IDEAL: Initiating, Diagnosing, Establishing, Acting, Learning.",
+            "D. PDCA: Plan, Do, Check, Act."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-25-Pregunta: ¿Qué caracteriza al enfoque predictivo de planificación?",
+        "opciones": [
+            "A. Planificación progresiva con adaptación frecuente del trabajo.",
+            "B. Priorización continua sin establecer objetivos ni restricciones.",
+            "C. Planificación inicial detallada, líneas base y control formal de cambios.",
+            "D. Ausencia de planificación inicial y decisiones solo al finalizar."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-26-Pregunta: ¿Qué caracteriza al enfoque adaptativo?",
+        "opciones": [
+            "A. La planificación se revisa progresivamente a medida que se obtiene información y retroalimentación.",
+            "B. La ejecución se organiza en una secuencia invariable de fases.",
+            "C. El alcance y el calendario se fijan en detalle antes de comenzar.",
+            "D. Los cambios se tramitan únicamente mediante control formal de líneas base."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-27-Pregunta: ¿Qué caracteriza a un enfoque híbrido de gestión?",
+        "opciones": [
+            "A. Sustituye la planificación por reuniones de coordinación.",
+            "B. Aplica únicamente procesos predictivos a todas las actividades.",
+            "C. Combina prácticas predictivas y adaptativas según las necesidades del proyecto.",
+            "D. Divide el proyecto en dos proyectos independientes sin integración."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-28-Pregunta: Una organización conoce bien los requisitos y necesita controlar formalmente las modificaciones del alcance. ¿Qué enfoque encaja mejor con esa situación?",
+        "opciones": [
+            "A. Exploratorio sin líneas base.",
+            "B. Predictivo.",
+            "C. Híbrido sin planificación inicial.",
+            "D. Adaptativo."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-29-Pregunta: Un producto tiene requisitos que evolucionan y el equipo necesita validar funcionalidades con frecuencia. ¿Qué enfoque resulta más coherente?",
+        "opciones": [
+            "A. Operativo permanente.",
+            "B. Secuencial sin retroalimentación.",
+            "C. Adaptativo.",
+            "D. Predictivo con alcance cerrado."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-30-Pregunta: Un proyecto combina una infraestructura regulada con módulos de interfaz que requieren experimentación frecuente. ¿Qué enfoque puede resultar apropiado?",
+        "opciones": [
+            "A. Híbrido.",
+            "B. Exclusivamente predictivo para todos los componentes.",
+            "C. Operaciones permanentes sin gestión de proyecto.",
+            "D. Exclusivamente adaptativo sin planificación de infraestructura."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-31-Pregunta: Al iniciar la planificación, ¿qué debe comprenderse sobre el propósito y el valor del proyecto?",
+        "opciones": [
+            "A. El calendario de reuniones, con independencia de los resultados esperados.",
+            "B. La distribución exacta de tareas antes de conocer las necesidades.",
+            "C. El problema, las necesidades de los interesados, los objetivos y los criterios de éxito.",
+            "D. La tecnología concreta, aunque no se haya definido el problema."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-32-Pregunta: ¿Qué significa delimitar el alcance de un proyecto?",
+        "opciones": [
+            "A. Describir el trabajo diario de cada integrante del equipo.",
+            "B. Establecer únicamente el coste máximo que puede asumir el cliente.",
+            "C. Definir qué se entregará, qué queda fuera y cuáles son las prioridades y restricciones.",
+            "D. Seleccionar las herramientas de seguimiento y comunicación."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-33-Pregunta: ¿Qué elementos deben considerarse al estimar y organizar el trabajo?",
+        "opciones": [
+            "A. Únicamente el presupuesto y el número de usuarios finales.",
+            "B. Solo las actividades y el orden alfabético de sus responsables.",
+            "C. Las tecnologías disponibles y las preferencias personales del equipo.",
+            "D. Actividades, dependencias, esfuerzo, duración, recursos, costes e hitos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-34-Pregunta: ¿Qué debe contemplar la planificación del seguimiento y la adaptación?",
+        "opciones": [
+            "A. La aprobación del presupuesto y la selección del proveedor exclusivamente.",
+            "B. Una fecha de cierre y un informe final sin controles intermedios.",
+            "C. Entregables, criterios de aceptación, métricas y mecanismos de revisión y replanificación.",
+            "D. La asignación inicial de tareas sin posibilidad de revisión."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-35-Pregunta: ¿Qué diferencia existe entre esfuerzo y duración en la planificación?",
+        "opciones": [
+            "A. Ambos conceptos representan siempre el mismo valor numérico.",
+            "B. El esfuerzo mide tiempo de calendario y la duración mide coste económico.",
+            "C. La duración mide el tamaño funcional y el esfuerzo mide el alcance.",
+            "D. El esfuerzo mide trabajo requerido y la duración expresa el tiempo de calendario."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-36-Pregunta: ¿Qué representa una dependencia entre actividades?",
+        "opciones": [
+            "A. Una relación que condiciona cuándo puede comenzar o terminar una actividad respecto a otra.",
+            "B. Una relación de autoridad entre el director y el equipo.",
+            "C. Una coincidencia entre actividades que no afecta al calendario.",
+            "D. Una asignación presupuestaria compartida entre departamentos."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-37-Pregunta: ¿Para qué se identifican hitos en un proyecto?",
+        "opciones": [
+            "A. Para sustituir los entregables por reuniones de seguimiento.",
+            "B. Para estimar el tamaño del código fuente de cada módulo.",
+            "C. Para registrar únicamente las incidencias técnicas detectadas.",
+            "D. Para señalar eventos o puntos relevantes que permiten controlar el avance."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-38-Pregunta: ¿Qué técnica de planificación representa las actividades sobre una escala temporal mediante barras?",
+        "opciones": [
+            "A. Diagrama de Gantt.",
+            "B. Diagrama de Pareto.",
+            "C. Diagrama de Ishikawa.",
+            "D. Matriz de probabilidad e impacto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-39-Pregunta: ¿Qué información permite visualizar principalmente un diagrama de Gantt?",
+        "opciones": [
+            "A. La relación causal entre un problema y sus causas.",
+            "B. La distribución de probabilidad de los riesgos.",
+            "C. La programación temporal de actividades y su duración.",
+            "D. La estructura jerárquica de los objetivos estratégicos."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-40-Pregunta: ¿Qué utilidad tiene representar las dependencias entre actividades en una red de proyecto?",
+        "opciones": [
+            "A. Medir la satisfacción de los interesados con el producto.",
+            "B. Analizar las secuencias de trabajo y detectar las actividades que condicionan el calendario.",
+            "C. Determinar el valor de negocio de cada requisito.",
+            "D. Clasificar las funcionalidades según su complejidad técnica."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-41-Pregunta: ¿Qué es el camino crítico en la planificación de un proyecto?",
+        "opciones": [
+            "A. La secuencia de actividades que determina la duración mínima del proyecto según sus dependencias.",
+            "B. La ruta que contiene todas las actividades con recursos compartidos.",
+            "C. El conjunto de actividades que pueden retrasarse sin afectar a la fecha final.",
+            "D. La secuencia de tareas con mayor coste económico individual."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-42-Pregunta: ¿Qué implica que una actividad del camino crítico se retrase y no existan márgenes disponibles?",
+        "opciones": [
+            "A. El alcance se reduce sin necesidad de tomar decisiones.",
+            "B. Puede retrasar la fecha de finalización del proyecto.",
+            "C. Se reduce automáticamente el esfuerzo total del proyecto.",
+            "D. El retraso se absorbe siempre mediante las holguras de otras tareas."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-43-Pregunta: ¿Qué aporta una estimación de duración basada en tres valores, optimista, más probable y pesimista?",
+        "opciones": [
+            "A. Sustituye el análisis de dependencias por una media simple.",
+            "B. Considera la incertidumbre de la duración de una actividad.",
+            "C. Permite calcular el valor funcional del producto.",
+            "D. Determina el coste de los recursos sin considerar el calendario."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-44-Pregunta: ¿Qué debe hacer el equipo cuando el seguimiento muestra desviaciones relevantes respecto al plan?",
+        "opciones": [
+            "A. Esperar al cierre para comunicar las desviaciones.",
+            "B. Analizar la situación y adaptar o replanificar el trabajo cuando sea necesario.",
+            "C. Mantener el plan original para conservar su validez documental.",
+            "D. Cambiar los objetivos sin evaluar el impacto sobre las restricciones."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-45-Pregunta: ¿Qué función cumplen los criterios de aceptación en la planificación?",
+        "opciones": [
+            "A. Definen las condiciones que debe satisfacer un entregable para ser aceptado.",
+            "B. Establecen las competencias profesionales de cada desarrollador.",
+            "C. Calculan la duración a partir del tamaño del producto.",
+            "D. Determinan la prioridad estratégica de toda la cartera."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-46-Pregunta: ¿Por qué la planificación software debe contemplar hipótesis y dependencias críticas?",
+        "opciones": [
+            "A. Porque sustituyen la identificación de riesgos.",
+            "B. Porque pueden condicionar la viabilidad del plan y requerir respuestas o contingencias.",
+            "C. Porque eliminan la necesidad de estimar recursos.",
+            "D. Porque permiten fijar el alcance sin consultar a los interesados."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-47-Pregunta: ¿Qué papel tienen los interesados durante la gestión del proyecto?",
+        "opciones": [
+            "A. Sus necesidades e inquietudes deben abordarse mientras se planifica y ejecuta el proyecto.",
+            "B. Sustituyen al director del proyecto en la gestión de restricciones.",
+            "C. Solo intervienen al aprobar el entregable final.",
+            "D. Asumen siempre la responsabilidad de dirigir al equipo técnico."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-48-Pregunta: ¿Qué criterio de éxito resulta más completo para valorar un proyecto software?",
+        "opciones": [
+            "A. Finalizar con el menor coste posible aunque no se satisfagan requisitos.",
+            "B. Generar valor suficiente para justificar el esfuerzo y el coste, además de gestionar sus restricciones.",
+            "C. Entregar toda la documentación aunque no exista software operativo.",
+            "D. Cumplir el calendario original aunque el producto no sea útil."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-49-Pregunta: ¿Qué función tiene el cronograma dentro del plan del proyecto?",
+        "opciones": [
+            "A. Definir los criterios de aceptación de cada requisito funcional.",
+            "B. Representar temporalmente las actividades, sus duraciones y sus relaciones de programación.",
+            "C. Describir la estructura funcional del producto y sus interfaces.",
+            "D. Registrar únicamente los costes reales de las actividades completadas."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-50-Pregunta: ¿Por qué conviene seleccionar el enfoque de desarrollo antes de concretar toda la planificación?",
+        "opciones": [
+            "A. Porque la selección del enfoque sustituye la definición del alcance.",
+            "B. Porque permite prescindir de estimaciones y de identificación de riesgos.",
+            "C. Porque el enfoque predictivo, adaptativo o híbrido condiciona cómo se organiza y revisa el trabajo.",
+            "D. Porque el enfoque determina por sí solo el valor de negocio del producto."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-01-Pregunta: ¿Por qué la estimación del software suele realizarse mediante refinamientos sucesivos?",
+        "opciones": [
+            "A. Porque el esfuerzo y la duración se conocen con exactitud desde la definición inicial.",
+            "B. Porque las estimaciones iniciales solo pueden realizarse cuando existe código.",
+            "C. Porque el tamaño del producto aumenta necesariamente en cada fase.",
+            "D. Porque la incertidumbre disminuye a medida que se conocen mejor las prestaciones y se toman decisiones detalladas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-02-Pregunta: ¿Qué orden de etapas presenta el proceso general de estimación del software?",
+        "opciones": [
+            "A. Estimar calendario, estimar costes y determinar requisitos.",
+            "B. Estimar recursos, estimar riesgos y calcular líneas de código.",
+            "C. Estimar tamaño, estimar esfuerzo y estimar planificación o calendario.",
+            "D. Estimar esfuerzo, estimar calidad y estimar funcionalidad."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-03-Pregunta: ¿Por qué se considera que la estimación del tamaño es la etapa más compleja?",
+        "opciones": [
+            "A. Porque se calcula directamente a partir del número de personas disponibles.",
+            "B. Porque depende exclusivamente del lenguaje de programación elegido.",
+            "C. Porque requiere valorar la amplitud, profundidad y complejidad de las prestaciones del producto.",
+            "D. Porque solo puede realizarse después de completar las pruebas de aceptación."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-04-Pregunta: ¿En qué unidades puede expresarse el tamaño de un producto software según el tema?",
+        "opciones": [
+            "A. En personas-mes o semanas de calendario.",
+            "B. En número de riesgos y dependencias del proyecto.",
+            "C. En coste monetario por desarrollador.",
+            "D. En líneas de código o puntos función, entre otras medidas de tamaño."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-05-Pregunta: ¿Qué representa el esfuerzo de un proyecto software?",
+        "opciones": [
+            "A. La cantidad de trabajo necesaria para realizar el proyecto o sus elementos.",
+            "B. El tiempo de calendario transcurrido entre inicio y fin.",
+            "C. El coste de adquisición de las herramientas de desarrollo.",
+            "D. El número de funcionalidades visibles para el usuario."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-06-Pregunta: ¿Qué unidades se utilizan habitualmente para medir el esfuerzo?",
+        "opciones": [
+            "A. Semanas de calendario, meses naturales o fechas de entrega.",
+            "B. Euros por licencia, coste de hardware o número de usuarios.",
+            "C. Líneas de código, puntos función o puntos objeto.",
+            "D. Personas-día, personas-mes u horas de analista."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-07-Pregunta: ¿Qué relación establece el material entre esfuerzo y coste?",
+        "opciones": [
+            "A. El esfuerzo representa el presupuesto y el coste representa el tamaño.",
+            "B. Existe una relación directa, por lo que en software se suelen considerar equivalentes al estimar.",
+            "C. El coste se obtiene únicamente a partir de la duración del proyecto.",
+            "D. Son magnitudes independientes que no pueden relacionarse."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-08-Pregunta: ¿Qué se obtiene al estimar la duración?",
+        "opciones": [
+            "A. Una valoración de la complejidad técnica del código fuente.",
+            "B. Una estimación del número de personas necesarias sin horizonte temporal.",
+            "C. Una medida de la funcionalidad entregada al usuario.",
+            "D. Una previsión del tiempo de calendario necesario, expresada en días, semanas o meses."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-09-Pregunta: ¿Qué técnica estima el tamaño de un nuevo sistema a partir de proyectos anteriores con características similares?",
+        "opciones": [
+            "A. Modelo paramétrico.",
+            "B. Estimación por analogía.",
+            "C. Estimación Bottom-up.",
+            "D. Juicio de expertos basado exclusivamente en entrevistas."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-10-Pregunta: Un equipo divide un sistema en partes, estima cada una comparándola con componentes de un sistema anterior y suma los resultados. ¿Qué técnica utiliza?",
+        "opciones": [
+            "A. Estimación por analogía global.",
+            "B. Estimación heurística mediante reglas difusas.",
+            "C. Estimación Bottom-up.",
+            "D. Modelo paramétrico."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-11-Pregunta: ¿Qué caracteriza a los modelos paramétricos de estimación?",
+        "opciones": [
+            "A. Utilizan modelos matemáticos o algorítmicos basados en parámetros del producto y del proyecto.",
+            "B. Comparan el proyecto con otro sin utilizar relaciones matemáticas.",
+            "C. Se basan únicamente en la opinión individual de un experto.",
+            "D. Descomponen el sistema en tareas y suman sus duraciones."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-12-Pregunta: ¿Qué información aprovecha la estimación por analogía del esfuerzo?",
+        "opciones": [
+            "A. El calendario de reuniones y revisiones del proyecto.",
+            "B. La cantidad de requisitos funcionales aún no priorizados.",
+            "C. Datos históricos de la organización sobre proyectos de tamaño similar.",
+            "D. El número de integrantes del equipo sin considerar trabajos anteriores."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-13-Pregunta: ¿Qué técnica algorítmica se cita como ejemplo para convertir tamaño en esfuerzo?",
+        "opciones": [
+            "A. COCOMO.",
+            "B. Planning Poker.",
+            "C. Análisis de Pareto.",
+            "D. Diagrama de Gantt."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-14-Pregunta: ¿Qué tipo de información puede utilizarse para estimar la duración a partir del esfuerzo?",
+        "opciones": [
+            "A. Datos históricos, tablas de estimación, funciones semiempíricas o herramientas de planificación.",
+            "B. El número de requisitos sin considerar recursos ni dependencias.",
+            "C. Solo la cantidad de líneas de código del módulo principal.",
+            "D. Únicamente la fecha solicitada por el cliente."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-15-Pregunta: ¿Qué ventaja aporta el software de gestión de proyectos al estimar la duración?",
+        "opciones": [
+            "A. Sustituye la identificación de dependencias entre actividades.",
+            "B. Determina el valor de negocio de los requisitos pendientes.",
+            "C. Permite planificar la duración teniendo en cuenta la utilización de los recursos disponibles.",
+            "D. Convierte automáticamente cualquier tamaño funcional en coste exacto."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-16-Pregunta: ¿Qué distingue a un modelo algorítmico empírico de uno teórico?",
+        "opciones": [
+            "A. El empírico se aplica al calendario y el teórico solo a la calidad.",
+            "B. El empírico mide funcionalidad y el teórico cuenta líneas de código.",
+            "C. El empírico utiliza juicio de expertos y el teórico compara proyectos similares.",
+            "D. El empírico se construye a partir de datos históricos; el teórico deriva de hipótesis sobre el comportamiento del proyecto."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-17-Pregunta: ¿Cuál es un ejemplo de modelo algorítmico empírico citado en el material?",
+        "opciones": [
+            "A. Planning Poker.",
+            "B. COCOMO.",
+            "C. SLIM.",
+            "D. Puntos de historia."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-18-Pregunta: ¿Qué ejemplo de modelo algorítmico teórico se menciona en los apuntes?",
+        "opciones": [
+            "A. COCOMO.",
+            "B. SLIM.",
+            "C. Estimación Bottom-up.",
+            "D. Juicio de expertos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-19-Pregunta: ¿Qué técnicas se incluyen en el grupo de estimación heurística?",
+        "opciones": [
+            "A. Análisis de valor ganado, matrices RACI y tableros Kanban.",
+            "B. Reglas de inducción, lógica difusa, redes neuronales y razonamiento basado en casos.",
+            "C. Puntos función, puntos objeto y líneas de código exclusivamente.",
+            "D. Diagramas de Gantt, PERT y camino crítico."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-20-Pregunta: ¿Cuál es una ventaja de la estimación algorítmica?",
+        "opciones": [
+            "A. Se adapta automáticamente a cualquier proyecto diferente.",
+            "B. Puede ser objetiva, sistemática y reproducible cuando dispone de datos adecuados.",
+            "C. No requiere definir parámetros ni supuestos.",
+            "D. No necesita datos históricos ni calibración."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-21-Pregunta: ¿Qué limitación presenta la estimación por analogía?",
+        "opciones": [
+            "A. Depende de encontrar proyectos realmente comparables y disponer de datos fiables.",
+            "B. No puede aprovechar la experiencia de proyectos anteriores.",
+            "C. Requiere construir un modelo matemático de regresión.",
+            "D. Solo puede aplicarse cuando el producto está terminado."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-22-Pregunta: ¿Qué limitación se asocia al juicio de expertos?",
+        "opciones": [
+            "A. No permite incorporar conocimiento especializado.",
+            "B. Puede ser subjetivo y depender de la experiencia y los sesgos del experto.",
+            "C. Necesita obligatoriamente un gran conjunto de datos etiquetados.",
+            "D. No resulta útil cuando existe poca información histórica."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-23-Pregunta: ¿Por qué resulta importante estimar adecuadamente el tamaño?",
+        "opciones": [
+            "A. Porque permite determinar directamente la calidad en uso del producto.",
+            "B. Porque sirve de base para derivar esfuerzo, duración y costes.",
+            "C. Porque elimina la incertidumbre sobre la tecnología seleccionada.",
+            "D. Porque sustituye la gestión del alcance y de los requisitos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-24-Pregunta: ¿Qué problemas presenta utilizar líneas de código como medida temprana de tamaño?",
+        "opciones": [
+            "A. No existe una definición universal, depende del lenguaje y es difícil estimarlas al inicio.",
+            "B. Es independiente del lenguaje y de las decisiones de diseño.",
+            "C. No permite contar instrucciones una vez terminado el producto.",
+            "D. Mide directamente la funcionalidad desde la perspectiva del usuario."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-25-Pregunta: ¿Qué motivación explica la aparición de los Puntos Función?",
+        "opciones": [
+            "A. Medir la complejidad interna de los algoritmos implementados.",
+            "B. Disponer de una medida del tamaño menos dependiente del lenguaje que las líneas de código.",
+            "C. Sustituir la estimación del esfuerzo por una medición de duración.",
+            "D. Contabilizar únicamente pantallas e informes de una aplicación."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-26-Pregunta: ¿Qué mide principalmente un Punto Función?",
+        "opciones": [
+            "A. La duración de las actividades de diseño e implementación.",
+            "B. La funcionalidad proporcionada por el programa desde la perspectiva del usuario.",
+            "C. La cantidad de personas necesarias para desarrollar el sistema.",
+            "D. El número de instrucciones ejecutables del código."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-27-Pregunta: ¿Qué perspectiva adopta el análisis de Puntos Función?",
+        "opciones": [
+            "A. La perspectiva del sistema por parte del usuario.",
+            "B. La perspectiva de la estructura interna del código fuente.",
+            "C. La perspectiva del calendario y de las dependencias del proyecto.",
+            "D. La perspectiva del coste de infraestructura y licencias."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-28-Pregunta: ¿Cuál es el primer paso indicado para calcular Puntos Función?",
+        "opciones": [
+            "A. Determinar el lenguaje de programación y contar sus instrucciones.",
+            "B. Calcular el factor de ajuste sin conocer las funcionalidades.",
+            "C. Asignar pesos a los elementos funcionales antes de identificarlos.",
+            "D. Medir el alcance, decidiendo si la estimación se realiza por módulos o globalmente."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-29-Pregunta: ¿Cuáles son los cinco elementos funcionales identificados en el método de Puntos Función?",
+        "opciones": [
+            "A. Procesos, recursos, riesgos, hitos y entregables.",
+            "B. Pantallas, informes, componentes 3GL, módulos y tablas.",
+            "C. ILF, EIF, entradas externas, salidas externas y consultas externas.",
+            "D. Clases, métodos, atributos, interfaces y paquetes."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-30-Pregunta: ¿Qué caracteriza a un fichero lógico interno (ILF)?",
+        "opciones": [
+            "A. Un grupo de datos utilizado por la aplicación pero mantenido por otra.",
+            "B. Un grupo de datos lógicamente relacionado que mantiene la propia aplicación.",
+            "C. Una consulta que recupera información sin actualizar datos.",
+            "D. Una entrada de datos que actualiza un fichero externo."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-31-Pregunta: ¿Qué diferencia a un fichero de interfaz externo (EIF) de un ILF?",
+        "opciones": [
+            "A. El EIF es una consulta y el ILF es una transacción de actualización.",
+            "B. El EIF representa una salida calculada y el ILF una entrada de usuario.",
+            "C. El EIF se mantiene dentro de la aplicación y el ILF fuera de ella.",
+            "D. El EIF es utilizado por la aplicación, pero se mantiene fuera de sus límites."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-32-Pregunta: Una operación recibe datos desde fuera de la aplicación y actualiza información mantenida por ella. ¿Qué elemento funcional representa?",
+        "opciones": [
+            "A. Fichero de interfaz externo (EIF).",
+            "B. Consulta externa (EQ).",
+            "C. Salida externa (EO).",
+            "D. Entrada externa (EI)."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-33-Pregunta: Una función genera un informe con datos derivados mediante cálculos y lo envía al exterior. ¿Qué elemento funcional encaja mejor?",
+        "opciones": [
+            "A. Entrada externa (EI).",
+            "B. Consulta externa (EQ).",
+            "C. Salida externa (EO).",
+            "D. Fichero lógico interno (ILF)."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-34-Pregunta: Una función permite recuperar datos sin actualizar ficheros ni realizar cálculos derivados relevantes. ¿Qué elemento representa?",
+        "opciones": [
+            "A. Consulta externa (EQ).",
+            "B. Entrada externa (EI).",
+            "C. Salida externa (EO).",
+            "D. Fichero lógico interno (ILF)."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-35-Pregunta: ¿Qué se realiza después de identificar los elementos funcionales en el cálculo de Puntos Función?",
+        "opciones": [
+            "A. Determinar su nivel de complejidad y aplicar el peso correspondiente.",
+            "B. Estimar el porcentaje de reutilización de pantallas e informes.",
+            "C. Asignar responsables y fechas a cada elemento funcional.",
+            "D. Calcular directamente el esfuerzo sin clasificar los elementos."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-36-Pregunta: ¿Qué representa un Punto Función sin ajustar?",
+        "opciones": [
+            "A. El tamaño final después de considerar todos los factores de ajuste.",
+            "B. La suma ponderada de los elementos funcionales antes de aplicar el factor de ajuste.",
+            "C. La cantidad de líneas de código equivalente al producto.",
+            "D. El esfuerzo estimado a partir del coste por persona-mes."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-37-Pregunta: ¿Qué se obtiene al aplicar el factor de ajuste a los Puntos Función sin ajustar?",
+        "opciones": [
+            "A. El esfuerzo nominal en personas-mes.",
+            "B. La duración estimada del calendario.",
+            "C. Los Puntos Función ajustados.",
+            "D. Los puntos objeto nuevos."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-38-Pregunta: ¿Qué limitación se atribuye a los Puntos Función en el material?",
+        "opciones": [
+            "A. Solo pueden calcularse después de conocer las líneas de código.",
+            "B. Consideran únicamente pantallas, informes y módulos 3GL.",
+            "C. Su cálculo requiere identificar y clasificar elementos funcionales, lo que exige analizar los requisitos.",
+            "D. Dependen directamente del lenguaje de programación utilizado."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-39-Pregunta: ¿Qué caracteriza a los Puntos Objeto frente a los Puntos Función?",
+        "opciones": [
+            "A. Miden exclusivamente la funcionalidad lógica desde la perspectiva del usuario.",
+            "B. Se basan en los cinco elementos funcionales del análisis clásico.",
+            "C. Consideran pantallas, informes y componentes 3GL, por lo que pueden estimarse a partir de especificaciones tempranas.",
+            "D. Se calculan contando instrucciones del lenguaje de implementación."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-40-Pregunta: ¿Qué elementos se cuentan al estimar el tamaño mediante Puntos Objeto?",
+        "opciones": [
+            "A. Pantallas, informes y componentes 3GL.",
+            "B. Entradas externas, salidas externas, consultas y ficheros lógicos.",
+            "C. Clases, métodos, atributos y relaciones de herencia.",
+            "D. Líneas de código, defectos, horas y personas asignadas."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-41-Pregunta: ¿Cómo se clasifican las instancias de objeto para calcular Puntos Objeto?",
+        "opciones": [
+            "A. Según su origen interno, externo o compartido.",
+            "B. Según su prioridad alta, media o baja.",
+            "C. Según su duración corta, media o larga.",
+            "D. Según niveles de complejidad simple, media o difícil."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-42-Pregunta: ¿Qué expresa el porcentaje de reutilización en el método de Puntos Objeto?",
+        "opciones": [
+            "A. La proporción del trabajo estimado que se espera reutilizar en el proyecto.",
+            "B. El porcentaje de esfuerzo dedicado a pruebas y validación.",
+            "C. La proporción de componentes que deben desarrollarse en 3GL.",
+            "D. La proporción de pantallas que se ejecutarán en producción."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-43-Pregunta: ¿Cómo se calculan los nuevos Puntos Objeto a desarrollar según la fórmula del tema?",
+        "opciones": [
+            "A. NPO = Puntos Objeto × (100 − %Reuse) / 100.",
+            "B. NPO = Puntos Objeto × (100 + %Reuse) / 100.",
+            "C. NPO = Puntos Objeto / %Reuse.",
+            "D. NPO = Puntos Objeto × %Reuse / 100."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-44-Pregunta: ¿Cómo se obtiene el esfuerzo estimado mediante el enfoque de Puntos Objeto descrito?",
+        "opciones": [
+            "A. Restando el porcentaje de reutilización al número de personas disponibles.",
+            "B. Multiplicando los nuevos Puntos Objeto por la duración del calendario.",
+            "C. Dividiendo los nuevos Puntos Objeto entre la productividad estimada.",
+            "D. Dividiendo la productividad entre el porcentaje de reutilización."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-45-Pregunta: ¿Qué expresa la productividad en el contexto de la estimación del software?",
+        "opciones": [
+            "A. La cantidad de funcionalidades que acepta el cliente por Sprint.",
+            "B. El número de personas asignadas a cada módulo.",
+            "C. El coste total del proyecto dividido entre su duración.",
+            "D. La cantidad de tamaño que puede producirse por unidad de esfuerzo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-46-Pregunta: ¿Qué familia de modelos incluye COCOMO II?",
+        "opciones": [
+            "A. Modelos paramétricos de estimación del esfuerzo y coste del software.",
+            "B. Métodos de medición de satisfacción de usuarios.",
+            "C. Técnicas de planificación temporal basadas en redes de actividades.",
+            "D. Métodos de estimación basados exclusivamente en juicio de expertos."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-47-Pregunta: ¿Qué caracteriza al modelo Application Composition de COCOMO II?",
+        "opciones": [
+            "A. Calcula la duración a partir de la cantidad de reuniones del equipo.",
+            "B. Se aplica únicamente a proyectos de mantenimiento correctivo.",
+            "C. Estima el esfuerzo cuando la arquitectura está definida y se conoce el código.",
+            "D. Estima el esfuerzo en etapas tempranas utilizando Puntos Objeto."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-48-Pregunta: ¿Qué diferencia general existe entre Early Design y Post-Architecture en COCOMO II?",
+        "opciones": [
+            "A. Early Design estima duración y Post-Architecture mide funcionalidad.",
+            "B. Early Design se utiliza con información preliminar; Post-Architecture dispone de una arquitectura más definida.",
+            "C. Early Design se basa en puntos objeto y Post-Architecture solo en juicio experto.",
+            "D. Post-Architecture se aplica antes de conocer los requisitos y Early Design al finalizar."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-49-Pregunta: ¿Qué representan los factores escalares de COCOMO II?",
+        "opciones": [
+            "A. Atributos que clasifican pantallas e informes por complejidad.",
+            "B. Factores que convierten directamente el esfuerzo en coste salarial.",
+            "C. Parámetros que determinan la cantidad de entradas y salidas externas.",
+            "D. Características del proyecto que influyen en cómo crece el esfuerzo con el tamaño."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-50-Pregunta: ¿Por qué deben conservarse datos históricos de estimaciones en una organización?",
+        "opciones": [
+            "A. Permiten eliminar la incertidumbre en cualquier proyecto nuevo.",
+            "B. Permiten sustituir el análisis de requisitos por comparaciones automáticas.",
+            "C. Permiten calibrar modelos y valorar la validez de estimaciones en proyectos posteriores.",
+            "D. Permiten calcular la calidad del producto sin ejecutar pruebas."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-01-Pregunta: ¿Cómo se denominan los riesgos con efectos desfavorables sobre los objetivos?",
+        "opciones": [
+            "A. Incidencias.",
+            "B. Oportunidades.",
+            "C. Supuestos.",
+            "D. Amenazas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-02-Pregunta: ¿Cómo se denominan los riesgos que pueden producir efectos favorables sobre los objetivos?",
+        "opciones": [
+            "A. Restricciones.",
+            "B. Oportunidades.",
+            "C. Amenazas.",
+            "D. Incidencias."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-03-Pregunta: Un fallo de integración ya se ha producido y está bloqueando el trabajo. Según el material, ¿cómo debe clasificarse?",
+        "opciones": [
+            "A. Como una hipótesis pendiente de validación.",
+            "B. Como una incidencia que requiere atención.",
+            "C. Como una oportunidad todavía incierta.",
+            "D. Como una amenaza que podría producirse en el futuro."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-04-Pregunta: ¿Qué diferencia básica existe entre un riesgo y una incidencia?",
+        "opciones": [
+            "A. El riesgo es positivo y la incidencia siempre es negativa.",
+            "B. El riesgo es incierto y puede ocurrir; la incidencia ya se ha producido.",
+            "C. El riesgo solo afecta al coste y la incidencia solo al alcance.",
+            "D. El riesgo ya ha ocurrido y la incidencia es una posibilidad futura."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-05-Pregunta: ¿Cuál de estos elementos forma parte del Plan de Gestión de Riesgos?",
+        "opciones": [
+            "A. La lista de historias de usuario ya aceptadas.",
+            "B. Los roles, las responsabilidades, la metodología y el calendario de gestión.",
+            "C. El inventario de entregables de proveedores sin valoración de riesgo.",
+            "D. El código fuente de los componentes críticos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-06-Pregunta: ¿Qué describe la estrategia de riesgos dentro del plan?",
+        "opciones": [
+            "A. La asignación diaria de tareas a cada desarrollador.",
+            "B. La secuencia de pruebas de aceptación del producto.",
+            "C. El enfoque general que seguirá el proyecto para gestionar sus riesgos.",
+            "D. La arquitectura técnica seleccionada para el sistema."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-07-Pregunta: ¿Qué expresa el apetito de riesgo de los interesados?",
+        "opciones": [
+            "A. La frecuencia con la que se convocan las reuniones del equipo.",
+            "B. La cantidad de riesgos que cada interesado debe identificar.",
+            "C. El nivel de riesgo que están dispuestos a asumir, expresado mediante umbrales para los objetivos.",
+            "D. El presupuesto máximo destinado a las pruebas de software."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-08-Pregunta: ¿Qué finalidad tiene la actividad de Identificar los Riesgos?",
+        "opciones": [
+            "A. Ejecutar las respuestas que ya han sido aprobadas.",
+            "B. Determinar qué riesgos pueden afectar al proyecto y documentar sus características.",
+            "C. Comprobar la eficacia de las respuestas durante toda la ejecución.",
+            "D. Calcular el coste exacto de todos los riesgos identificados."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-09-Pregunta: ¿Cuál de las siguientes técnicas puede utilizarse para identificar riesgos?",
+        "opciones": [
+            "A. Pruebas de aceptación para aprobar el incremento.",
+            "B. Diagrama de Gantt para representar el calendario.",
+            "C. Análisis de valor ganado para calcular desviaciones de coste.",
+            "D. Tormenta de ideas con miembros del equipo y otros participantes."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-10-Pregunta: Un equipo consulta a especialistas con experiencia en proyectos similares para detectar posibles amenazas. ¿Qué técnica de identificación utiliza?",
+        "opciones": [
+            "A. Juicio de expertos.",
+            "B. Seguimiento de respuestas.",
+            "C. Árbol de decisiones.",
+            "D. Análisis cuantitativo."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-11-Pregunta: ¿Qué técnica de recopilación de datos se basa en conversaciones estructuradas con personas que conocen el proyecto?",
+        "opciones": [
+            "A. Matriz de probabilidad e impacto.",
+            "B. Análisis de sensibilidad.",
+            "C. Simulación de Monte Carlo.",
+            "D. Entrevistas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-12-Pregunta: ¿Qué aporta una lista de comprobación durante la identificación de riesgos?",
+        "opciones": [
+            "A. Determina qué respuesta debe ejecutarse ante cada oportunidad.",
+            "B. Establece la duración de las actividades críticas del proyecto.",
+            "C. Permite revisar sistemáticamente riesgos conocidos o categorías habituales.",
+            "D. Calcula el impacto económico agregado de los riesgos."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-13-Pregunta: ¿Qué representa una Estructura de Desglose del Riesgo (RBS)?",
+        "opciones": [
+            "A. Una secuencia temporal de actividades y dependencias.",
+            "B. Una representación de los costes reales por fase del proyecto.",
+            "C. Una relación de responsables y tareas de cada Sprint.",
+            "D. Una clasificación jerárquica de las fuentes o categorías de riesgo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-14-Pregunta: ¿Qué analiza una técnica de causa raíz aplicada a la identificación de riesgos?",
+        "opciones": [
+            "A. Las causas subyacentes que pueden originar problemas o incertidumbres.",
+            "B. La eficacia de las acciones que ya se han ejecutado.",
+            "C. La prioridad de los riesgos a partir de su probabilidad e impacto.",
+            "D. El coste esperado de las alternativas de respuesta."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-15-Pregunta: ¿Qué puede aportar un análisis FODA a la identificación de riesgos?",
+        "opciones": [
+            "A. La identificación de fortalezas, oportunidades, debilidades y amenazas relacionadas con el proyecto.",
+            "B. La estimación del esfuerzo mediante factores escalares.",
+            "C. La medición del avance mediante hitos y líneas base.",
+            "D. La clasificación de funciones según entradas, salidas y consultas."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-16-Pregunta: ¿Qué información recoge el Registro de Riesgos?",
+        "opciones": [
+            "A. La relación de requisitos funcionales y sus criterios de aceptación.",
+            "B. Únicamente el coste total y la duración prevista del proyecto.",
+            "C. Solo las incidencias que ya se han resuelto por el equipo.",
+            "D. Riesgos identificados, causas, efectos, responsables, análisis, respuestas y estado."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-17-Pregunta: ¿Qué diferencia existe entre el Registro de Riesgos y el Informe de Riesgos?",
+        "opciones": [
+            "A. El registro se usa al cierre y el informe únicamente al inicio.",
+            "B. El registro detalla riesgos individuales; el informe resume la exposición global y los riesgos principales.",
+            "C. El registro recoge costes y el informe describe exclusivamente tareas.",
+            "D. El registro contiene solo oportunidades y el informe solo amenazas."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-18-Pregunta: ¿Qué finalidad tiene asignar un responsable a cada riesgo?",
+        "opciones": [
+            "A. Eliminar la necesidad de revisar el riesgo durante el proyecto.",
+            "B. Transferir automáticamente el riesgo a esa persona.",
+            "C. Convertir el riesgo en una incidencia ya materializada.",
+            "D. Aclarar quién debe realizar el seguimiento y gestionar las acciones asociadas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-19-Pregunta: ¿Qué se evalúa en el análisis cualitativo de riesgos?",
+        "opciones": [
+            "A. El efecto agregado de todas las incertidumbres mediante modelos numéricos.",
+            "B. El coste exacto de implementar cada respuesta.",
+            "C. Los riesgos según su probabilidad de ocurrencia y su impacto.",
+            "D. La productividad del equipo en función del tamaño del software."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-20-Pregunta: ¿Qué se evalúa en el análisis cuantitativo de riesgos?",
+        "opciones": [
+            "A. La identificación inicial de causas y categorías de riesgo.",
+            "B. El efecto combinado de los riesgos y las incertidumbres sobre los objetivos del proyecto.",
+            "C. La asignación de un responsable para cada riesgo individual.",
+            "D. La clasificación ordinal de cada riesgo mediante adjetivos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-21-Pregunta: ¿Qué expresa la exposición a un riesgo en el análisis cualitativo descrito?",
+        "opciones": [
+            "A. La diferencia entre el impacto máximo y el impacto mínimo.",
+            "B. El producto de la probabilidad de ocurrencia por la magnitud del impacto.",
+            "C. La división del coste del riesgo entre su probabilidad.",
+            "D. La suma de la probabilidad y el coste de respuesta."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-22-Pregunta: Un riesgo tiene una probabilidad del 25 % y causaría un retraso de cuatro semanas. ¿Cuál es su exposición expresada en tiempo?",
+        "opciones": [
+            "A. Una semana.",
+            "B. Una cuarta parte de una semana.",
+            "C. Tres semanas.",
+            "D. Cuatro semanas."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-23-Pregunta: ¿Qué unidades pueden utilizarse para expresar el impacto de un riesgo?",
+        "opciones": [
+            "A. Tiempo, dinero o alcance, entre otras magnitudes relacionadas con los objetivos.",
+            "B. Solo número de personas y cantidad de reuniones.",
+            "C. Exclusivamente número de líneas de código.",
+            "D. Únicamente el porcentaje de avance del cronograma."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-24-Pregunta: ¿Qué finalidad tiene el método Delphi en la valoración de riesgos?",
+        "opciones": [
+            "A. Calcular el valor monetario esperado de escenarios económicos.",
+            "B. Obtener y refinar estimaciones de varios participantes mediante discusión estructurada.",
+            "C. Ordenar actividades según sus dependencias temporales.",
+            "D. Representar gráficamente alternativas y resultados de decisión."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-25-Pregunta: ¿Cómo ayuda el uso de escalas verbales de probabilidad a valorar riesgos?",
+        "opciones": [
+            "A. Evita que sea necesario valorar el impacto de los riesgos.",
+            "B. Sustituye la documentación de las causas y consecuencias.",
+            "C. Permite expresar niveles cualitativos y asociarlos a valores numéricos definidos.",
+            "D. Determina por sí solo la estrategia de respuesta adecuada."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-26-Pregunta: ¿Qué utilidad tiene una matriz de probabilidad e impacto?",
+        "opciones": [
+            "A. Clasificar y priorizar riesgos combinando sus niveles de probabilidad e impacto.",
+            "B. Representar la secuencia de actividades del proyecto.",
+            "C. Calcular el coste exacto de cada respuesta aprobada.",
+            "D. Identificar los responsables de los entregables funcionales."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-27-Pregunta: Un riesgo tiene una probabilidad baja, pero un impacto potencial muy alto. ¿Qué debe considerarse al priorizarlo?",
+        "opciones": [
+            "A. La fecha en que se identificó, con independencia de sus consecuencias.",
+            "B. La probabilidad exclusivamente, sin considerar el impacto.",
+            "C. El impacto exclusivamente, sin considerar la probabilidad.",
+            "D. La combinación de probabilidad e impacto según los criterios definidos para el proyecto."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-28-Pregunta: ¿Qué caracteriza al análisis del Valor Monetario Esperado (EMV)?",
+        "opciones": [
+            "A. Calcula un resultado promedio ponderando cada posible resultado por su probabilidad.",
+            "B. Mide el impacto cualitativo mediante categorías descriptivas.",
+            "C. Asigna el mismo peso a todos los resultados posibles.",
+            "D. Selecciona la alternativa con menor duración sin considerar incertidumbre."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-29-Pregunta: ¿Cómo se calcula el EMV de un conjunto de resultados posibles?",
+        "opciones": [
+            "A. Restando la probabilidad de cada escenario al coste total.",
+            "B. Multiplicando cada resultado por su probabilidad y sumando los productos.",
+            "C. Sumando todos los resultados y dividiendo entre el número de escenarios.",
+            "D. Multiplicando el resultado más alto por la probabilidad más baja."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-30-Pregunta: ¿Qué signo suele tener el EMV de una oportunidad según el material?",
+        "opciones": [
+            "A. Siempre igual a cero.",
+            "B. Positivo.",
+            "C. Indeterminado por definición.",
+            "D. Negativo."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-31-Pregunta: ¿Qué signo suele tener el EMV de una amenaza según el material?",
+        "opciones": [
+            "A. Idéntico al coste de respuesta.",
+            "B. Negativo.",
+            "C. Siempre igual a cero.",
+            "D. Positivo."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-32-Pregunta: ¿Con qué técnica se utiliza habitualmente el Valor Monetario Esperado?",
+        "opciones": [
+            "A. Análisis mediante árbol de decisiones.",
+            "B. Estructura de Desglose del Riesgo.",
+            "C. Diagrama de Gantt.",
+            "D. Diagrama de Pareto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-33-Pregunta: ¿Qué permite representar un árbol de decisiones en el análisis cuantitativo?",
+        "opciones": [
+            "A. La distribución de actividades entre los miembros del equipo.",
+            "B. La evolución temporal de los riesgos durante cada Sprint.",
+            "C. Alternativas, posibles escenarios y resultados asociados a las decisiones.",
+            "D. La jerarquía de categorías de riesgo y sus causas."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-34-Pregunta: ¿Qué diferencia existe entre planificar una respuesta e implementarla?",
+        "opciones": [
+            "A. Planificar define la respuesta; implementar ejecuta las acciones previstas.",
+            "B. Planificar calcula el impacto y ejecutar elimina la incertidumbre.",
+            "C. Planificar asigna costes y ejecutar sustituye el análisis cualitativo.",
+            "D. Planificar registra incidencias y ejecutar identifica riesgos futuros."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-35-Pregunta: ¿Cuál de estas estrategias se aplica a una amenaza?",
+        "opciones": [
+            "A. Mejorar.",
+            "B. Evitar.",
+            "C. Explotar.",
+            "D. Compartir."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-36-Pregunta: Un equipo modifica el diseño para eliminar la causa de una amenaza y que deje de afectar al proyecto. ¿Qué estrategia aplica?",
+        "opciones": [
+            "A. Transferir.",
+            "B. Aceptar.",
+            "C. Evitar.",
+            "D. Mitigar."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-37-Pregunta: Una organización contrata un seguro o acuerda con un tercero asumir las consecuencias económicas de una amenaza. ¿Qué estrategia aplica?",
+        "opciones": [
+            "A. Escalar.",
+            "B. Mitigar.",
+            "C. Evitar.",
+            "D. Transferir."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-38-Pregunta: El equipo añade pruebas y controles para reducir la probabilidad o el impacto de un fallo potencial. ¿Qué estrategia aplica?",
+        "opciones": [
+            "A. Transferir.",
+            "B. Escalar.",
+            "C. Aceptar.",
+            "D. Mitigar."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-39-Pregunta: ¿Qué significa aceptar una amenaza como estrategia de respuesta?",
+        "opciones": [
+            "A. Trasladar la responsabilidad y sus consecuencias a un tercero.",
+            "B. Eliminar la causa de la amenaza mediante un cambio de alcance.",
+            "C. Reconocerla y decidir no actuar proactivamente más allá de la preparación que corresponda.",
+            "D. Reducir su probabilidad mediante acciones preventivas específicas."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-40-Pregunta: ¿Qué estrategia de respuesta a una amenaza se utiliza cuando queda fuera de la autoridad del equipo o requiere decisión de un nivel superior?",
+        "opciones": [
+            "A. Explotar.",
+            "B. Mejorar.",
+            "C. Compartir.",
+            "D. Escalar."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-41-Pregunta: ¿Cuál de estas estrategias se aplica a una oportunidad?",
+        "opciones": [
+            "A. Mitigar.",
+            "B. Evitar.",
+            "C. Explotar.",
+            "D. Transferir."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-42-Pregunta: Un equipo asigna recursos para que una oportunidad favorable se materialice con la mayor certeza posible. ¿Qué estrategia utiliza?",
+        "opciones": [
+            "A. Aceptar.",
+            "B. Mejorar.",
+            "C. Explotar.",
+            "D. Compartir."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-43-Pregunta: Una organización se asocia con otra entidad para aprovechar conjuntamente una oportunidad. ¿Qué estrategia aplica?",
+        "opciones": [
+            "A. Compartir.",
+            "B. Transferir.",
+            "C. Mitigar.",
+            "D. Evitar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-44-Pregunta: El equipo actúa para aumentar la probabilidad o el impacto positivo de una oportunidad, sin intentar asegurarla por completo. ¿Qué estrategia utiliza?",
+        "opciones": [
+            "A. Mejorar.",
+            "B. Aceptar.",
+            "C. Transferir.",
+            "D. Evitar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-45-Pregunta: ¿Qué persigue la estrategia de aceptar una oportunidad?",
+        "opciones": [
+            "A. Asegurar que la oportunidad se produzca mediante acciones específicas.",
+            "B. Compartir el beneficio con un socio que aporte capacidades.",
+            "C. Estar dispuesto a aprovechar el beneficio si se presenta, sin actuar para provocarlo.",
+            "D. Aumentar activamente su probabilidad mediante recursos adicionales."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-46-Pregunta: ¿Qué objetivo tiene el proceso de monitoreo de riesgos durante la ejecución?",
+        "opciones": [
+            "A. Cerrar los riesgos identificados aunque sus condiciones no hayan cambiado.",
+            "B. Identificar todos los riesgos una sola vez al inicio del proyecto.",
+            "C. Seguir los riesgos, revisar las respuestas, detectar nuevos riesgos y evaluar la eficacia de las acciones.",
+            "D. Sustituir el registro de riesgos por informes de avance."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-47-Pregunta: ¿Por qué conviene establecer una periodicidad para las sesiones de revisión de riesgos?",
+        "opciones": [
+            "A. Para mantener un seguimiento sistemático de los riesgos y de las respuestas durante el proyecto.",
+            "B. Para limitar la gestión de riesgos a las fechas de entrega.",
+            "C. Para reemplazar las revisiones de progreso del proyecto.",
+            "D. Para evitar que se identifiquen riesgos nuevos entre reuniones."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-48-Pregunta: ¿Qué tipo de información pueden aportar los informes de impedimentos al monitoreo de riesgos?",
+        "opciones": [
+            "A. Pueden revelar amenazas que están afectando o podrían afectar al proyecto.",
+            "B. Sustituyen el análisis de probabilidad e impacto.",
+            "C. Describen exclusivamente la calidad técnica del incremento.",
+            "D. Permiten determinar únicamente las oportunidades comerciales."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-49-Pregunta: ¿Qué pueden revelar las demostraciones de incrementos durante el monitoreo de riesgos?",
+        "opciones": [
+            "A. Únicamente incidencias de infraestructura resueltas.",
+            "B. Solo desviaciones presupuestarias ya cuantificadas.",
+            "C. Exclusivamente riesgos organizativos externos al producto.",
+            "D. Amenazas y oportunidades relacionadas con el producto y su evolución."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-50-Pregunta: ¿Qué debe hacerse cuando aparece un riesgo nuevo durante el seguimiento?",
+        "opciones": [
+            "A. Añadirlo al informe final sin asignar responsable ni valoración.",
+            "B. Sustituir automáticamente un riesgo anterior por el nuevo.",
+            "C. Ignorarlo hasta que se materialice como incidencia.",
+            "D. Identificarlo, analizarlo y planificar una respuesta adecuada si procede."
+        ],
+        "solucion": "D"
+    }
+]
