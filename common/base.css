@@ -81,6 +81,9 @@ button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,su
 .top p{margin:8px 0 0;color:var(--muted);font-size:.98rem}
 .page{min-width:0}
 .panel{background:linear-gradient(145deg,rgba(35,25,21,.96),rgba(24,17,15,.97));border:1px solid rgba(164,113,79,.35);border-radius:var(--radius);padding:clamp(20px,3vw,34px);margin:0 0 24px;box-shadow:var(--shadow)}
+
+/* Centrado de las pantallas de sesión: .panel define un margin shorthand que prevalece sobre el margen automático de .exam-page. */
+.panel.exam-page{margin-left:auto;margin-right:auto}
 .home-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:25px}
 .home-heading h2{margin:0;font-size:clamp(1.25rem,2vw,1.65rem);letter-spacing:-.025em}
 
