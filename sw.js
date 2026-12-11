@@ -4,6 +4,7 @@ const APP_NAMES = [
   'simulador-CalSisSw',
   'simulador-SegSisSw',
   'simulador-GesPrySw',
+  'simulador-ProceSis',
   'simulador-API',
   'simulador-DBBDD',
   'simulador-REQ',

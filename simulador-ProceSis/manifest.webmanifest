@@ -1,0 +1,19 @@
+{
+  "name": "Simulador de Procesos de Ingeniería de Software",
+  "short_name": "ProceSis",
+  "description": "Simulador de estudio y exámenes de Procesos de Ingeniería de Software",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#120d0b",
+  "theme_color": "#120d0b",
+  "icons": [
+    {
+      "src": "../assets/tests-app-icon-v3.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
