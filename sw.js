@@ -3,6 +3,7 @@ const BASE = self.registration.scope;
 const APP_NAMES = [
   'simulador-CalSisSw',
   'simulador-SegSisSw',
+  'simulador-GesPrySw',
   'simulador-API',
   'simulador-DBBDD',
   'simulador-REQ',

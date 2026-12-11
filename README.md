@@ -1,6 +1,6 @@
 # Simuladores de Estudio
 
-Colección de simuladores y herramientas de apoyo al estudio, organizada por asignaturas. El proyecto reúne una página de acceso común, siete simuladores construidos sobre un core compartido y un módulo de flashcards independiente.
+Colección de simuladores y herramientas de apoyo al estudio, organizada por asignaturas. El proyecto reúne una página de acceso común, ocho simuladores construidos sobre un core compartido y un módulo de flashcards independiente.
 
 <p align="center">
   <strong>Practica · Examínate · Repasa tus errores · Consulta tu progreso</strong>
@@ -13,13 +13,14 @@ Colección de simuladores y herramientas de apoyo al estudio, organizada por asi
 | [ISO II](simulador-ISO-2/) | Ingeniería de Software II | Core común |
 | [CalSisSw](simulador-CalSisSw/) | Calidad de Sistemas Software | Core común |
 | [SegSisSw](simulador-SegSisSw/) | Seguridad de Sistemas Software | Core común |
+| [GesPrySw](simulador-GesPrySw/) | Gestión de Proyectos Software | Core común |
 | [SIE](simulador-SIE/) | Sistemas de Información Empresarial | Core común |
 | [DBBDD](simulador-DBBDD/) | Desarrollo de Bases de Datos | Core común |
 | [API](simulador-API/) | Aspectos Profesionales de la Informática | Core común + selector específico de examen |
 | [REQ](simulador-REQ/) | Ingeniería de Requisitos | Core común + particularidades de respuestas múltiples |
 | [IPO · Flashcards](flashcards-ipo/) | Interacción Persona-Ordenador | Aplicación independiente |
 
-Los siete simuladores principales utilizan `common/simulador-core.js`. IPO se conserva como una aplicación independiente y todavía no utiliza ese core.
+Los ocho simuladores principales utilizan `common/simulador-core.js`. IPO se conserva como una aplicación independiente y todavía no utiliza ese core.
 
 ## Funcionalidades
 
@@ -34,7 +35,7 @@ Las opciones concretas dependen de la asignatura y de su configuración. En los 
 - **Seguimiento de preguntas:** registro del uso de preguntas para ayudar a variar la selección.
 - **Persistencia local:** el progreso se guarda en el navegador.
 - **Sincronización opcional:** integración común con Firebase Authentication y Cloud Firestore para sincronizar los datos compatibles entre dispositivos cuando el proyecto está configurado y existe una sesión iniciada.
-- **PWA:** los siete simuladores principales y los recursos del core están incluidos en la estrategia de caché del service worker.
+- **PWA:** los ocho simuladores principales y los recursos del core están incluidos en la estrategia de caché del service worker.
 
 Cada asignatura conserva sus propios parámetros: identificador de almacenamiento, banco de preguntas, número de preguntas, duración, reglas de corrección y, cuando corresponde, lógica específica de selección. Los datos de un simulador no se mezclan con los de otro.
 
@@ -52,6 +53,7 @@ Simuladores de Estudio
 ├── simulador-ISO-2/
 ├── simulador-CalSisSw/
 ├── simulador-SegSisSw/
+├── simulador-GesPrySw/
 ├── simulador-SIE/
 ├── simulador-DBBDD/
 ├── simulador-API/
