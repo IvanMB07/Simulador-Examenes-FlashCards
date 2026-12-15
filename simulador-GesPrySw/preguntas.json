@@ -1,1462 +1,2502 @@
 [
     {
-        "cuestion": "ProceSis-T1-01-Pregunta: Durante la estabilización de release/2.3.0, un compañero propone incluir una funcionalidad grande «porque ya está casi terminada». ¿Qué debería hacer el equipo?",
+        "cuestion": "GesPrySw-T1-01-Pregunta: En Scrum, ¿qué principio explica que el equipo ajuste su forma de trabajar cuando detecta una desviación relevante?",
         "opciones": [
-            "A. Incluirla en la release, ya que esa rama sirve para completar lo pendiente.",
-            "B. Integrarla directamente en main para no retrasar la estabilización.",
-            "C. Crear un hotfix desde main para publicarla en paralelo a la release.",
-            "D. Dejarla fuera de la release e integrarla en develop para una versión posterior."
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T1-02-Pregunta: Aparece un fallo crítico en producción (v1.4.0) mientras develop contiene funcionalidades a medio integrar. ¿Desde qué rama debe nacer la corrección?",
-        "opciones": [
-            "A. Desde la última feature cerrada, que tiene el código más reciente.",
-            "B. Desde main, porque el problema está en la versión desplegada.",
-            "C. Desde develop, porque es la rama donde se integran las correcciones.",
-            "D. Desde una release nueva, para estabilizar la corrección antes."
+            "A. Transparencia.",
+            "B. Adaptación.",
+            "C. Compromiso.",
+            "D. Inspección."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T1-03-Pregunta: Un equipo integra hotfix/1.4.1 en main y crea el tag v1.4.1, pero olvida llevar la corrección a develop. ¿Qué riesgo aparece?",
+        "cuestion": "GesPrySw-T1-02-Pregunta: Un equipo hace visibles el estado del trabajo, los criterios de terminado y los problemas encontrados. ¿Qué pilar está aplicando?",
         "opciones": [
-            "A. Que la CI deje de ejecutarse en develop por la diferencia de versión.",
-            "B. Que las features abiertas no puedan crear PR hasta sincronizar.",
-            "C. Que la siguiente release, nacida de develop, vuelva a traer el fallo.",
-            "D. Que main pierda el tag v1.4.1 al hacer el siguiente merge desde develop."
+            "A. Adaptación.",
+            "B. Transparencia.",
+            "C. Inspección.",
+            "D. Enfoque."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-03-Pregunta: ¿Qué pilar de Scrum consiste en examinar periódicamente los artefactos y el progreso hacia los objetivos?",
+        "opciones": [
+            "A. Inspección.",
+            "B. Transparencia.",
+            "C. Apertura.",
+            "D. Adaptación."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-04-Pregunta: ¿Cuál es la relación correcta entre los valores del Manifiesto Ágil y los elementos situados a la derecha?",
+        "opciones": [
+            "A. Se valoran los elementos de la derecha, pero se priorizan los de la izquierda.",
+            "B. Ambos lados tienen que recibir siempre la misma prioridad.",
+            "C. Los elementos de la derecha se consideran innecesarios en cualquier proyecto.",
+            "D. Los elementos de la izquierda solo se aplican cuando no hay contrato."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-05-Pregunta: ¿Qué prioridad expresa el valor ágil «software funcionando sobre documentación exhaustiva»?",
+        "opciones": [
+            "A. Sustituir toda documentación por conversaciones informales.",
+            "B. Priorizar los documentos contractuales sobre los incrementos operativos.",
+            "C. Aplazar la entrega de software hasta completar toda la documentación.",
+            "D. Dar prioridad a disponer de software operativo sin considerar inútil la documentación."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-06-Pregunta: ¿Qué práctica permite que Scrum controle empíricamente la evolución del proyecto?",
+        "opciones": [
+            "A. Sustituir las revisiones por informes elaborados únicamente por la dirección.",
+            "B. Fijar todos los requisitos al inicio y evitar cambios posteriores.",
+            "C. Combinar revisión de iteraciones, desarrollo incremental y desarrollo evolutivo.",
+            "D. Realizar una única entrega completa al finalizar el proyecto."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T1-04-Pregunta: Una rama nace de develop, convive con trabajo nuevo que sigue entrando en develop y se dedica a estabilizar. ¿Qué rama es y cómo termina?",
+        "cuestion": "GesPrySw-T1-07-Pregunta: Al terminar cada Sprint existe una parte operativa del producto que puede evaluarse. ¿Qué enfoque describe esta situación?",
         "opciones": [
-            "A. Una release, que se integra en main y vuelve a develop.",
-            "B. Una feature, que vuelve a develop tras la PR.",
-            "C. Un hotfix, que se integra solo en main con un tag de parche.",
-            "D. Una feature, que vuelve a develop tras pasar la PR y la CI."
+            "A. Desarrollo exclusivamente documental.",
+            "B. Desarrollo incremental.",
+            "C. Desarrollo basado en una única entrega final.",
+            "D. Desarrollo en cascada."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-08-Pregunta: ¿Qué caracteriza al desarrollo evolutivo en Scrum según los apuntes?",
+        "opciones": [
+            "A. Asume la inestabilidad y utiliza técnicas que permiten que el producto evolucione.",
+            "B. Considera que los requisitos deben permanecer invariables.",
+            "C. Organiza el trabajo en fases secuenciales sin retroalimentación.",
+            "D. Evita revisar el producto hasta que finalice el proyecto."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T1-05-Pregunta: Un desarrollador corrige un bug de producción con un commit directo en develop y espera a la próxima release para publicarlo. ¿Cómo se valora según Git-flow?",
+        "cuestion": "GesPrySw-T1-09-Pregunta: ¿Cuál es una característica del Scrum Team?",
         "opciones": [
-            "A. Es correcto, porque develop es la rama donde se integran las correcciones del equipo.",
-            "B. Es una mala práctica solo si la corrección no lleva un test de regresión.",
-            "C. Es mala práctica: una urgencia en producción se resuelve con un hotfix.",
-            "D. Es correcto si después se crea un tag de parche directamente sobre develop."
+            "A. Es autoorganizado y multifuncional.",
+            "B. Sus integrantes solo pueden cubrir una especialidad concreta.",
+            "C. Depende de un jefe que asigna individualmente todas las tareas.",
+            "D. Está dividido obligatoriamente en subequipos jerárquicos."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-10-Pregunta: ¿Qué significa que un equipo Scrum sea autoorganizado, según el material?",
+        "opciones": [
+            "A. Dispone de margen para decidir cómo organizar el trabajo.",
+            "B. El Product Owner deja de priorizar el trabajo pendiente.",
+            "C. El equipo puede modificar por sí mismo el propósito del negocio.",
+            "D. Cada integrante define unilateralmente los objetivos del producto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-11-Pregunta: Una organización incorpora perfiles con distintas competencias para poder completar el trabajo del producto dentro del equipo. ¿Qué característica refleja?",
+        "opciones": [
+            "A. Autodirección.",
+            "B. Jerarquización.",
+            "C. Multifuncionalidad.",
+            "D. Especialización aislada."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T1-06-Pregunta: La rama feature/carrito lleva seis semanas abierta y acumula cambios de varias funcionalidades. ¿Qué buenas prácticas incumple principalmente?",
+        "cuestion": "GesPrySw-T1-12-Pregunta: ¿Quién representa los intereses relacionados con el producto y busca maximizar su valor?",
         "opciones": [
-            "A. Usar una release branch para estabilizar la funcionalidad antes del PR.",
-            "B. Ramas pequeñas con propósito claro e integración frecuente con develop.",
-            "C. Nombrado expresivo de las ramas y uso de tags anotados en cada feature.",
-            "D. Partir de main y volver a main en cuanto pase la integración continua."
+            "A. Stakeholders como conjunto.",
+            "B. Product Owner.",
+            "C. Scrum Master.",
+            "D. Desarrolladores."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T1-07-Pregunta: Un equipo obliga a usar Pull Request para integrar en develop, pero no tiene ningún pipeline configurado. ¿Qué le falta al merge para ser un paso controlado?",
+        "cuestion": "GesPrySw-T1-13-Pregunta: El Product Owner recibe peticiones de distintos clientes y las transforma en elementos comprensibles para el equipo. ¿Qué función está desempeñando?",
         "opciones": [
-            "A. Evidencia automática de build, tests y calidad antes del merge.",
-            "B. Visibilidad del cambio y conversación técnica entre los revisores.",
-            "C. Un punto en el que otra persona revise el código antes del merge.",
-            "D. Una convención de nombres consistente para las ramas temporales."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T1-08-Pregunta: Se cierra release/1.4.0 siguiendo el flujo de Git-flow. ¿Qué debe reflejar main a continuación?",
-        "opciones": [
-            "A. El trabajo de la próxima versión, incluidas las features aún sin revisar.",
-            "B. Los ajustes hechos durante la estabilización, sin el resto de cambios.",
-            "C. El contenido de develop en ese momento, aunque no se haya estabilizado.",
-            "D. La versión estable 1.4.0, con su tag, considerada lista para producción."
+            "A. Ejecutar las pruebas de aceptación del incremento.",
+            "B. Asignar tareas técnicas individuales a los desarrolladores.",
+            "C. Facilitar exclusivamente las reuniones diarias.",
+            "D. Actuar como nexo entre clientes y equipo de desarrollo."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T1-09-Pregunta: Un miembro del equipo sostiene que main es más importante que develop y que por eso develop puede recibir cambios sin revisión. ¿Qué es correcto?",
+        "cuestion": "GesPrySw-T1-14-Pregunta: ¿Qué responsabilidad corresponde al Product Owner respecto al Product Backlog?",
         "opciones": [
-            "A. Tiene razón si las features son pequeñas y se integran con frecuencia.",
-            "B. Tienen responsabilidades distintas y ambas se integran con revisión y CI.",
-            "C. Tiene razón: solo la integración en main requiere revisión y comprobaciones.",
-            "D. develop representa producción y por eso es la que exige más revisión."
+            "A. Decidir cómo se implementa cada tarea del Sprint.",
+            "B. Estimar individualmente el esfuerzo técnico de cada historia.",
+            "C. Dirigir las reuniones diarias para sincronizar a los desarrolladores.",
+            "D. Gestionar la pila y ordenar sus elementos según el valor y las necesidades del producto."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-15-Pregunta: En una historia de usuario, ¿quién debe estimar el esfuerzo necesario para desarrollarla?",
+        "opciones": [
+            "A. El Scrum Master.",
+            "B. Los stakeholders.",
+            "C. El Product Owner.",
+            "D. Los desarrolladores."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-16-Pregunta: ¿Quién es responsable de expresar el valor que aporta una historia de usuario al producto?",
+        "opciones": [
+            "A. El Product Owner.",
+            "B. Los desarrolladores.",
+            "C. El responsable de pruebas.",
+            "D. El Scrum Master."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-17-Pregunta: ¿Cuál es la finalidad de la Definición de Hecho (Done) en el material de la asignatura?",
+        "opciones": [
+            "A. Determinar qué historias tienen mayor valor de negocio.",
+            "B. Establecer qué condiciones debe cumplir el trabajo para considerarse terminado.",
+            "C. Establecer el orden de prioridad de las tareas del Sprint.",
+            "D. Describir las necesidades de todos los interesados externos."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T1-10-Pregunta: Durante release/2.0.0 llegan cuatro propuestas. ¿Cuál es adecuada para incluir en esa rama?",
+        "cuestion": "GesPrySw-T1-18-Pregunta: ¿Qué afirmación describe correctamente a los desarrolladores en Scrum?",
         "opciones": [
-            "A. Refactorizar el módulo de pagos por ser mejorable.",
-            "B. Probar una librería nueva de gráficos por si mejora el rendimiento.",
-            "C. Corregir un pequeño fallo detectado al validar la versión.",
-            "D. Añadir el filtro por fecha que pidió el cliente la semana pasada."
+            "A. Son responsables de aprobar la financiación del proyecto.",
+            "B. Son responsables de implantar Scrum en la cultura organizativa.",
+            "C. Son responsables de generar un incremento terminado.",
+            "D. Son responsables de representar a todos los clientes."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T1-11-Pregunta: Un equipo pequeño despliega varias veces al día, sin fase de estabilización, y busca un flujo de ramas sencillo. ¿Qué conclusión es coherente con lo visto?",
+        "cuestion": "GesPrySw-T1-19-Pregunta: Según los apuntes, ¿qué ocurre con los títulos y subequipos dentro del grupo de desarrolladores?",
         "opciones": [
-            "A. Git-flow no es el único workflow; puede encajarles mejor un flujo más ligero.",
-            "B. Deben trabajar a diario sobre main, ya que así se elimina la integración.",
-            "C. Deben usar Git-flow pero eliminando develop, que es la rama que les sobra.",
-            "D. Deben adoptar Git-flow, porque sin release branches no se puede garantizar calidad."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T1-12-Pregunta: Hay que corregir con urgencia un fallo de la versión v2.2.2 desplegada en producción. ¿Qué nombre de rama sigue la convención vista?",
-        "opciones": [
-            "A. hotfix/2.3.0",
-            "B. release/2.2.3",
-            "C. feature/2.2.3",
-            "D. hotfix/2.2.3"
+            "A. Se crean subequipos obligatorios por especialidad.",
+            "B. Cada desarrollador recibe un título jerárquico permanente.",
+            "C. El Product Owner asigna títulos en función de la antigüedad.",
+            "D. No se establecen títulos diferenciadores ni subequipos."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T1-13-Pregunta: Un desarrollador termina feature/login y hace push. Según el flujo visto, ¿qué ocurre antes de que el cambio vuelva a develop?",
+        "cuestion": "GesPrySw-T1-20-Pregunta: ¿Qué responsabilidad caracteriza al Scrum Master?",
         "opciones": [
-            "A. Se integra primero en main y después se sincroniza de vuelta con develop.",
-            "B. Se abre una PR y la CI ejecuta tests y comprobaciones antes del merge.",
-            "C. Se crea una release desde la feature para estabilizarla antes del merge.",
-            "D. Se crea un tag de versión y se despliega en producción para validarlo."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T1-14-Pregunta: Un equipo trabaja directamente sobre main sin una estrategia de ramas explícita. ¿Qué problema es el más directo?",
-        "opciones": [
-            "A. Los tags dejan de funcionar porque necesitan una rama develop activa.",
-            "B. La CI deja de ejecutarse porque está pensada para ramas de feature.",
-            "C. Git impide que varios desarrolladores hagan commits sobre la misma rama.",
-            "D. El trabajo a medias se mezcla con lo estable y no se sabe qué está listo."
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T1-15-Pregunta: Con release/2.3.0 abierta y en estabilización, aparece un fallo grave en la versión 2.2.x de producción. ¿Qué haría el equipo?",
-        "opciones": [
-            "A. Crear un hotfix desde main, publicar el parche y llevarlo también a develop.",
-            "B. Corregirlo dentro de release/2.3.0 y esperar a que esa versión se publique.",
-            "C. Crear una feature desde develop para que la corrección llegue con la release.",
-            "D. Revertir main al tag anterior y seguir trabajando en develop con normalidad."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T1-16-Pregunta: Un equipo adopta Git-flow, pero integra en develop sin revisar y con tests en rojo. ¿Qué conclusión se extrae?",
-        "opciones": [
-            "A. Es aceptable, porque develop todavía no es la rama de producción.",
-            "B. El problema desaparece si las features pasan a crearse desde main.",
-            "C. Las ramas no garantizan calidad sin PR, CI y disciplina del equipo.",
-            "D. Git-flow detecta los tests en rojo y bloquea el merge automáticamente."
+            "A. Priorizar directamente los elementos del Product Backlog.",
+            "B. Definir el contenido funcional de cada incremento.",
+            "C. Velar por el funcionamiento del framework Scrum en la organización.",
+            "D. Representar a los usuarios en las decisiones de negocio."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T1-17-Pregunta: En el flujo de una release branch, ¿en qué momento se crea el tag v1.4.0?",
+        "cuestion": "GesPrySw-T1-21-Pregunta: Un equipo encuentra un bloqueo externo que impide avanzar. ¿Qué actuación se asocia al Scrum Master?",
         "opciones": [
-            "A. Al integrar la release en main, tras validarla.",
-            "B. Al sincronizar la release de vuelta con la rama develop.",
-            "C. Al crear la rama release/1.4.0.",
-            "D. Con el primer commit de corrección dentro de la release."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T1-18-Pregunta: Dos desarrolladores trabajan a la vez en el login y en el carrito sin interferirse. ¿Qué mecanismo de Git-flow lo permite?",
-        "opciones": [
-            "A. Ambos trabajan sobre main, pero en paquetes del código claramente separados.",
-            "B. Cada feature nace de main para partir de un código ya estable.",
-            "C. Cada uno trabaja en una release distinta hasta terminar su parte.",
-            "D. Cada funcionalidad se aísla en una rama temporal que nace de develop."
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T2-01-Pregunta: Partimos de v1.4.0. Se corrige un error en el cálculo de totales sin cambiar nada más. ¿Qué versión corresponde?",
-        "opciones": [
-            "A. v1.5.0",
-            "B. v1.4.1",
-            "C. v1.5.1",
-            "D. v2.0.0"
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T2-02-Pregunta: Partimos de v1.4.0. Se elimina un endpoint que usan clientes existentes. ¿Qué versión corresponde?",
-        "opciones": [
-            "A. v2.0.0",
-            "B. v1.4.1",
-            "C. v1.5.0",
-            "D. v1.5.1"
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T2-03-Pregunta: Partimos de v1.7.3. El equipo cambia el formato de respuesta de una API pública y además corrige dos errores menores. ¿Qué versión corresponde?",
-        "opciones": [
-            "A. v1.8.0",
-            "B. v1.7.4",
-            "C. v1.7.5",
-            "D. v2.0.0"
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T2-04-Pregunta: Partimos de v1.4.0. Se rediseña el aspecto visual sin cambiar comportamiento ni compatibilidad, pero el trabajo ha llevado tres semanas. ¿Qué versión y por qué?",
-        "opciones": [
-            "A. v1.4.0, porque si no cambia el comportamiento no se genera versión nueva.",
-            "B. v2.0.0, porque el usuario percibe un cambio visible en toda la interfaz.",
-            "C. v1.4.1, porque la versión mide el impacto en compatibilidad, no el esfuerzo.",
-            "D. v1.5.0, porque un esfuerzo de tres semanas justifica subir la versión MINOR."
+            "A. Estimar de nuevo todas las historias del Product Backlog.",
+            "B. Reasignar unilateralmente el objetivo del producto.",
+            "C. Ayudar a eliminar el impedimento.",
+            "D. Aceptar el incremento en nombre del cliente."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T2-05-Pregunta: Partimos de v1.4.1. Se añade un filtro por fecha compatible con lo anterior y, en el mismo release, se corrige un bug. ¿Qué versión corresponde?",
+        "cuestion": "GesPrySw-T1-22-Pregunta: ¿Cuál de las siguientes afirmaciones sobre los stakeholders coincide con los apuntes?",
         "opciones": [
-            "A. v2.0.0",
-            "B. v1.4.2",
-            "C. v1.5.1",
-            "D. v1.5.0"
+            "A. Gestionan directamente el Sprint Backlog.",
+            "B. Aportan retroalimentación y sugerencias, pero no constituyen un rol de Scrum.",
+            "C. Son un rol formal que sustituye al Product Owner.",
+            "D. Tienen autoridad para asignar tareas a los desarrolladores."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-23-Pregunta: ¿Qué representa el Product Backlog?",
+        "opciones": [
+            "A. El conjunto de incrementos ya aceptados por los usuarios.",
+            "B. La relación cerrada de tareas técnicas de un único Sprint.",
+            "C. El registro de impedimentos que gestiona el Scrum Master.",
+            "D. Una lista evolutiva de requisitos, funcionalidades y mejoras del producto."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T2-06-Pregunta: Se crea el tag v1.4.0 sobre un commit y después se hacen tres commits más en main. ¿A qué apunta ahora v1.4.0?",
+        "cuestion": "GesPrySw-T1-24-Pregunta: ¿Cómo deben tratarse los elementos situados en la parte superior del Product Backlog?",
         "opciones": [
-            "A. A ningún commit: se invalida al añadir commits posteriores.",
-            "B. Al último commit de main, porque avanza con la rama.",
-            "C. Siempre al mismo commit en el que se creó: el tag queda fijo.",
-            "D. Al commit de merge más reciente que contenga la release."
+            "A. Deben estar mejor definidos porque son los más prioritarios.",
+            "B. Deben posponerse hasta que se cierre la planificación del proyecto.",
+            "C. Deben incluir únicamente tareas técnicas de infraestructura.",
+            "D. Deben permanecer menos detallados que los elementos inferiores."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-25-Pregunta: ¿Por qué el Product Backlog se considera un documento vivo?",
+        "opciones": [
+            "A. Porque evoluciona y se detalla a medida que avanza el proyecto.",
+            "B. Porque se sustituye por completo al inicio de cada Sprint.",
+            "C. Porque deja de modificarse tras la primera planificación.",
+            "D. Porque solo contiene elementos ya desarrollados."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-26-Pregunta: ¿Cuál de estos datos forma parte de la información básica de una historia de usuario?",
+        "opciones": [
+            "A. Un identificador único y una descripción.",
+            "B. La lista completa de riesgos corporativos.",
+            "C. La fecha de cierre definitivo del proyecto.",
+            "D. El nombre del proveedor que ejecutará la historia."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-27-Pregunta: ¿Qué diferencia de responsabilidad se establece entre estimación y valor de una historia?",
+        "opciones": [
+            "A. El Scrum Master determina ambos atributos en la planificación.",
+            "B. Los desarrolladores estiman el esfuerzo y el Product Owner determina el valor.",
+            "C. Los stakeholders estiman el esfuerzo y el Scrum Master asigna el valor.",
+            "D. El Product Owner estima el esfuerzo y los desarrolladores asignan el valor."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-28-Pregunta: ¿Qué es el Sprint Backlog?",
+        "opciones": [
+            "A. El registro de decisiones estratégicas de la organización.",
+            "B. La relación de incrementos terminados y entregados al cliente.",
+            "C. La lista de trabajo que el equipo realizará durante el Sprint para alcanzar su objetivo.",
+            "D. El inventario completo de requisitos y mejoras del producto."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T2-07-Pregunta: Un desarrollador ejecuta git tag -a v1.2.0 -m \"Release 1.2.0\" y después git push. El pipeline que se dispara con los tags no arranca. ¿Cuál es la causa más probable?",
+        "cuestion": "GesPrySw-T1-29-Pregunta: ¿Qué relación existe entre Product Backlog y Sprint Backlog?",
         "opciones": [
-            "A. Los tags anotados no pueden disparar pipelines; solo lo hacen los ligeros.",
-            "B. git push no envía los tags por defecto; falta git push origin v1.2.0.",
-            "C. El remoto rechaza los tags anotados que no van firmados por su autor.",
-            "D. El tag debe crearse sin el prefijo v para que el remoto lo reconozca."
+            "A. El Sprint Backlog contiene todos los elementos futuros del producto.",
+            "B. El equipo descompone elementos seleccionados del Product Backlog en trabajo del Sprint.",
+            "C. El Product Backlog se obtiene sumando las tareas terminadas del Sprint.",
+            "D. Ambos artefactos contienen necesariamente los mismos elementos y nivel de detalle."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T2-08-Pregunta: Para marcar la release estable 1.1.0 del proyecto, ¿qué tipo de tag conviene usar y por qué?",
+        "cuestion": "GesPrySw-T1-30-Pregunta: ¿Qué representa el Incremento en Scrum?",
         "opciones": [
-            "A. Anotado, porque guarda mensaje, autor y fecha y aporta trazabilidad.",
-            "B. Anotado, porque es el único tipo que puede apuntar a un commit concreto.",
-            "C. Ligero, porque es un puntero simple que no se puede mover después.",
-            "D. Ligero, porque git push lo publica automáticamente junto a la rama."
+            "A. El conjunto de tareas pendientes que se trasladan al siguiente Sprint.",
+            "B. El informe de resultados de la retrospectiva del equipo.",
+            "C. La previsión de funcionalidades que todavía no se han seleccionado.",
+            "D. La suma del trabajo terminado durante el Sprint y de los incrementos anteriores, integrada y utilizable."
         ],
-        "solucion": "A"
+        "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T2-09-Pregunta: Tras publicar v1.3.0, el equipo detecta un bug y decide mover el tag v1.3.0 al commit corregido. ¿Cómo se valora?",
+        "cuestion": "GesPrySw-T1-31-Pregunta: ¿Qué condición debe cumplir un incremento para considerarse terminado?",
         "opciones": [
-            "A. Es correcto si el cambio es pequeño y no modifica la API pública del sistema.",
-            "B. Es correcto, porque un tag debe señalar la versión estable más reciente.",
-            "C. Es un error: cambia el significado de una release ya compartida; tocaba v1.3.1.",
-            "D. Es un error solo si el tag era ligero; con uno anotado se puede reasignar."
+            "A. Debe haber sido presentado en la reunión diaria.",
+            "B. Debe satisfacer la Definición de Hecho aplicable.",
+            "C. Debe incluir todas las funcionalidades previstas para el producto completo.",
+            "D. Debe contar con una estimación de esfuerzo inferior a la prevista."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-32-Pregunta: ¿Qué afirmación sobre el Sprint es correcta?",
+        "opciones": [
+            "A. Es un artefacto que almacena las historias de usuario priorizadas.",
+            "B. Es una técnica de estimación que sustituye a la planificación.",
+            "C. Es un evento contenedor de los demás eventos de Scrum.",
+            "D. Es una reunión que se celebra únicamente al final del desarrollo."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T2-10-Pregunta: ¿Qué afirmación relaciona correctamente commit, tag y versión?",
+        "cuestion": "GesPrySw-T1-33-Pregunta: ¿Qué se aborda principalmente durante la Planificación del Sprint?",
         "opciones": [
-            "A. La versión es un commit especial que Git genera automáticamente al integrar una rama en main.",
-            "B. El tag es el estado técnico del repositorio, el commit le da nombre y la versión agrupa ramas.",
-            "C. El tag y la versión son lo mismo; el commit es solo un estado local de Git.",
-            "D. El commit es un estado técnico, el tag lo nombra y la versión comunica compatibilidad."
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T2-11-Pregunta: Para justificar qué se entregó en v1.2.0, ¿qué evidencia mínima propone la convención de PSS?",
-        "opciones": [
-            "A. Número de versión en el README, fecha de entrega y lista de cambios del sprint.",
-            "B. Tag, commit de main, pipeline con build y tests, artefacto y entorno.",
-            "C. Un tag ligero local y una captura de la aplicación en producción.",
-            "D. La rama release/1.2.0 abierta y la lista de commits de develop."
+            "A. Qué problemas aparecieron durante el Sprint y cómo mejorar el siguiente.",
+            "B. Por qué el Sprint es valioso, qué puede hacerse y cómo se realizará el trabajo.",
+            "C. Qué tareas se han completado desde la última reunión diaria.",
+            "D. Qué valor se ha obtenido y qué cambios deben introducirse en el proceso."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T2-12-Pregunta: Un equipo afirma que «la versión entregada es develop». ¿Qué problema tiene esa afirmación?",
+        "cuestion": "GesPrySw-T1-34-Pregunta: ¿Cuál es el propósito de la reunión diaria?",
         "opciones": [
-            "A. Una rama avanza; una versión debe referirse a un estado concreto.",
-            "B. Ninguno, si develop tiene los tests del pipeline en verde.",
-            "C. develop no puede desplegarse porque no contiene tests ejecutables.",
-            "D. Solo main o release pueden actuar como versión de una entrega."
+            "A. Revisar el valor global del producto y actualizar su estrategia.",
+            "B. Aceptar formalmente el incremento con los stakeholders.",
+            "C. Evaluar el proceso de trabajo y acordar mejoras organizativas.",
+            "D. Inspeccionar el progreso hacia el objetivo del Sprint y adaptar el plan de trabajo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-35-Pregunta: ¿Qué resultado se busca en la Revisión del Sprint?",
+        "opciones": [
+            "A. Comprobar el cumplimiento de las reglas internas de la organización.",
+            "B. Evaluar exclusivamente el rendimiento individual de cada desarrollador.",
+            "C. Definir en detalle todas las tareas del Sprint siguiente.",
+            "D. Inspeccionar el resultado del Sprint y adaptar el Product Backlog si procede."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-36-Pregunta: ¿En qué se centra la Retrospectiva del Sprint?",
+        "opciones": [
+            "A. En mejorar la calidad y efectividad del equipo y su forma de trabajar.",
+            "B. En presentar a los stakeholders el incremento desarrollado.",
+            "C. En priorizar las funcionalidades según el retorno de inversión.",
+            "D. En obtener la aceptación comercial del producto por parte del cliente."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T2-13-Pregunta: En una cadena de entrega automatizada, ¿qué papel puede cumplir la creación de un tag?",
+        "cuestion": "GesPrySw-T1-37-Pregunta: Un equipo analiza problemas de comunicación y acuerda cambiar su forma de colaboración. ¿En qué evento debe tratar este asunto?",
         "opciones": [
-            "A. Sustituir a los tests, porque el tag marca un commit ya validado.",
-            "B. Sustituir al artefacto como el paquete que finalmente se despliega en producción.",
-            "C. Ser el evento que dispara build, tests, artefacto, release y despliegue.",
-            "D. Crear de forma automática la rama release asociada a esa versión."
+            "A. Planificación del Sprint.",
+            "B. Reunión diaria.",
+            "C. Revisión del Sprint.",
+            "D. Retrospectiva del Sprint."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-38-Pregunta: ¿Qué diferencia principal existe entre la Revisión y la Retrospectiva del Sprint?",
+        "opciones": [
+            "A. La Revisión sincroniza el trabajo diario y la Retrospectiva acepta el incremento.",
+            "B. La Revisión examina el producto y su adaptación; la Retrospectiva examina cómo trabaja el equipo.",
+            "C. La Revisión define el Sprint y la Retrospectiva determina el valor de las historias.",
+            "D. La Revisión estima el esfuerzo y la Retrospectiva prioriza el Product Backlog."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T1-39-Pregunta: ¿Qué caracteriza al Planning Poker?",
+        "opciones": [
+            "A. Es una técnica para calcular automáticamente la duración a partir de líneas de código.",
+            "B. Es una reunión en la que el Scrum Master asigna horas a cada desarrollador.",
+            "C. Es una votación del Product Owner para priorizar requisitos sin intervención técnica.",
+            "D. Es una técnica colaborativa de estimación en la que los participantes expresan y comparan estimaciones."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T1-40-Pregunta: ¿Qué ventaja aporta revelar simultáneamente las estimaciones en Planning Poker?",
+        "opciones": [
+            "A. Evita que el equipo discuta las diferencias de criterio.",
+            "B. Sustituye la necesidad de comprender el trabajo que se estima.",
+            "C. Reduce la influencia de la primera cifra expresada por un participante.",
+            "D. Permite que el Product Owner imponga una estimación única."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T2-14-Pregunta: Un equipo sube la versión MAJOR en cada sprint «para que se note el avance». ¿Qué error habitual comete?",
+        "cuestion": "GesPrySw-T1-41-Pregunta: En Planning Poker, aparecen estimaciones muy diferentes para una misma historia. ¿Qué actuación es coherente con la técnica?",
         "opciones": [
-            "A. Tags no publicados, que se quedan en el repositorio local de cada miembro.",
-            "B. Confundir rama y versión al entregar desde una rama viva.",
-            "C. Mover tags ya publicados y compartidos con otros equipos.",
-            "D. Versiones arbitrarias, sin relación con el impacto del cambio."
+            "A. Elegir automáticamente la estimación más alta.",
+            "B. Calcular la media sin discutir por qué existen diferencias.",
+            "C. Adoptar siempre la cifra del desarrollador con más antigüedad.",
+            "D. Explicar los supuestos y debatir las diferencias antes de volver a estimar."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T2-15-Pregunta: Un equipo crea tags en su máquina para cada versión, pero el resto del equipo no los ve y no sabe qué commit se entregó. ¿Qué error se ha cometido?",
+        "cuestion": "GesPrySw-T1-42-Pregunta: ¿Qué plantea el AI Teammate Framework de Scrum.org (2025) sobre la integración de IA?",
         "opciones": [
-            "A. No publicar los tags en el repositorio remoto.",
-            "B. Crear los tags en main en lugar de en develop.",
-            "C. Usar tags anotados en lugar de tags ligeros.",
-            "D. Aplicar SemVer sin tener en cuenta el esfuerzo."
+            "A. Gestionar modelo, contexto, interacción mediante prompts y gobernanza.",
+            "B. Sustituir los eventos Scrum por decisiones autónomas de agentes.",
+            "C. Delegar al modelo la responsabilidad de priorizar el producto.",
+            "D. Considerar que la IA aprende orgánicamente y tiene motivación propia."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T3-01-Pregunta: Un equipo implementa una funcionalidad y después escribe tests que pasan a la primera. Según la comparación test-first/test-after, ¿qué riesgo tienen?",
+        "cuestion": "GesPrySw-T1-43-Pregunta: En el AI Teammate Framework, ¿qué actividad corresponde a Model Management?",
         "opciones": [
-            "A. Que resulten demasiado rápidos y aislados para detectar errores reales.",
-            "B. Que los tests confirmen la implementación ya decidida en vez de cuestionarla.",
-            "C. Que no puedan ejecutarse en el pipeline al no haber pasado por la fase roja.",
-            "D. Que los tests fallen por escribirse antes de que exista el código."
+            "A. Elegir el modelo o herramienta de IA adecuada para una tarea concreta.",
+            "B. Redactar instrucciones estructuradas para interactuar con la IA.",
+            "C. Proporcionar a la IA la información contextual del proyecto.",
+            "D. Revisar que el uso de IA sea seguro, útil y eficiente."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T1-44-Pregunta: Un equipo prepara documentación del proyecto para que una herramienta de IA entienda sus restricciones y decisiones previas. ¿Qué práctica está aplicando?",
+        "opciones": [
+            "A. Model Management.",
+            "B. Context Management.",
+            "C. Prompt Engineering.",
+            "D. Governance Management."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T3-02-Pregunta: En la fase RED, el test emptyCartHasZeroTotal falla porque la clase Cart todavía no existe. ¿Cómo se valora?",
+        "cuestion": "GesPrySw-T1-45-Pregunta: ¿Qué finalidad tiene Governance Management en el AI Teammate Framework?",
         "opciones": [
-            "A. Es incorrecto: primero se crea la clase Cart vacía y después el test.",
-            "B. Es correcto, pero solo si el fallo se observa en el pipeline de CI.",
-            "C. Es incorrecto: en RED el test debe compilar y fallar solo en la aserción.",
-            "D. Es correcto: el fallo es esperado y comprensible, que es lo que se busca."
+            "A. Comprobar que el uso de IA sigue aportando valor y no introduce riesgos innecesarios.",
+            "B. Seleccionar el modelo con mayor capacidad para cualquier tarea.",
+            "C. Proporcionar a la IA el contexto funcional del producto.",
+            "D. Convertir la intención humana en instrucciones estructuradas."
         ],
-        "solucion": "D"
+        "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T3-03-Pregunta: En la fase GREEN, para el test del carrito vacío, la implementación es total() { return 0; }. ¿Qué valoración es correcta?",
+        "cuestion": "GesPrySw-T1-46-Pregunta: ¿Qué idea central transmite el Agile AI Manifesto descrito en los apuntes?",
         "opciones": [
-            "A. Es incorrecta, porque devolver una constante impide refactorizar después.",
-            "B. Es aceptable solo si se deja ya preparada la suma de precios por si acaso.",
-            "C. Basta para este test; solo el siguiente test justificará ampliar el diseño.",
-            "D. Es incorrecta porque no resuelve todavía el caso de varios productos."
+            "A. La retroalimentación continua deja de ser necesaria cuando se incorpora IA.",
+            "B. La interacción entre personas pierde importancia al automatizarse el trabajo.",
+            "C. La IA amplifica la capacidad del equipo, pero las decisiones requieren juicio humano.",
+            "D. La IA debe asumir la responsabilidad final sobre las decisiones del producto."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T3-04-Pregunta: En la fase REFACTOR, un desarrollador renombra variables, elimina duplicación y añade un descuento nuevo. ¿Qué parte no corresponde a esa fase?",
+        "cuestion": "GesPrySw-T1-47-Pregunta: Según el Agile AI Manifesto, ¿por qué aumenta el valor de la conversación cara a cara?",
         "opciones": [
-            "A. El descuento: refactorizar no debe cambiar el comportamiento.",
-            "B. Renombrar variables, porque obliga a modificar los tests existentes.",
-            "C. Eliminar duplicación, ya que esa tarea corresponde a la fase GREEN.",
-            "D. Ninguna: en REFACTOR vale cualquier mejora."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T3-05-Pregunta: Un test comprueba assertEquals(1, cart.items.size()) tras añadir un producto. ¿Cuál es su principal problema?",
-        "opciones": [
-            "A. Verifica demasiados comportamientos a la vez y cuesta localizar el fallo.",
-            "B. Debería usar assertThrows, porque la lista de items podría estar vacía al principio.",
-            "C. Se acopla a la estructura interna en lugar de a un comportamiento observable.",
-            "D. No respeta la estructura Arrange-Act-Assert que se espera de un buen test."
+            "A. Porque elimina la necesidad de inspeccionar los incrementos.",
+            "B. Porque permite sustituir la documentación del Product Backlog.",
+            "C. Porque la IA no interpreta por sí sola el contexto humano complejo.",
+            "D. Porque convierte a los stakeholders en miembros del equipo Scrum."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T3-06-Pregunta: En el ejercicio de LineaCarrito (10 % por cantidad ≥ 3, 5 % adicional PREMIUM, descuentos sumados sobre el importe original), ¿qué devuelve new LineaCarrito(120.0, 4, 10, PREMIUM).calcularImporte()?",
+        "cuestion": "GesPrySw-T1-48-Pregunta: ¿Qué particularidad atribuye el material al Scrum Guide Expansion Pack (SGEP, 2025)?",
         "opciones": [
-            "A. 410.4",
-            "B. 408.0",
-            "C. 456.0",
-            "D. 432.0"
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T3-07-Pregunta: Con las reglas de LineaCarrito, ¿qué devuelve new LineaCarrito(20.0, 3, 5, NORMAL).calcularImporte()?",
-        "opciones": [
-            "A. 51.0",
-            "B. 60.0",
-            "C. 57.0",
-            "D. 54.0"
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T3-08-Pregunta: Con las reglas de LineaCarrito, ¿qué devuelve new LineaCarrito(20.0, 2, 5, PREMIUM).calcularImporte()?",
-        "opciones": [
-            "A. 38.0",
-            "B. 40.0",
-            "C. 36.0",
-            "D. 34.0"
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T3-09-Pregunta: Con las reglas de LineaCarrito, ¿qué ocurre al crear new LineaCarrito(10.0, 5, 5, NORMAL) y calcular el importe?",
-        "opciones": [
-            "A. Lanza StockInsuficienteException.",
-            "B. Se crea sin error y el importe es 50.0.",
-            "C. Se crea sin error y el importe es 42.5.",
-            "D. Se crea sin error y el importe es 45.0."
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T3-10-Pregunta: En el ciclo 4 del ejercicio, el test acumulaDescuentoPorCantidadYPremium pasa sin tocar el código de producción. ¿Ha sido inútil escribirlo?",
-        "opciones": [
-            "A. No: verifica la interacción entre dos reglas independientes.",
-            "B. Sí: duplica los anteriores y debería eliminarse de la suite.",
-            "C. No, pero hay que modificarlo hasta que falle para cumplir RED.",
-            "D. Sí: un test que pasa a la primera no aporta información."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T3-11-Pregunta: El ejercicio de TDD impone «sin Spring, sin base de datos y sin mocks». ¿Qué se busca con esa restricción?",
-        "opciones": [
-            "A. Obligar a usar tests parametrizados desde el primer ciclo de trabajo.",
-            "B. Evitar que los tests dependan del orden de ejecución dentro de la suite.",
-            "C. Mantener la lógica fuera de infraestructura y que el test sea rápido.",
-            "D. Que el test pueda ejecutarse en el pipeline sin configurar el entorno local."
+            "A. Mantiene sin cambios los roles y artefactos y elimina la IA del equipo.",
+            "B. Es la guía oficial de Scrum.org que sustituye a la Scrum Guide.",
+            "C. Propone tratar la IA como actor y añade figuras y artefactos específicos.",
+            "D. Establece que los equipos Scrum deben estar formados solo por agentes automatizados."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T3-12-Pregunta: Un test usa la fecha y hora reales del sistema y, sin cambiar nada, a veces pasa y a veces falla. ¿Qué propiedad de un buen test incumple más directamente?",
+        "cuestion": "GesPrySw-T1-49-Pregunta: ¿Qué artefacto introduce el SGEP según los apuntes?",
         "opciones": [
-            "A. Legible",
-            "B. Determinista",
-            "C. Rápido",
-            "D. Relevante"
+            "A. AI Product Backlog.",
+            "B. Definition of Outcome Done.",
+            "C. Automated Increment Review.",
+            "D. Sprint Goal Baseline."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T3-13-Pregunta: Un test solo pasa si antes se ha ejecutado otro que deja preparados ciertos datos. ¿Qué propiedad de un buen test incumple más directamente?",
+        "cuestion": "GesPrySw-T1-50-Pregunta: ¿Qué condición sobre la composición del equipo plantea el SGEP al considerar desarrolladores automatizados?",
         "opciones": [
-            "A. Rápido",
-            "B. Relevante",
-            "C. Legible",
-            "D. Aislado"
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T3-14-Pregunta: ¿Qué nombre de test está más alineado con la idea de probar comportamiento y no métodos?",
-        "opciones": [
-            "A. un carrito vacío totaliza 0",
-            "B. comprobar el tamaño de items",
-            "C. probar calculateTotal()",
-            "D. probar el método setPrice()"
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T3-15-Pregunta: En el mantenimiento vais a modificar la regla de descuentos de un código heredado de otro equipo. Según la aplicación de TDD en PSS, ¿qué hacéis primero?",
-        "opciones": [
-            "A. Modificar la regla y escribir después los tests que confirmen el nuevo cálculo.",
-            "B. Añadir o ajustar tests que fijen el comportamiento antes de tocar la funcionalidad.",
-            "C. Eliminar los tests heredados para que no bloqueen la nueva regla de negocio.",
-            "D. Desactivar el pipeline hasta terminar el cambio y reactivarlo al integrar."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T3-16-Pregunta: En la fase GREEN, un desarrollador añade también la comprobación de stock «por si acaso», aunque ningún test la exige todavía. ¿Cómo se valora?",
-        "opciones": [
-            "A. Incumple TDD solo en el caso de que la nueva lógica no compile.",
-            "B. Es correcto siempre que más adelante se escriba un test que lo cubra.",
-            "C. Incumple TDD: el código de producción solo cambia cuando un test lo exige.",
-            "D. Es correcto, porque reduce el número de ciclos Red-Green-Refactor necesarios."
+            "A. El Product Owner debe ser necesariamente un agente de IA.",
+            "B. Los stakeholders deben asumir las tareas de desarrollo.",
+            "C. Debe existir al menos una persona humana en el equipo.",
+            "D. Todos los integrantes deben ser agentes automatizados."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T3-17-Pregunta: En este test: Cart cart = new Cart(); cart.add(new Product(\"book\", 15)); int total = cart.total(); assertEquals(15, total); ¿qué instrucción corresponde a la fase Act?",
+        "cuestion": "GesPrySw-T2-01-Pregunta: En la relación entre estrategia de negocio, sistemas de información y tecnologías de información, ¿qué papel ocupan las necesidades de información?",
         "opciones": [
-            "A. assertEquals(15, total);",
-            "B. cart.add(new Product(\"book\", 15));",
-            "C. int total = cart.total();",
-            "D. Cart cart = new Cart();"
+            "A. Conectan los sistemas de información con los proveedores tecnológicos.",
+            "B. Conectan las tecnologías de información con el presupuesto operativo.",
+            "C. Conectan la estructura organizativa con las políticas de personal.",
+            "D. Conectan la estrategia del negocio con el sistema de información."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-02-Pregunta: ¿Qué caracteriza la fase de Inicio en la utilización de TI?",
+        "opciones": [
+            "A. La extensión generalizada de peticiones informáticas entre departamentos.",
+            "B. La implantación de controles para contener un crecimiento caótico.",
+            "C. La incorporación efectiva de las TI a los objetivos de la organización.",
+            "D. La mecanización de pocas actividades estructuradas bajo el liderazgo de pocas personas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-03-Pregunta: Una empresa recibe peticiones de soluciones informáticas de cada vez más departamentos y usuarios. ¿En qué fase de utilización de TI se encuentra?",
+        "opciones": [
+            "A. Madurez.",
+            "B. Formalización o control.",
+            "C. Inicio.",
+            "D. Expansión o contagio."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-04-Pregunta: La dirección introduce procedimientos para controlar las solicitudes tecnológicas y evitar un crecimiento desordenado. ¿Qué fase refleja?",
+        "opciones": [
+            "A. Formalización o control.",
+            "B. Inicio.",
+            "C. Expansión o contagio.",
+            "D. Madurez."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-05-Pregunta: ¿Qué distingue la fase de Madurez en la utilización de TI?",
+        "opciones": [
+            "A. La introducción de controles para frenar el crecimiento de aplicaciones.",
+            "B. La mecanización inicial de actividades aisladas por un grupo reducido.",
+            "C. La aparición de solicitudes informáticas en nuevos departamentos.",
+            "D. La incorporación efectiva de las TI a los sistemas de información, alineada con los objetivos organizativos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-06-Pregunta: ¿Qué elementos fundamentales debe establecer un plan?",
+        "opciones": [
+            "A. Una previsión financiera sin actividades ni calendario.",
+            "B. Una descripción de la situación pasada y una lista de responsables externos.",
+            "C. Una colección de tareas técnicas sin relación con objetivos.",
+            "D. Una meta y el camino de acciones necesario para alcanzarla."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-07-Pregunta: ¿Cuál es una pregunta que ayuda a concretar un plan?",
+        "opciones": [
+            "A. Qué herramientas están de moda y qué proveedor las comercializa.",
+            "B. Qué debe hacerse, quién lo hará y cuándo se realizará.",
+            "C. Qué resultados se obtuvieron en proyectos que no guardan relación.",
+            "D. Qué tareas pueden eliminarse sin revisar los objetivos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-08-Pregunta: ¿Cuál de las siguientes actividades figura entre las tareas principales de planificación?",
+        "opciones": [
+            "A. Codificar los módulos y ejecutar las pruebas unitarias.",
+            "B. Aprobar el producto terminado y gestionar sus incidencias de producción.",
+            "C. Identificar actores, definir roles y delimitar responsabilidades.",
+            "D. Negociar contratos de soporte después de cerrar el proyecto."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T3-18-Pregunta: ¿Cómo se verifica en JUnit que new LineaCarrito(20.0, 6, 5, NORMAL) rechaza la compra?",
+        "cuestion": "GesPrySw-T2-09-Pregunta: En la jerarquía de planificaciones, ¿qué nivel se orienta a largo plazo y es responsabilidad de la alta dirección?",
         "opciones": [
-            "A. fail(\"Stock insuficiente\") dentro del test, sin construir la línea",
-            "B. assertThrows(StockInsuficienteException.class, () -> new LineaCarrito(...))",
-            "C. assertEquals(0.0, new LineaCarrito(...).calcularImporte(), 0.001)",
-            "D. assertNull(new LineaCarrito(...)) después de capturar la excepción con try/catch"
+            "A. Funcional.",
+            "B. Estratégico.",
+            "C. Operativo.",
+            "D. Táctico."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T3-19-Pregunta: Un equipo hereda un proyecto con una buena suite de tests escrita con TDD. ¿Qué le aporta principalmente esa suite?",
+        "cuestion": "GesPrySw-T2-10-Pregunta: Una unidad de negocio define durante los próximos dos años las capacidades necesarias para aplicar la estrategia corporativa. ¿Qué nivel está desarrollando?",
         "opciones": [
-            "A. Documentación ejecutable y una red de seguridad para cambiar el código.",
-            "B. La posibilidad de prescindir de la revisión de código en las Pull Request.",
-            "C. Una cobertura completa de los caminos de ejecución del código.",
-            "D. La garantía de que el software no contiene defectos en producción."
+            "A. Táctico.",
+            "B. De ejecución técnica.",
+            "C. Estratégico.",
+            "D. Operativo."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T3-20-Pregunta: Terminado el ejercicio de LineaCarrito, ¿qué mejora propuesta en la solución final no altera el comportamiento verificado?",
+        "cuestion": "GesPrySw-T2-11-Pregunta: Un supervisor establece objetivos de corto plazo y organiza tareas concretas para su equipo. ¿Qué nivel de planificación representa?",
         "opciones": [
-            "A. Eliminar la excepción y devolver importe 0 cuando no hay stock.",
-            "B. Mover el cálculo a un controlador de Spring para reutilizarlo.",
-            "C. Aplicar los descuentos en cascada para ganar precisión en el cálculo.",
-            "D. Usar BigDecimal para el dinero y constantes para los porcentajes."
+            "A. Táctico.",
+            "B. Corporativo.",
+            "C. Estratégico.",
+            "D. Operativo."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T4-01-Pregunta: Tres PR hacia main con Build Validation obligatoria: A (build ✓, tests ✕), B (build ✕, tests ✓) y C (build ✓, tests ✓). ¿Cuáles pueden completarse?",
+        "cuestion": "GesPrySw-T2-12-Pregunta: ¿Qué horizonte temporal asocian los apuntes al nivel estratégico?",
         "opciones": [
-            "A. La B y la C.",
-            "B. Solo la C.",
-            "C. La A y la C.",
-            "D. Las tres, si un revisor las aprueba."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T4-02-Pregunta: En un azure-pipelines.yml, la instrucción - script: npm ci aparece dentro de steps. ¿Qué es dentro de la jerarquía de Azure Pipelines?",
-        "opciones": [
-            "A. Un step que se ejecuta dentro de un job.",
-            "B. Un pool que define el agente a usar.",
-            "C. Un job que contiene varios stages.",
-            "D. Un stage que agrupa varios steps del pipeline."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T4-03-Pregunta: El YAML tiene trigger: - main, y al hacer push a feature/login no se lanza ninguna ejecución. ¿Qué habría que cambiar?",
-        "opciones": [
-            "A. Cambiar el vmImage del pool por otro.",
-            "B. Añadir una política de rama sobre main.",
-            "C. Añadir feature/* a la sección trigger.",
-            "D. Mover el script a un stage independiente."
+            "A. Entre ocho y diez años.",
+            "B. Entre uno y tres años.",
+            "C. Entre tres y ocho años.",
+            "D. Hasta un año."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T4-04-Pregunta: El log de CI muestra: «Expected: 408.00 Received: 400.00 · Tests: 1 failed, 12 passed». ¿Qué debería hacer el equipo?",
+        "cuestion": "GesPrySw-T2-13-Pregunta: ¿Qué horizonte temporal se atribuye al nivel táctico?",
         "opciones": [
-            "A. Desactivar el test que falla y abrir una tarea para revisarlo más adelante.",
-            "B. Relanzar el pipeline hasta que salga verde, porque 12 de 13 tests ya pasan.",
-            "C. Integrar igualmente, ya que el fallo afecta a un solo test de la suite.",
-            "D. Localizar el test, reproducirlo en local, corregir y volver a hacer push."
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T4-05-Pregunta: En el pipeline del frontend, los steps son: dependencias, tests, build y publicación del artefacto. Si falla el step de tests, ¿qué ocurre?",
-        "opciones": [
-            "A. No se llega al build ni a publicar el artefacto.",
-            "B. Se reintenta el test y, si pasa, se continúa.",
-            "C. Se publica igualmente el artefacto marcado como inestable.",
-            "D. Se ejecuta el build, pero no se publica nada."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T4-06-Pregunta: El pipeline de un equipo compila, ejecuta los tests y publica un .jar validado, pero nadie lo promociona a ningún entorno. ¿Qué tienen implantado?",
-        "opciones": [
-            "A. Despliegue continuo, porque el artefacto ya está listo para usarse.",
-            "B. Entrega continua con promoción automática a producción.",
-            "C. Integración continua, cuya salida típica es un artefacto validado.",
-            "D. Solo build: sin despliegue no puede hablarse de integración continua."
+            "A. Entre tres y ocho años.",
+            "B. Menos de un mes.",
+            "C. Entre uno y tres años.",
+            "D. Entre cinco y ocho años."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T4-07-Pregunta: ¿Dónde se configura en Azure Repos que una PR hacia main no pueda completarse si falla la CI?",
+        "cuestion": "GesPrySw-T2-14-Pregunta: ¿Qué rasgo distingue a los planes operativos?",
         "opciones": [
-            "A. En Azure Artifacts, protegiendo el feed.",
-            "B. En Branch policies de main, con Build validation.",
-            "C. En Azure Boards, en el work item asociado a la PR.",
-            "D. En la sección pool del azure-pipelines.yml."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T4-08-Pregunta: Un pipeline pasa hoy y falla mañana sin que nadie haya cambiado el código; las versiones de las dependencias no están fijadas. ¿Qué error habitual es y cómo se corrige?",
-        "opciones": [
-            "A. CI solo manual: activar el trigger por push para detectar antes el fallo.",
-            "B. PR sin proteger: añadir Build validation obligatoria en la rama main.",
-            "C. Agente inadecuado: sustituir el agente hospedado por uno self-hosted.",
-            "D. Dependencias flotantes: controlar versiones para que sea reproducible."
+            "A. Establecen las capacidades de negocio necesarias para desplegar estrategias.",
+            "B. Definen metas corporativas a largo plazo para toda la organización.",
+            "C. Determinan políticas institucionales de aplicación general.",
+            "D. Se centran en tareas y resultados a corto plazo para equipos o áreas."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T4-09-Pregunta: En la task Maven@4 se configura goals: 'clean verify'. ¿Qué cubre la fase verify en este contexto?",
+        "cuestion": "GesPrySw-T2-15-Pregunta: ¿A qué nivel pertenecen las políticas, entendidas como marcos para tomar decisiones?",
         "opciones": [
-            "A. El despliegue del .jar generado en el entorno de producción.",
-            "B. Las fases de build y la ejecución de los tests según el pom.xml.",
-            "C. La comprobación de la firma de los commits del repositorio.",
-            "D. La compilación; los tests requieren una task Maven distinta."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T4-10-Pregunta: Una ejecución del pipeline aparece en verde. ¿Qué hay que revisar para que ese verde sea verificable?",
-        "opciones": [
-            "A. El commit de origen, los steps ejecutados, sus logs y los artefactos.",
-            "B. Nada más: el estado verde ya implica que se ejecutaron los tests.",
-            "C. El número de ejecución, que identifica de forma única el código probado.",
-            "D. La duración total, que confirma que los tests llegaron a ejecutarse."
+            "A. Estratégico.",
+            "B. De proyecto.",
+            "C. Táctico.",
+            "D. Operativo."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T4-11-Pregunta: Tres equipos trabajan dos semanas por separado (interfaz, contrato de API y datos) y hacen un único merge al final, lleno de conflictos. ¿Qué propone la CI?",
+        "cuestion": "GesPrySw-T2-16-Pregunta: ¿Qué tipo de plan identifica objetivos de mercado y cómo penetrar en ellos?",
         "opciones": [
-            "A. Congelar el contrato de la API hasta que se haga el merge final del trabajo.",
-            "B. Ejecutar los tests sobre el merge final para reducir el coste de la CI.",
-            "C. Integrar cambios pequeños y frecuentes para detectar antes los conflictos.",
-            "D. Nombrar un integrador que resuelva todos los conflictos al final de cada sprint."
+            "A. Plan de personal.",
+            "B. Plan de prueba o evaluación.",
+            "C. Plan de marketing.",
+            "D. Plan de trabajo."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T4-12-Pregunta: En CI, ¿qué distingue el artefacto del código fuente del repositorio?",
+        "cuestion": "GesPrySw-T2-17-Pregunta: ¿Qué caracteriza a un plan de negocio dentro de la clasificación de los apuntes?",
         "opciones": [
-            "A. Es el código fuente comprimido que se sube al repositorio tras cada push.",
-            "B. Es el log de la ejecución, con el resultado de cada test lanzado.",
-            "C. Es el YAML del pipeline, que se versiona en Git junto al código.",
-            "D. Es el paquete que ha superado una ejecución concreta del pipeline."
+            "A. Distribuye recursos humanos entre turnos de trabajo.",
+            "B. Formula metas de negocio y define cómo conseguirlas.",
+            "C. Establece criterios de prueba para un entregable.",
+            "D. Organiza tareas concretas asociadas a un equipo."
         ],
-        "solucion": "D"
+        "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T4-13-Pregunta: En el portátil de un desarrollador todos los tests pasan, pero en el agente fallan por usar otra versión de Node. ¿Qué error se evidencia y cómo se mitiga?",
+        "cuestion": "GesPrySw-T2-18-Pregunta: ¿Qué objetivo tiene un plan operacional dentro del nivel táctico?",
         "opciones": [
-            "A. CI solo manual: programar ejecuciones periódicas para detectar el fallo antes.",
-            "B. Ignorar el rojo: marcar el job como opcional para que no bloquee la PR.",
-            "C. Solo corre en local: fijar la versión del entorno en el pipeline (UseNode).",
-            "D. Sin trazabilidad: asociar un tag a cada ejecución para saber qué se probó."
+            "A. Definir la estrategia corporativa de adquisiciones.",
+            "B. Organizar la venta a corto plazo en un mercado concreto.",
+            "C. Favorecer una operativa eficiente del negocio.",
+            "D. Establecer la guía de ejecución de una tarea individual."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T4-14-Pregunta: Con un repositorio en Azure Repos, ¿qué hace que abrir una PR hacia main lance la validación del pipeline?",
+        "cuestion": "GesPrySw-T2-19-Pregunta: ¿Cuál de estos ejemplos corresponde a un plan operativo?",
         "opciones": [
-            "A. Un tag creado sobre el último commit de la rama de la PR.",
-            "B. La política de rama Build Validation configurada en main.",
-            "C. El pool, que asigna un agente en cuanto se abre la PR.",
-            "D. El trigger del YAML, que incluye la rama de origen de la PR."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T4-15-Pregunta: Entre los criterios mínimos del proyecto está tener el azure-pipelines.yml versionado en Git. ¿Qué se gana con ello?",
-        "opciones": [
-            "A. Que el pipeline sea visible, revisable y reproducible junto al código.",
-            "B. Que Azure DevOps cree automáticamente las políticas de rama.",
-            "C. Que no haga falta publicar artefactos al final de cada ejecución del pipeline.",
-            "D. Que los tests puedan ejecutarse sin necesidad de ningún agente."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T4-16-Pregunta: En un azure-pipelines.yml, ¿qué decide la sección trigger y qué decide pool?",
-        "opciones": [
-            "A. trigger, qué steps corren; pool, qué artefacto sale.",
-            "B. trigger, dónde se ejecuta; pool, cuándo se inicia.",
-            "C. trigger, a qué rama se integra; pool, qué dependencias.",
-            "D. trigger, cuándo se inicia; pool, dónde se ejecuta."
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T4-17-Pregunta: Un pipeline que usa un agente self-hosted queda «en cola» durante días tras un push. ¿Qué punto del recorrido falla?",
-        "opciones": [
-            "A. Se crea la ejecución, pero ningún agente la recoge para ejecutarla.",
-            "B. El artefacto se publica, pero el entorno de destino no lo descarga.",
-            "C. El push no llega al repositorio y por eso no se crea ninguna ejecución.",
-            "D. Los tests fallan y el pipeline se detiene antes de llegar al build."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T5-01-Pregunta: En el repositorio IaC un recurso está definido con acceso público NO, pero en el recurso real alguien lo cambió a SÍ desde el portal. ¿Cómo se debe actuar?",
-        "opciones": [
-            "A. Detectar, investigar y reconciliar con lo definido o actualizar el código tras aprobarlo.",
-            "B. Actualizar el código para que refleje el recurso real, porque la realidad es la referencia.",
-            "C. Reimportar el recurso, ya que la importación genera una definición completa y fiable.",
-            "D. Ignorarlo mientras el servicio funcione, porque no afecta al código de la aplicación."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T5-02-Pregunta: Se vuelve a aplicar una definición IaC cuyo estado deseado ya se había alcanzado. ¿Qué debería ocurrir?",
-        "opciones": [
-            "A. Se recrean los recursos desde cero.",
-            "B. Nada: no deberían generarse cambios adicionales.",
-            "C. Se duplican los recursos declarados en el fichero.",
-            "D. Falla porque los recursos ya existen."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T5-03-Pregunta: Un fichero IaC indica «servidores: 2» y «monitorización: activa», sin detallar cómo conseguirlo. ¿Qué enfoque representa?",
-        "opciones": [
-            "A. Declarativo: fija la secuencia exacta de creación de recursos.",
-            "B. Imperativo: describe los pasos para crear los dos servidores.",
-            "C. Imperativo: el motor de la herramienta decide el orden de las operaciones.",
-            "D. Declarativo: describe el resultado y el motor decide qué cambiar."
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T5-04-Pregunta: El estado actual es 1 servidor sin monitorización y el deseado, 2 servidores con monitorización. Al aplicar la definición, ¿qué hace la herramienta?",
-        "opciones": [
-            "A. Elimina el servidor existente y crea dos nuevos ya con la monitorización.",
-            "B. Solo informa de la diferencia, sin aplicar nada.",
-            "C. Aplica solo lo necesario para acercar el estado real al deseado.",
-            "D. Ejecuta los pasos en el mismo orden en que aparecen escritos en el fichero."
+            "A. Un plan corporativo de fusiones.",
+            "B. Una política institucional de financiación.",
+            "C. Un calendario y presupuesto de un proyecto.",
+            "D. Una estrategia de investigación y desarrollo."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T5-05-Pregunta: Una organización tiene recursos en Azure y en AWS y quiere gestionar su aprovisionamiento con una única herramienta de IaC. ¿Cuál encaja mejor según lo visto?",
+        "cuestion": "GesPrySw-T2-20-Pregunta: ¿Qué propiedad de un buen plan exige que todas sus partes estén desarrolladas?",
         "opciones": [
-            "A. Kubernetes",
-            "B. Bicep",
-            "C. Ansible",
-            "D. Terraform"
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T5-06-Pregunta: Un equipo necesita instalar paquetes y ajustar servicios en servidores que ya existen, mediante playbooks. ¿Qué herramienta encaja según el mapa visto?",
-        "opciones": [
-            "A. Ansible",
-            "B. Terraform",
-            "C. Bicep",
-            "D. CloudFormation"
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T5-07-Pregunta: La infraestructura de producción ya funciona, configurada a mano, y se quiere pasar a IaC. ¿Cuál es el primer paso recomendado?",
-        "opciones": [
-            "A. Exportar la configuración y aplicarla directamente en producción.",
-            "B. Inventariar los recursos, sus dependencias y sus propietarios.",
-            "C. Aplicar una definición nueva que sustituya la configuración actual.",
-            "D. Migrar los cambios a un proceso versionado y gobernado."
+            "A. Conciso.",
+            "B. Completo.",
+            "C. Consistente.",
+            "D. Rastreable."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T5-08-Pregunta: Adoptando IaC sobre una infraestructura existente, ya se ha escrito la definición equivalente y se han vinculado los recursos. ¿Qué se hace a continuación?",
+        "cuestion": "GesPrySw-T2-21-Pregunta: Un plan evita incluir detalles que no aportan valor y mantiene la información necesaria de forma breve. ¿Qué propiedad cumple?",
         "opciones": [
-            "A. Borrar los recursos manuales y recrearlos.",
-            "B. Volver a inventariar recursos y propietarios.",
-            "C. Revisar las diferencias sin aplicar cambios.",
-            "D. Aplicar la definición para forzar la convergencia."
+            "A. Rastreable.",
+            "B. Conciso.",
+            "C. Completo.",
+            "D. Viable."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-22-Pregunta: Un cronograma asigna una tarea a dos equipos en fechas incompatibles. ¿Qué propiedad del plan está incumpliendo?",
+        "opciones": [
+            "A. Concisión.",
+            "B. Consistencia.",
+            "C. Completitud.",
+            "D. Rastreabilidad."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-23-Pregunta: Un plan propone una tecnología que la organización no puede implantar técnica ni económicamente. ¿Qué propiedad falla?",
+        "opciones": [
+            "A. Concisión.",
+            "B. Rastreabilidad.",
+            "C. Viabilidad.",
+            "D. Completitud."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T5-09-Pregunta: Para simplificar, un equipo guarda la contraseña de la base de datos dentro del fichero Terraform del repositorio. ¿Cómo se valora?",
+        "cuestion": "GesPrySw-T2-24-Pregunta: ¿Qué significa que un plan sea rastreable?",
         "opciones": [
-            "A. Es aceptable si el repositorio es privado y solo accede el equipo.",
-            "B. Incumple el mínimo privilegio, que se resuelve cifrando el repositorio.",
-            "C. Incumple «secretos fuera del código»: debe ir a un gestor de secretos.",
-            "D. Es aceptable si el fichero se excluye del análisis estático del PR."
+            "A. Que se pueda seguir con facilidad la relación entre requisitos y cumplimiento de metas.",
+            "B. Que sus estimaciones no puedan modificarse durante la ejecución.",
+            "C. Que todas sus actividades tengan una duración idéntica.",
+            "D. Que se limite a los elementos de mayor coste."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-25-Pregunta: ¿Cuál es el objetivo del modelo de Boar en el tema?",
+        "opciones": [
+            "A. Determinar la complejidad de las funciones de un sistema.",
+            "B. Definir los eventos y artefactos de un equipo Scrum.",
+            "C. Ayudar a realizar la planificación estratégica de las tecnologías de información.",
+            "D. Calcular el esfuerzo de desarrollo a partir de líneas de código."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T5-10-Pregunta: Un error en un módulo compartido se aplica en desarrollo, pruebas y producción en pocos minutos. ¿Qué coste de IaC refleja y cómo se mitiga?",
+        "cuestion": "GesPrySw-T2-26-Pregunta: ¿Qué tres áreas principales estructuran el proceso de planificación estratégica del modelo de Boar?",
         "opciones": [
-            "A. Aprendizaje inicial: formación del equipo y adopción gradual.",
-            "B. Cambios de alto impacto: plan, validación, aprobación y reversión.",
-            "C. Estado y credenciales: guardar el estado en un almacén seguro.",
-            "D. Complejidad: copiar la definición en cada entorno para aislar los errores."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T5-11-Pregunta: Desarrollo, pruebas y producción usan copias distintas del mismo fichero IaC, editadas a mano por separado. ¿Qué recomienda la buena práctica?",
-        "opciones": [
-            "A. Mantener las copias, pero revisarlas todas en cada Pull Request.",
-            "B. Documentar las diferencias en una wiki externa al repositorio.",
-            "C. Usar un único entorno compartido para que no existan diferencias.",
-            "D. Compartir módulos y parametrizar las diferencias intencionadas."
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T5-12-Pregunta: Se necesita pasar de 2 a 3 instancias de un servicio gestionado con IaC. ¿Cómo se haría correctamente?",
-        "opciones": [
-            "A. Cambiando replicas en Git y aplicándolo tras revisión y validación.",
-            "B. Reconstruyendo el entorno completo para que adopte el nuevo número.",
-            "C. Añadiendo la instancia desde el portal y anotando el cambio en el README.",
-            "D. Lanzando un script que clone la instancia existente en el mismo entorno."
+            "A. Valoración, estrategia y ejecución.",
+            "B. Planificación, desarrollo y mantenimiento.",
+            "C. Análisis, diseño e implementación.",
+            "D. Inicio, expansión y madurez."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T5-13-Pregunta: ¿Qué relación tienen los gemelos digitales con la Infraestructura como Código?",
+        "cuestion": "GesPrySw-T2-27-Pregunta: En el modelo de Boar, ¿qué se realiza durante la Valoración?",
         "opciones": [
-            "A. Son una técnica IaC que provisiona réplicas exactas del entorno de producción.",
-            "B. Son complementarios: IaC controla definiciones y el gemelo ayuda a analizar escenarios.",
-            "C. Sustituyen a la monitorización porque simulan el sistema en lugar de observarlo.",
-            "D. Son el fichero de estado que mantiene la herramienta IaC tras cada aplicación."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T5-14-Pregunta: Desarrollo usa Java 21, pruebas Java 17 con configuración antigua y producción tiene un cambio manual reciente. Un fallo solo aparece en pruebas. ¿Qué problema de fondo hay?",
-        "opciones": [
-            "A. Configuración no homogénea entre entornos, que IaC busca hacer reproducible.",
-            "B. Un error de versionado semántico al publicar la aplicación en pruebas.",
-            "C. Falta de tests unitarios en desarrollo, que aplicar TDD resolvería por sí solo.",
-            "D. Drift provocado por la propia herramienta IaC al aplicar la definición."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T5-15-Pregunta: Un cambio IaC solo actualiza etiquetas descriptivas; otro abre un puerto en producción. ¿Deben pasar por el mismo nivel de control?",
-        "opciones": [
-            "A. Sí: cualquier cambio IaC requiere la misma aprobación manual antes de llegar a producción.",
-            "B. Sí: si el pipeline está en verde no hace falta ninguna aprobación adicional.",
-            "C. No: los cambios rutinarios pueden aplicarse a mano sin pasar por Git.",
-            "D. No: el riesgo determina la profundidad de revisión, autorización y verificación."
+            "A. Se definen las historias de usuario del producto.",
+            "B. Se seleccionan las respuestas a los riesgos del proyecto.",
+            "C. Se ejecutan y monitorizan los programas de implementación.",
+            "D. Se analiza la situación actual y la situación previsible de la organización."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T5-16-Pregunta: Un equipo describe su servicio con un Dockerfile y un fichero de despliegue YAML versionados en Git. En el ecosistema de herramientas DevOps visto, ¿qué actividad cubren?",
+        "cuestion": "GesPrySw-T2-28-Pregunta: ¿Qué propósito tiene el área de Estrategia en el modelo de Boar?",
         "opciones": [
-            "A. Planificación: backlog y prioridades.",
-            "B. Observabilidad: métricas, logs y alertas.",
-            "C. Infraestructura: entornos reproducibles.",
-            "D. Build y pruebas: compilación y tests."
+            "A. Registrar los resultados de la implementación ya realizada.",
+            "B. Comprobar el cumplimiento de los planes de garantía.",
+            "C. Determinar qué herramientas se usarán para medir el rendimiento.",
+            "D. Identificar qué debe hacerse para pasar de la posición actual a la futura."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-29-Pregunta: ¿Qué actividad caracteriza al área de Ejecución del modelo de Boar?",
+        "opciones": [
+            "A. Establecer únicamente la visión de la organización futura.",
+            "B. Poner en marcha y monitorizar la estrategia mediante programas y proyectos.",
+            "C. Definir las políticas institucionales antes de valorar la situación.",
+            "D. Analizar exclusivamente la posición actual de la organización."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-30-Pregunta: ¿Cómo debe interpretarse el modelo de Boar pese a que su representación pueda parecer lineal?",
+        "opciones": [
+            "A. Como un proceso de ejecución sin retroalimentación entre áreas.",
+            "B. Como un proceso iterativo basado en el descubrimiento continuo.",
+            "C. Como una planificación que termina antes de definir objetivos.",
+            "D. Como una secuencia rígida que solo permite avanzar una vez por cada etapa."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-31-Pregunta: ¿Qué función cumplen las directivas y asunciones en el proceso descrito del modelo de Boar?",
+        "opciones": [
+            "A. Determinan el orden de las historias del Product Backlog.",
+            "B. Describen los resultados finales de los proyectos ejecutados.",
+            "C. Delimitan el marco de actuación y condicionan la valoración y las decisiones.",
+            "D. Sustituyen el análisis de la situación y fijan automáticamente los objetivos."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T6-01-Pregunta: En una aplicación de pedidos se detecta que el IVA se calcula dos veces en algunos pedidos. ¿Qué tipo de mantenimiento predomina?",
+        "cuestion": "GesPrySw-T2-32-Pregunta: Tras analizar la organización, se identifican sus fortalezas y debilidades. ¿En qué parte del modelo de Boar encaja este trabajo?",
         "opciones": [
-            "A. Adaptativo",
-            "B. Evolutivo",
-            "C. Preventivo",
-            "D. Correctivo"
+            "A. En la Valoración.",
+            "B. En el Plan de Cambio.",
+            "C. En la supervisión de programas.",
+            "D. En la Ejecución."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-33-Pregunta: ¿Qué representa la futura posición dentro del modelo de Boar?",
+        "opciones": [
+            "A. El estado al que la organización pretende llegar mediante la estrategia.",
+            "B. La descripción de las capacidades actuales de la organización.",
+            "C. El registro de los proyectos que ya se han completado.",
+            "D. La relación de restricciones legales que condicionan la empresa."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-34-Pregunta: ¿Qué relación existe entre objetivos y movimientos estratégicos?",
+        "opciones": [
+            "A. Los movimientos describen la situación actual y los objetivos registran los recursos consumidos.",
+            "B. Los movimientos establecen políticas y los objetivos definen las restricciones legales.",
+            "C. Los objetivos sustituyen a los programas de implementación y los movimientos los auditan.",
+            "D. Los objetivos describen lo que se quiere alcanzar y los movimientos permiten avanzar hacia ello."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T6-02-Pregunta: Una API externa de la que depende el sistema pasa a exigir un nuevo formato de respuesta. ¿Qué tipo de mantenimiento predomina?",
+        "cuestion": "GesPrySw-T2-35-Pregunta: ¿Qué finalidad tiene el Plan de Cambio en el modelo de Boar?",
         "opciones": [
-            "A. Evolutivo",
-            "B. Adaptativo",
-            "C. Preventivo",
-            "D. Correctivo"
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T6-03-Pregunta: Se descompone un método de 150 líneas, sin cambiar su comportamiento, para reducir problemas futuros. ¿Qué tipo de mantenimiento predomina?",
-        "opciones": [
-            "A. Evolutivo",
-            "B. Correctivo",
-            "C. Preventivo",
-            "D. Adaptativo"
+            "A. Definir las restricciones presupuestarias de la organización.",
+            "B. Comprobar que la solución técnica funciona y no falla.",
+            "C. Favorecer que las personas acepten y adopten la nueva estrategia.",
+            "D. Medir la posición actual antes de realizar el análisis."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T6-04-Pregunta: Los usuarios piden incorporar un filtro por fecha al historial de pedidos. ¿Qué tipo de mantenimiento predomina?",
+        "cuestion": "GesPrySw-T2-36-Pregunta: ¿Qué finalidad tiene el Plan de Garantía en el modelo de Boar?",
         "opciones": [
-            "A. Evolutivo",
-            "B. Preventivo",
-            "C. Adaptativo",
-            "D. Correctivo"
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T6-05-Pregunta: Se migra la aplicación a una versión compatible de Java porque la plataforma actual deja de tener soporte. ¿Qué tipo de mantenimiento predomina?",
-        "opciones": [
-            "A. Evolutivo",
-            "B. Preventivo",
-            "C. Correctivo",
-            "D. Adaptativo"
+            "A. Conseguir que las personas acepten la nueva estrategia.",
+            "B. Identificar la posición futura de la organización.",
+            "C. Priorizar las iniciativas según el valor de negocio.",
+            "D. Asegurar que la solución funcione correctamente y no falle."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T6-06-Pregunta: Antes de que cause problemas, se añade la comprobación de que la dirección de envío sea válida. ¿Qué tipo de mantenimiento tenemos?",
+        "cuestion": "GesPrySw-T2-37-Pregunta: En la planificación estratégica de SI, ¿qué expresa una decisión estratégica?",
         "opciones": [
-            "A. Evolutivo",
-            "B. Adaptativo",
-            "C. Preventivo",
-            "D. Correctivo"
+            "A. Una elección de orientación que condiciona el rumbo y las actuaciones de la organización.",
+            "B. Una asignación diaria de tareas dentro de un equipo.",
+            "C. Una corrección técnica de un defecto detectado en producción.",
+            "D. Una estimación de esfuerzo para implementar una funcionalidad."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-38-Pregunta: ¿Qué relación debe existir entre la estrategia del negocio y la estrategia de los sistemas de información?",
+        "opciones": [
+            "A. La estrategia de SI debe definirse sin considerar las prioridades del negocio.",
+            "B. Deben estar alineadas para que los SI contribuyan a los objetivos del negocio.",
+            "C. La estrategia del negocio debe adaptarse exclusivamente a la tecnología disponible.",
+            "D. Ambas estrategias deben gestionarse de forma independiente para evitar dependencias."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-39-Pregunta: ¿Qué nivel de planificación se asocia a la escala corporativa en los ejemplos de los apuntes?",
+        "opciones": [
+            "A. Planes operativos.",
+            "B. Planes estratégicos.",
+            "C. Planes tácticos.",
+            "D. Planes de trabajo."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-40-Pregunta: Un plan de dotación de equipamiento para una unidad de negocio se clasifica en los apuntes como:",
+        "opciones": [
+            "A. Plan estratégico.",
+            "B. Plan de evaluación.",
+            "C. Plan operativo.",
+            "D. Plan táctico."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T2-41-Pregunta: Un plan de pruebas o evaluación de un proyecto se incluye entre los ejemplos de:",
+        "opciones": [
+            "A. Planes corporativos.",
+            "B. Planes estratégicos.",
+            "C. Planes operativos.",
+            "D. Planes de marketing."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T6-07-Pregunta: Una incidencia tiene un impacto técnico pequeño, pero afecta a la facturación de clientes. ¿Cómo se debería tratar su prioridad?",
+        "cuestion": "GesPrySw-T2-42-Pregunta: ¿Qué diferencia principal existe entre proyecto, programa y cartera en la gestión estratégica?",
         "opciones": [
-            "A. Gravedad y prioridad son distintas: el impacto en negocio la hace urgente.",
-            "B. Debe tratarse como preventiva, porque todavía no ha provocado una caída.",
-            "C. Gravedad y prioridad coinciden, así que se registra como incidencia menor.",
-            "D. Su prioridad debe ser baja, porque la gravedad técnica del fallo es pequeña."
+            "A. Un proyecto es una iniciativa temporal; un programa coordina proyectos relacionados y una cartera agrupa inversiones para objetivos estratégicos.",
+            "B. Los tres términos designan el mismo conjunto de actividades con distinto horizonte.",
+            "C. Un proyecto es permanente; un programa es temporal y una cartera contiene solo recursos.",
+            "D. Un proyecto agrupa carteras; un programa ejecuta tareas y una cartera es un calendario."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T6-08-Pregunta: Un usuario abre la incidencia «el descuento va mal» sin más datos. ¿Qué le falta para ser una incidencia útil?",
+        "cuestion": "GesPrySw-T2-43-Pregunta: ¿Qué aporta la gestión de una cartera de proyectos a la organización?",
         "opciones": [
-            "A. El autor del código que introdujo el defecto original.",
-            "B. Contexto, pasos, resultado esperado y obtenido.",
-            "C. La rama y el commit de la corrección.",
-            "D. La versión SemVer en la que se publicará la corrección."
+            "A. Permite detallar las tareas diarias de cada desarrollador.",
+            "B. Permite seleccionar y priorizar iniciativas de acuerdo con los objetivos estratégicos.",
+            "C. Permite sustituir la estrategia de negocio por un calendario técnico.",
+            "D. Permite ejecutar todos los proyectos propuestos sin establecer prioridades."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T6-09-Pregunta: Se ha registrado la incidencia #42 (descuento premium aplicado a un cliente normal). Según el proceso visto, ¿qué se hace antes de corregir la lógica?",
+        "cuestion": "GesPrySw-T2-44-Pregunta: ¿Qué problema puede aparecer si los proyectos no están alineados con la estrategia?",
         "opciones": [
-            "A. Corregir la regla y comprobarlo a mano con un pedido de prueba.",
-            "B. Escribir un test de regresión que reproduzca el fallo y falle.",
-            "C. Abrir la PR para que el revisor localice dónde está el fallo.",
-            "D. Refactorizar la clase de descuentos para que sea más legible."
+            "A. Se garantiza que las soluciones tecnológicas sean más homogéneas.",
+            "B. Se pueden consumir recursos en iniciativas que no contribuyen a los objetivos del negocio.",
+            "C. Se elimina la necesidad de valorar las propuestas de inversión.",
+            "D. Se reduce necesariamente la cantidad de interesados del proyecto."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T6-10-Pregunta: Un desarrollador corrige un defecto, ve los tests en verde en local y cierra la incidencia sin abrir PR. ¿Está terminada según la definición vista?",
+        "cuestion": "GesPrySw-T2-45-Pregunta: ¿Qué se busca al realizar un procedimiento de alineamiento entre negocio y SI?",
         "opciones": [
-            "A. Sí: con los tests en verde la corrección ya está verificada.",
-            "B. No: además debe publicarse en una nueva versión MAJOR.",
-            "C. Sí, siempre que la corrección sea mínima y afecte a una clase.",
-            "D. No: falta la revisión, que forma parte del terminado."
+            "A. Comprobar la correspondencia entre objetivos de negocio, necesidades de información y soluciones tecnológicas.",
+            "B. Sustituir la estrategia empresarial por un inventario de herramientas.",
+            "C. Trasladar todas las decisiones de negocio al área técnica.",
+            "D. Asegurar que todos los departamentos utilicen la misma aplicación."
         ],
-        "solucion": "D"
+        "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T6-11-Pregunta: Para entregar antes, un equipo copia la lógica de descuentos en tres clases distintas. ¿Cómo se interpreta esta decisión?",
+        "cuestion": "GesPrySw-T2-46-Pregunta: ¿Qué tipo de plan se dirige a disponer de una estructura y guías para realizar una o varias tareas?",
         "opciones": [
-            "A. Es mantenimiento adaptativo, porque responde a un cambio en el plazo de entrega.",
-            "B. No es deuda técnica mientras los tests de las tres clases sigan en verde.",
-            "C. Es deuda técnica: no siempre es un error, pero debe hacerse visible y gestionarse.",
-            "D. Es un error que debe revertirse antes de entregar la siguiente versión."
+            "A. Plan de trabajo.",
+            "B. Plan de fusiones.",
+            "C. Plan de capitalización.",
+            "D. Plan de marketing."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-47-Pregunta: Una empresa define una política de obligado cumplimiento para las decisiones de inversión tecnológica. ¿En qué categoría de planes encaja?",
+        "opciones": [
+            "A. Política estratégica.",
+            "B. Plan de ventas.",
+            "C. Plan operativo de trabajo.",
+            "D. Plan táctico de personal."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-48-Pregunta: ¿Qué ejemplo pertenece a los planes estratégicos citados en el material?",
+        "opciones": [
+            "A. Un calendario de pruebas de un equipo.",
+            "B. Un plan corporativo de investigación y desarrollo.",
+            "C. Una guía para ejecutar una tarea concreta.",
+            "D. Un plan de personal de una unidad de negocio."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T2-49-Pregunta: ¿Qué ejemplo corresponde a un plan táctico según la escala indicada?",
+        "opciones": [
+            "A. Un plan de formación y aprendizaje para una unidad de negocio.",
+            "B. Un plan corporativo de fusiones.",
+            "C. Una guía de trabajo para una tarea individual.",
+            "D. Un calendario de ejecución de pruebas de un proyecto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T2-50-Pregunta: ¿Qué ejemplo corresponde a un plan operativo según la escala indicada?",
+        "opciones": [
+            "A. Una política general para la toma de decisiones.",
+            "B. Un plan de adquisiciones a escala empresarial.",
+            "C. Un plan de tareas y calendario de un proyecto o equipo.",
+            "D. Una estrategia corporativa de lanzamiento de productos."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T6-12-Pregunta: Un equipo refactoriza la clase de descuentos para separar responsabilidades. ¿Qué la protege según lo visto?",
+        "cuestion": "GesPrySw-T3-01-Pregunta: Según la definición presentada en el tema, ¿qué distingue a un proyecto de las operaciones habituales de una organización?",
         "opciones": [
-            "A. Ejecutar los mismos tests antes y después del cambio.",
-            "B. Subir la versión MAJOR por el cambio de estructura.",
-            "C. Escribir tests nuevos que reflejen la estructura nueva.",
-            "D. Desactivar los tests afectados mientras se refactoriza."
+            "A. Es una función repetitiva que se ejecuta sin fecha de finalización.",
+            "B. Es una actividad permanente que mantiene los servicios existentes.",
+            "C. Es un conjunto de tareas rutinarias que no produce resultados nuevos.",
+            "D. Es un esfuerzo temporal destinado a crear un producto o servicio único."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-02-Pregunta: ¿Cuál de las siguientes características comparten proyectos y operaciones?",
+        "opciones": [
+            "A. Tienen siempre una duración limitada y un resultado único.",
+            "B. Tienen objetivos temporales y entregables irrepetibles.",
+            "C. Se gestionan exclusivamente mediante una cartera de inversiones.",
+            "D. Se realizan con personas, recursos limitados y actividades planificadas y controladas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-03-Pregunta: ¿A qué ámbito de gestión pertenecen principalmente las operaciones permanentes?",
+        "opciones": [
+            "A. A la gestión de carteras.",
+            "B. A la gestión de procesos de negocio.",
+            "C. A la gestión de programas.",
+            "D. A la gestión de proyectos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-04-Pregunta: ¿Qué se entiende por gestión de proyectos en el tema?",
+        "opciones": [
+            "A. Administrar únicamente el presupuesto y los contratos de los proveedores.",
+            "B. Definir la estrategia corporativa y delegar su ejecución a los departamentos.",
+            "C. Supervisar la ejecución técnica sin intervenir en alcance ni recursos.",
+            "D. Aplicar conocimientos, habilidades, herramientas y técnicas a las actividades del proyecto para satisfacer sus requisitos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-05-Pregunta: ¿Qué conjunto de demandas concurrentes debe equilibrar la gestión de proyectos?",
+        "opciones": [
+            "A. Arquitectura, código, pruebas, despliegue, soporte y mantenimiento.",
+            "B. Requisitos, diseño, implementación, documentación, formación y auditoría.",
+            "C. Estrategia, marketing, ventas, financiación, producción y distribución.",
+            "D. Alcance, tiempo, costes, calidad, recursos y riesgos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-06-Pregunta: Un cliente solicita ampliar el alcance sin modificar la fecha de entrega ni los recursos. ¿Qué principio de gestión se pone de manifiesto?",
+        "opciones": [
+            "A. Un cambio en una demanda puede afectar a otras restricciones del proyecto.",
+            "B. El alcance puede ampliarse sin consecuencias si el proyecto está planificado.",
+            "C. La calidad depende únicamente de la cantidad de recursos disponibles.",
+            "D. Los riesgos solo cambian cuando se modifica el presupuesto."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T6-13-Pregunta: SonarQube marca una complejidad muy elevada en una clase del proyecto. ¿Cómo debe interpretarse este dato?",
+        "cuestion": "GesPrySw-T3-07-Pregunta: Un producto se entrega dentro del plazo y presupuesto, pero no resuelve una necesidad real de los usuarios. Según el tema, ¿puede considerarse exitoso?",
         "opciones": [
-            "A. Como prueba de que esa clase está provocando fallos en producción.",
-            "B. Como un indicador directo de cobertura insuficiente en esa clase.",
-            "C. Como una señal que conviene investigar, no como un objetivo aislado.",
-            "D. Como un defecto que bloquea cualquier entrega hasta corregirse."
+            "A. No necesariamente, porque el éxito exige generar valor suficiente para justificar el esfuerzo y el coste.",
+            "B. No, porque el éxito depende exclusivamente de la satisfacción del equipo.",
+            "C. Sí, siempre que se hayan completado todos los entregables técnicos.",
+            "D. Sí, porque cumplir plazo y presupuesto determina por sí solo el éxito."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-08-Pregunta: ¿Cuál es una razón para planificar un proyecto software?",
+        "opciones": [
+            "A. Asegurar que todos los proyectos tengan la misma duración.",
+            "B. Identificar riesgos y dependencias antes de que condicionen la ejecución.",
+            "C. Evitar que los requisitos puedan cambiar durante el desarrollo.",
+            "D. Sustituir la necesidad de medir el avance del proyecto."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-09-Pregunta: ¿Qué rasgo de la naturaleza del software dificulta su planificación?",
+        "opciones": [
+            "A. Su carácter abstracto y la posible incompletitud de los requisitos.",
+            "B. La imposibilidad de modificar el software después de su entrega.",
+            "C. Su fabricación física mediante procesos industriales estables.",
+            "D. La uniformidad de las tecnologías empleadas en todos los proyectos."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-10-Pregunta: ¿Por qué un proyecto de desarrollo software puede parecerse a un proyecto de investigación?",
+        "opciones": [
+            "A. Porque utiliza exclusivamente experimentos de laboratorio.",
+            "B. Porque no requiere objetivos ni criterios de éxito.",
+            "C. Porque sus resultados se conocen con precisión antes de comenzar.",
+            "D. Porque puede existir incertidumbre sobre la solución y sobre cómo alcanzarla."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-11-Pregunta: ¿Qué particularidad del cambio en software destaca el material?",
+        "opciones": [
+            "A. El cambio afecta únicamente a la interfaz de usuario.",
+            "B. El cambio aparece solo cuando se modifica la plataforma tecnológica.",
+            "C. El cambio es excepcional y debe impedirse mediante contratos rígidos.",
+            "D. El cambio es inevitable y a menudo se percibe como fácil de realizar."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-12-Pregunta: ¿Qué enfoque de gestión representa PMBOK en el contraste presentado en el tema?",
+        "opciones": [
+            "A. Un enfoque exclusivamente adaptativo basado en sprints.",
+            "B. Un método heurístico para estimar el tamaño del software.",
+            "C. Un enfoque basado en planes y de carácter predictivo.",
+            "D. Un marco de trabajo centrado en limitar el trabajo en curso."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T6-14-Pregunta: Una librería tiene una vulnerabilidad conocida y la versión corregida introduce cambios de API. ¿Qué proceso se sigue?",
+        "cuestion": "GesPrySw-T3-13-Pregunta: ¿Qué organización elabora la guía PMBOK citada en el material?",
         "opciones": [
-            "A. No actualizar, porque el cambio de API supone más riesgo que la vulnerabilidad.",
-            "B. Analizar el alcance, crear rama y PR, ejecutar la CI e integrar.",
-            "C. Esperar a la próxima versión MAJOR.",
-            "D. Actualizar directamente en main para cerrar cuanto antes la vulnerabilidad."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T6-15-Pregunta: Tras una release aumentan los errores HTTP 500. Según el mantenimiento proactivo visto, ¿qué secuencia es adecuada?",
-        "opciones": [
-            "A. Reiniciar el servicio y cerrar la incidencia si se recupera.",
-            "B. Esperar a que los usuarios abran incidencias para conocer el alcance real del fallo.",
-            "C. Desplegar una versión nueva con más logs y decidir después si hay que corregir algo.",
-            "D. Alerta, diagnóstico, issue priorizada y corrección o reversión con CI."
+            "A. International Organization for Standardization (ISO).",
+            "B. Object Management Group (OMG).",
+            "C. Scrum.org.",
+            "D. Project Management Institute (PMI)."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T6-16-Pregunta: Para cambiar una regla de descuentos hay que modificar cinco clases que en principio no tienen relación con ella. ¿Qué propiedad de mantenibilidad falla principalmente?",
+        "cuestion": "GesPrySw-T3-14-Pregunta: ¿En qué estaba enfocada la versión 6 de PMBOK descrita en los apuntes?",
         "opciones": [
-            "A. Bajo acoplamiento",
-            "B. Legibilidad",
-            "C. Facilidad de prueba",
-            "D. Documentación útil"
+            "A. En los procesos de dirección de proyectos.",
+            "B. En los eventos y artefactos de Scrum.",
+            "C. En la estimación paramétrica del esfuerzo software.",
+            "D. En principios y dominios de desempeño."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T7-01-Pregunta: La disponibilidad observada en el mes es 99,7 %. El objetivo interno es 99,9 % y el compromiso acordado con el cliente, 99,5 %. ¿Qué conclusión es correcta?",
+        "cuestion": "GesPrySw-T3-15-Pregunta: ¿Cómo se organiza la versión 6 de PMBOK según el material?",
         "opciones": [
-            "A. Se cumple el SLA, pero no se alcanza el SLO.",
-            "B. Se alcanza el SLO, pero se incumple el SLA pactado.",
-            "C. No se cumplen ni el SLO ni el SLA.",
-            "D. Se cumplen tanto el SLO como el SLA."
+            "A. Marco conceptual, rol del director del proyecto y áreas de conocimiento.",
+            "B. Principios, dominios de desempeño y artefactos.",
+            "C. Inicio, elaboración, construcción y transición.",
+            "D. Valoración, estrategia y ejecución."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T7-02-Pregunta: La disponibilidad observada en el mes es 99,4 %, con un SLO del 99,9 % y un SLA del 99,5 %. ¿Qué conclusión es correcta?",
+        "cuestion": "GesPrySw-T3-16-Pregunta: ¿Cuántos grupos de procesos de dirección de proyectos se mencionan para PMBOK 6?",
         "opciones": [
-            "A. Se cumple el SLA, pero no se alcanza el SLO.",
-            "B. Se alcanza el SLO, pero se incumple el SLA.",
-            "C. No se alcanza el SLO y además se incumple el SLA.",
-            "D. Se cumple el SLA porque la diferencia es pequeña."
+            "A. Diez grupos de procesos.",
+            "B. Ocho grupos de procesos.",
+            "C. Cuatro grupos de procesos.",
+            "D. Cinco grupos de procesos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T3-17-Pregunta: ¿Cuántas áreas de conocimiento y procesos se citan para PMBOK 6?",
+        "opciones": [
+            "A. Cinco áreas de conocimiento que organizan 49 procesos.",
+            "B. Diez áreas de conocimiento que organizan 49 procesos.",
+            "C. Doce áreas de conocimiento que organizan 50 procesos.",
+            "D. Ocho áreas de conocimiento que organizan 42 procesos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-18-Pregunta: ¿Qué cambio de orientación se atribuye a PMBOK 7 en el tema?",
+        "opciones": [
+            "A. Vuelve a organizarse alrededor de 49 procesos agrupados en diez áreas.",
+            "B. Se centra en estimar líneas de código y puntos función.",
+            "C. Adopta un enfoque basado en principios y dominios de desempeño.",
+            "D. Sustituye los principios por una secuencia fija de fases."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T7-03-Pregunta: Un equipo se marca internamente el 99,9 % de disponibilidad y firma con su cliente un 99,5 % con penalizaciones. Este mes ha medido un 99,6 %. ¿Qué es cada cifra?",
+        "cuestion": "GesPrySw-T3-19-Pregunta: ¿Cuál es la finalidad de la visión de sistemas para la entrega de valor en PMBOK 7?",
         "opciones": [
-            "A. 99,9 % es el SLA, 99,5 % el SLO y 99,6 % el SLI.",
-            "B. 99,9 % es el SLO, 99,5 % el SLA y 99,6 % el SLI.",
-            "C. 99,9 % es el SLI, 99,5 % el SLA y 99,6 % el SLO.",
-            "D. 99,9 % es el SLO, 99,5 % el SLI y 99,6 % el SLA."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T7-04-Pregunta: GET /checkout empieza a ir lento y se quiere saber en qué componente de la petición (aplicación, base de datos o red) se consume el tiempo. ¿Qué señal se usa?",
-        "opciones": [
-            "A. Métricas",
-            "B. Alertas",
-            "C. Logs",
-            "D. Trazas"
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T7-05-Pregunta: Se quiere saber cuánto ha variado la latencia p95 desde el despliegue de v1.4 y ver su tendencia. ¿Qué señal se usa?",
-        "opciones": [
-            "A. Logs",
-            "B. Trazas",
-            "C. Alertas",
-            "D. Métricas"
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T7-06-Pregunta: Aparece la línea «10:46:18 ERROR GET /checkout → 500 Database timeout CorrelationId: 8f1a-23bc». ¿Qué tipo de señal es y qué responde?",
-        "opciones": [
-            "A. Un log: qué ha ocurrido en un momento concreto.",
-            "B. Una métrica: cuánto ha cambiado un indicador.",
-            "C. Una alerta: qué umbral se ha superado y durante cuánto.",
-            "D. Una traza: dónde se consume el tiempo de la petición."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T7-07-Pregunta: A las 10:35 se despliega v1.4 y, a partir de ahí, suben la latencia p95 y los errores 5xx mientras el tráfico se mantiene estable. ¿Qué conclusión es correcta?",
-        "opciones": [
-            "A. No hay relación, porque el tráfico no varía.",
-            "B. Queda demostrado que v1.4 es la causa y basta con revertir para cerrarlo.",
-            "C. Orienta la investigación hacia v1.4, pero no demuestra la causa.",
-            "D. Es un problema de capacidad, porque latencia y errores suben a la vez."
+            "A. Establecer una jerarquía fija entre los ocho dominios.",
+            "B. Reducir el proyecto a la ejecución de tareas técnicas.",
+            "C. Conectar la estrategia organizativa con el valor y los objetivos del negocio.",
+            "D. Separar los resultados del proyecto de las prioridades organizativas."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T7-08-Pregunta: Un servicio responde 200 OK, pero tarda 2.800 ms cuando el objetivo está en torno a 200 ms. ¿Cómo se clasifica su estado?",
+        "cuestion": "GesPrySw-T3-20-Pregunta: ¿Qué describe un dominio de desempeño en PMBOK 7?",
         "opciones": [
-            "A. Recuperado",
-            "B. Degradado",
-            "C. Saludable",
-            "D. No disponible"
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T7-09-Pregunta: Tras desplegar v1.5, el 99,9 % de las respuestas HTTP son 2xx, pero los correos enviados por minuto caen a 0 y hay 320 mensajes pendientes en cola. ¿Qué está pasando?",
-        "opciones": [
-            "A. La web responde, pero el proceso funcional de notificación ha fallado.",
-            "B. La web está caída y hay que reiniciar el servidor de aplicaciones cuanto antes.",
-            "C. Nada grave: el 99,9 % de respuestas correctas indica un servicio sano.",
-            "D. Es un pico de tráfico que acumula mensajes de forma temporal."
+            "A. Un grupo de actividades relacionadas fundamentales para entregar resultados del proyecto.",
+            "B. Un área funcional independiente que no interactúa con otras.",
+            "C. Un conjunto de entregables técnicos definido por el proveedor.",
+            "D. Una fase temporal obligatoria del ciclo de vida del proyecto."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T7-10-Pregunta: A las 10:50 se hace rollback y a las 10:57 la p95 vuelve a 210 ms. ¿Está cerrado el incidente?",
+        "cuestion": "GesPrySw-T3-21-Pregunta: ¿Cómo se relacionan los dominios de desempeño de PMBOK 7?",
         "opciones": [
-            "A. Sí: la métrica ha vuelto a su valor normal y el servicio está recuperado.",
-            "B. No: hay que volver a desplegar v1.4 en producción para confirmar el fallo.",
-            "C. Sí, siempre que la alerta no vuelva a saltar durante la próxima hora.",
-            "D. No: se ha mitigado, pero falta investigar la causa raíz y evitar que se repita."
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T7-11-Pregunta: Equipo A: 12 despliegues/semana, plazo 5 h, CFR 28 %, recuperación 2 h, retrabajo 18 %. Equipo B: 2/semana, plazo 2 días, CFR 5 %, recuperación 8 h, retrabajo 3 %. ¿Qué interpretación es correcta?",
-        "opciones": [
-            "A. A debería desplegar menos para que su plazo de ejecución se parezca al de B.",
-            "B. A es rápido pero inestable; debería mejorar primero la estabilidad de sus cambios.",
-            "C. A es el mejor equipo, porque despliega seis veces más que B en el mismo tiempo.",
-            "D. B es el mejor equipo, porque su índice de fallos en cambios es mucho menor."
+            "A. Se ejecutan de forma secuencial y sin solapamientos.",
+            "B. Son interactivos, interrelacionados e interdependientes.",
+            "C. Se aplican de manera independiente según el tamaño del proyecto.",
+            "D. Se sustituyen unos a otros cuando cambia el enfoque de desarrollo."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T7-12-Pregunta: Con los datos del caso anterior, el equipo B (2 despliegues/semana, plazo 2 días, CFR 5 %, recuperación 8 h, retrabajo 3 %), ¿qué debería mejorar primero?",
+        "cuestion": "GesPrySw-T3-22-Pregunta: ¿Qué papel desempeñan los principios en relación con los dominios de desempeño?",
         "opciones": [
-            "A. La estabilidad, porque un 5 % de fallos en cambios es un valor alto.",
-            "B. Nada, porque sus métricas de estabilidad son mejores que las de A.",
-            "C. El flujo: frecuencia, plazo de ejecución y tiempo de recuperación.",
-            "D. La tasa de retrabajo, que es claramente superior a la del equipo A."
+            "A. Se utilizan únicamente para evaluar el resultado final.",
+            "B. Orientan el trabajo que se realiza dentro de los dominios.",
+            "C. Definen el calendario y presupuesto de cada dominio.",
+            "D. Sustituyen las actividades y métodos de los dominios."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-23-Pregunta: ¿Qué significa el «mindset» de dirección de proyectos descrito en el tema?",
+        "opciones": [
+            "A. Un catálogo de herramientas técnicas para elaborar cronogramas.",
+            "B. Una estructura jerárquica de roles que asigna todas las tareas.",
+            "C. Un enfoque integral que guía cómo pensar, decidir y actuar para generar valor.",
+            "D. Un procedimiento fijo para calcular el coste de cada entregable."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T7-13-Pregunta: Un equipo tiene una tasa de retrabajo en despliegues del 18 %. ¿Qué significa?",
+        "cuestion": "GesPrySw-T3-24-Pregunta: ¿Qué ciclo siguen las áreas de enfoque de la dirección de proyectos citadas en los apuntes?",
         "opciones": [
-            "A. Que el 18 % de los cambios integrados no llega a desplegarse en producción.",
-            "B. Que el equipo dedica el 18 % de su tiempo a refactorizar código existente.",
-            "C. Que el 18 % del código se reescribe en cada sprint por cambios de requisitos.",
-            "D. Que el 18 % de sus despliegues son no planificados, para resolver incidencias."
+            "A. DMAIC: Define, Measure, Analyze, Improve, Control.",
+            "B. RUP: Inicio, Elaboración, Construcción y Transición.",
+            "C. IDEAL: Initiating, Diagnosing, Establishing, Acting, Learning.",
+            "D. PDCA: Plan, Do, Check, Act."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T7-14-Pregunta: Un equipo tiene un índice de fallos en cambios (CFR) del 28 %. ¿Qué indica?",
+        "cuestion": "GesPrySw-T3-25-Pregunta: ¿Qué caracteriza al enfoque predictivo de planificación?",
         "opciones": [
-            "A. Que el servicio ha estado no disponible el 28 % del tiempo.",
-            "B. Que el 28 % de los tests del pipeline falla en cada ejecución.",
-            "C. Que el 28 % de los despliegues provoca fallos que exigen intervención.",
-            "D. Que el 28 % de las Pull Request se rechaza en la revisión."
+            "A. Planificación progresiva con adaptación frecuente del trabajo.",
+            "B. Priorización continua sin establecer objetivos ni restricciones.",
+            "C. Planificación inicial detallada, líneas base y control formal de cambios.",
+            "D. Ausencia de planificación inicial y decisiones solo al finalizar."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T7-15-Pregunta: Tras un despliegue fallido, el equipo tarda de media 8 horas en restablecer el servicio. ¿Qué métrica DORA describe este dato?",
+        "cuestion": "GesPrySw-T3-26-Pregunta: ¿Qué caracteriza al enfoque adaptativo?",
         "opciones": [
-            "A. Índice de fallos en cambios",
-            "B. Tiempo de recuperación",
-            "C. Plazo de ejecución de cambios",
-            "D. Tasa de retrabajo en despliegues"
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T7-16-Pregunta: Un cambio tarda de media 2 días desde el commit hasta estar en producción. ¿Qué métrica DORA describe este dato?",
-        "opciones": [
-            "A. Plazo de ejecución de cambios",
-            "B. Frecuencia de despliegue",
-            "C. Recuperación tras fallo de despliegue",
-            "D. Tasa de retrabajo en despliegues"
+            "A. La planificación se revisa progresivamente a medida que se obtiene información y retroalimentación.",
+            "B. La ejecución se organiza en una secuencia invariable de fases.",
+            "C. El alcance y el calendario se fijan en detalle antes de comenzar.",
+            "D. Los cambios se tramitan únicamente mediante control formal de líneas base."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T7-17-Pregunta: De las cinco métricas DORA, ¿qué par corresponde a la estabilidad (inestabilidad) de la entrega?",
+        "cuestion": "GesPrySw-T3-27-Pregunta: ¿Qué caracteriza a un enfoque híbrido de gestión?",
         "opciones": [
-            "A. Índice de fallos en cambios y tasa de retrabajo.",
-            "B. Índice de fallos en cambios y tiempo de recuperación.",
-            "C. Frecuencia de despliegue y plazo de ejecución.",
-            "D. Frecuencia de despliegue y tasa de retrabajo."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T7-18-Pregunta: Un directivo quiere usar las métricas DORA para saber si la aplicación responde rápido a los usuarios. ¿Qué le responderías?",
-        "opciones": [
-            "A. DORA solo sirve para comparar equipos, no para tomar decisiones de mejora.",
-            "B. Es adecuado si usa el tiempo de recuperación como latencia media del servicio.",
-            "C. DORA mide la entrega, no la salud del servicio: eso es observabilidad.",
-            "D. Es adecuado: la frecuencia de despliegue refleja la velocidad percibida."
+            "A. Sustituye la planificación por reuniones de coordinación.",
+            "B. Aplica únicamente procesos predictivos a todas las actividades.",
+            "C. Combina prácticas predictivas y adaptativas según las necesidades del proyecto.",
+            "D. Divide el proyecto en dos proyectos independientes sin integración."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T7-19-Pregunta: La dirección decide premiar cada mes al equipo con más despliegues semanales. ¿Cómo se valora según lo visto?",
+        "cuestion": "GesPrySw-T3-28-Pregunta: Una organización conoce bien los requisitos y necesita controlar formalmente las modificaciones del alcance. ¿Qué enfoque encaja mejor con esa situación?",
         "opciones": [
-            "A. Es correcto si a la vez se publica el plazo de ejecución de cambios.",
-            "B. Es contraproducente: crea competición y puede aumentar la inestabilidad.",
-            "C. Es buena práctica, porque la frecuencia es la métrica DORA principal del modelo.",
-            "D. Es neutral: las métricas no cambian la conducta."
+            "A. Exploratorio sin líneas base.",
+            "B. Predictivo.",
+            "C. Híbrido sin planificación inicial.",
+            "D. Adaptativo."
         ],
         "solucion": "B"
     },
     {
-        "cuestion": "ProceSis-T7-20-Pregunta: Salta una alerta porque la p95 supera 1 s; para averiguar el motivo el equipo revisa logs y trazas. ¿Qué distinción ilustra?",
+        "cuestion": "GesPrySw-T3-29-Pregunta: Un producto tiene requisitos que evolucionan y el equipo necesita validar funcionalidades con frecuencia. ¿Qué enfoque resulta más coherente?",
         "opciones": [
-            "A. La observabilidad detecta la anomalía y la monitorización ayuda a investigarla.",
-            "B. Son sinónimos: ambas describen el uso de paneles con métricas en tiempo real.",
-            "C. La monitorización se basa en logs y la observabilidad, en métricas.",
-            "D. La monitorización detecta la anomalía y la observabilidad ayuda a investigarla."
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T7-21-Pregunta: En el caso de las notificaciones, se define la regla «envíos = 0 durante 5 min» además de vigilar los errores HTTP. ¿Por qué?",
-        "opciones": [
-            "A. Porque una respuesta HTTP correcta no garantiza que el proceso funcional se complete.",
-            "B. Porque la regla sobre HTTP ya cubre implícitamente el envío de los correos.",
-            "C. Porque las alertas sobre errores HTTP generan demasiados falsos positivos.",
-            "D. Porque los errores HTTP no pueden medirse en un entorno de producción real."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T7-22-Pregunta: Un equipo despliega una vez al mes y el 30 % de esos despliegues acaba causando problemas. ¿En qué cuadrante de velocidad/estabilidad se sitúa?",
-        "opciones": [
-            "A. Rápido, pero falla",
-            "B. Lento e inestable",
-            "C. Rápido y estable",
-            "D. Estable, pero lento"
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T8-01-Pregunta: En el ciclo DevOps de ocho actividades, ¿dónde se sitúan la calidad y la seguridad?",
-        "opciones": [
-            "A. Ambas en Probar.",
-            "B. Calidad en Codificar y seguridad en Operar.",
-            "C. Son transversales a todo el ciclo.",
-            "D. Calidad en Probar y seguridad en Desplegar."
+            "A. Operativo permanente.",
+            "B. Secuencial sin retroalimentación.",
+            "C. Adaptativo.",
+            "D. Predictivo con alcance cerrado."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T8-02-Pregunta: Cada cambio que supera el pipeline queda listo para producción, pero el paso final lo decide el Product Owner pulsando un botón. ¿Qué práctica es?",
+        "cuestion": "GesPrySw-T3-30-Pregunta: Un proyecto combina una infraestructura regulada con módulos de interfaz que requieren experimentación frecuente. ¿Qué enfoque puede resultar apropiado?",
         "opciones": [
-            "A. Entrega continua",
-            "B. Integración continua",
-            "C. Liberación continua",
-            "D. Despliegue continuo"
+            "A. Híbrido.",
+            "B. Exclusivamente predictivo para todos los componentes.",
+            "C. Operaciones permanentes sin gestión de proyecto.",
+            "D. Exclusivamente adaptativo sin planificación de infraestructura."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T8-03-Pregunta: Cada cambio que supera el pipeline se despliega en producción de forma automática, sin intervención humana. ¿Qué práctica es?",
+        "cuestion": "GesPrySw-T3-31-Pregunta: Al iniciar la planificación, ¿qué debe comprenderse sobre el propósito y el valor del proyecto?",
         "opciones": [
-            "A. Integración continua",
-            "B. Entrega continua",
-            "C. Liberación continua",
-            "D. Despliegue continuo"
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T8-04-Pregunta: Un equipo asigna versión semántica al artefacto, crea la etiqueta y redacta las notas de versión. ¿En qué actividad del ciclo DevOps está?",
-        "opciones": [
-            "A. Desplegar",
-            "B. Liberar",
-            "C. Operar",
-            "D. Construir"
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T8-05-Pregunta: Un equipo gestiona la configuración y la capacidad con IaC y atiende incidencias y recuperación del servicio. ¿En qué actividad del ciclo DevOps está?",
-        "opciones": [
-            "A. Desplegar",
-            "B. Operar",
-            "C. Liberar",
-            "D. Monitorizar"
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T8-06-Pregunta: Un equipo resuelve dependencias con Maven y genera un empaquetado reproducible como artefacto candidato. ¿En qué actividad del ciclo DevOps está?",
-        "opciones": [
-            "A. Liberar",
-            "B. Codificar",
-            "C. Probar",
-            "D. Construir"
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T8-07-Pregunta: Desarrollo quiere cambios frecuentes y Operaciones quiere cambios controlados; entre ambos aparecen esperas y retrabajo. ¿Qué busca DevOps ante esto?",
-        "opciones": [
-            "A. Optimizar el flujo completo, no el de cada equipo por separado.",
-            "B. Fusionar ambos equipos en un único departamento llamado DevOps.",
-            "C. Que Operaciones apruebe cada cambio para reducir las incidencias.",
-            "D. Maximizar la velocidad de Desarrollo aunque aumente el retrabajo."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T8-08-Pregunta: Una empresa afirma: «Ya hacemos DevOps, hemos contratado Azure Pipelines». ¿Qué responderías según lo visto?",
-        "opciones": [
-            "A. No es correcto, porque DevOps requiere usar GitHub Actions.",
-            "B. Es correcto, porque el pipeline es el elemento central que define DevOps.",
-            "C. Una herramienta no basta: DevOps integra personas, procesos y tecnología.",
-            "D. Es correcto si además se crea un departamento DevOps específico."
+            "A. El calendario de reuniones, con independencia de los resultados esperados.",
+            "B. La distribución exacta de tareas antes de conocer las necesidades.",
+            "C. El problema, las necesidades de los interesados, los objetivos y los criterios de éxito.",
+            "D. La tecnología concreta, aunque no se haya definido el problema."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T8-09-Pregunta: Al analizar el sprint, el equipo detecta largas esperas entre la aprobación de la PR y el despliegue, y bastante retrabajo. ¿A qué tipo de feedback corresponde?",
+        "cuestion": "GesPrySw-T3-32-Pregunta: ¿Qué significa delimitar el alcance de un proyecto?",
         "opciones": [
-            "A. Operación",
-            "B. Proceso",
-            "C. Planificación",
-            "D. Producto"
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T8-10-Pregunta: Tras liberar una nueva función de notificaciones, los datos muestran que casi ningún usuario la utiliza. ¿A qué tipo de feedback corresponde?",
-        "opciones": [
-            "A. Proceso",
-            "B. Monitorización",
-            "C. Operación",
-            "D. Producto"
-        ],
-        "solucion": "D"
-    },
-    {
-        "cuestion": "ProceSis-T8-11-Pregunta: Un equipo necesita publicar un feed de paquetes versionados para que otros equipos los consuman. ¿Qué servicio de Azure DevOps encaja?",
-        "opciones": [
-            "A. Azure Artifacts",
-            "B. Azure Boards",
-            "C. Azure Test Plans",
-            "D. Azure Repos"
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T8-12-Pregunta: Un equipo quiere organizar el backlog, los work items y las prioridades del sprint. ¿Qué herramienta del ecosistema visto encaja?",
-        "opciones": [
-            "A. Azure Artifacts",
-            "B. Application Insights",
-            "C. Azure Boards",
-            "D. Azure Pipelines"
+            "A. Describir el trabajo diario de cada integrante del equipo.",
+            "B. Establecer únicamente el coste máximo que puede asumir el cliente.",
+            "C. Definir qué se entregará, qué queda fuera y cuáles son las prioridades y restricciones.",
+            "D. Seleccionar las herramientas de seguimiento y comunicación."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T8-13-Pregunta: Un equipo solo pasa un escaneo de seguridad justo antes de desplegar en producción. Según DevSecOps, ¿cómo se valora?",
+        "cuestion": "GesPrySw-T3-33-Pregunta: ¿Qué elementos deben considerarse al estimar y organizar el trabajo?",
         "opciones": [
-            "A. Suficiente, siempre que el escaneo bloquee el despliegue si encuentra vulnerabilidades.",
-            "B. Insuficiente: la seguridad se integra desde la planificación hasta la operación.",
-            "C. Suficiente, porque la seguridad es responsabilidad del equipo de Operaciones.",
-            "D. Insuficiente: también debe repetirse tras desplegar, en la fase de Monitorizar."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T8-14-Pregunta: En el esquema DevSecOps, ¿en qué fase se sitúan principalmente la revisión de código, el control de secretos y el análisis estático?",
-        "opciones": [
-            "A. Operar / monitorizar",
-            "B. Planificar",
-            "C. Liberar / desplegar",
-            "D. Codificar"
+            "A. Únicamente el presupuesto y el número de usuarios finales.",
+            "B. Solo las actividades y el orden alfabético de sus responsables.",
+            "C. Las tecnologías disponibles y las preferencias personales del equipo.",
+            "D. Actividades, dependencias, esfuerzo, duración, recursos, costes e hitos."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T8-15-Pregunta: ¿Cuál es el papel del ingeniero DevOps según lo visto?",
+        "cuestion": "GesPrySw-T3-34-Pregunta: ¿Qué debe contemplar la planificación del seguimiento y la adaptación?",
         "opciones": [
-            "A. Facilitar el flujo: automatizar, medir y gestionar riesgos.",
-            "B. Ser el responsable único de que la cultura DevOps funcione.",
-            "C. Aprobar cada despliegue como control final de la calidad.",
-            "D. Operar producción en exclusiva, sin intervenir en desarrollo."
-        ],
-        "solucion": "A"
-    },
-    {
-        "cuestion": "ProceSis-T8-16-Pregunta: Tras desplegar la versión 1.4.0 de la app de reservas, la p95 sube de 140 ms a 714 ms y las trazas señalan un envío síncrono de avisos. ¿Qué secuencia es adecuada?",
-        "opciones": [
-            "A. Mitigar con rollback y cerrar la incidencia en cuanto la latencia vuelva a lo normal.",
-            "B. Corregir directamente en producción, volver a desplegar y después investigar la causa.",
-            "C. Detectar, mitigar con rollback y verificarlo, y aprender con corrección y test de regresión.",
-            "D. Detectar, corregir el código y desplegar sin rollback para no perder la versión 1.4.0."
+            "A. La aprobación del presupuesto y la selección del proveedor exclusivamente.",
+            "B. Una fecha de cierre y un informe final sin controles intermedios.",
+            "C. Entregables, criterios de aceptación, métricas y mecanismos de revisión y replanificación.",
+            "D. La asignación inicial de tareas sin posibilidad de revisión."
         ],
         "solucion": "C"
     },
     {
-        "cuestion": "ProceSis-T8-17-Pregunta: En el caso anterior se plantea el debate: ¿ha fallado DevOps porque llegó un problema de rendimiento a producción?",
+        "cuestion": "GesPrySw-T3-35-Pregunta: ¿Qué diferencia existe entre esfuerzo y duración en la planificación?",
         "opciones": [
-            "A. Sí, porque un buen proceso DevOps impide que lleguen fallos a producción.",
-            "B. No, porque la latencia se mantuvo por debajo del umbral de 300 ms.",
-            "C. Sí, porque fue necesario recurrir a un rollback para recuperar el servicio.",
-            "D. No necesariamente: detectarlo y resolverlo con rapidez demuestra su utilidad."
+            "A. Ambos conceptos representan siempre el mismo valor numérico.",
+            "B. El esfuerzo mide tiempo de calendario y la duración mide coste económico.",
+            "C. La duración mide el tamaño funcional y el esfuerzo mide el alcance.",
+            "D. El esfuerzo mide trabajo requerido y la duración expresa el tiempo de calendario."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T8-18-Pregunta: ¿Qué práctica conecta las actividades de Planificar y Codificar para asegurar la trazabilidad?",
+        "cuestion": "GesPrySw-T3-36-Pregunta: ¿Qué representa una dependencia entre actividades?",
         "opciones": [
-            "A. Crear un tag de versión por cada historia de usuario terminada.",
-            "B. Hacer commits grandes por historia.",
-            "C. Vincular la necesidad (work item) con el cambio de código.",
-            "D. Describir cada historia de usuario en el README del repositorio."
-        ],
-        "solucion": "C"
-    },
-    {
-        "cuestion": "ProceSis-T8-19-Pregunta: Un equipo automatiza todo el recorrido hasta producción, pero nunca revisa métricas, incidencias ni uso. ¿Qué le falta según lo visto?",
-        "opciones": [
-            "A. Más automatización en Construir, que es donde se origina la mejora continua.",
-            "B. Cerrar el ciclo con feedback; si no, es un flujo unidireccional automatizado.",
-            "C. Nada: con el despliegue automatizado ya está aplicando DevOps de forma completa.",
-            "D. Pasar a despliegue continuo, que hace innecesario recoger feedback."
-        ],
-        "solucion": "B"
-    },
-    {
-        "cuestion": "ProceSis-T8-20-Pregunta: Poder saber qué commit, qué ejecución del pipeline y qué versión hay detrás de lo que está en producción corresponde a una de las seis ideas de cierre. ¿Cuál?",
-        "opciones": [
-            "A. Trazabilidad",
-            "B. Colaboración",
-            "C. Automatización",
-            "D. Fiabilidad"
+            "A. Una relación que condiciona cuándo puede comenzar o terminar una actividad respecto a otra.",
+            "B. Una relación de autoridad entre el director y el equipo.",
+            "C. Una coincidencia entre actividades que no afecta al calendario.",
+            "D. Una asignación presupuestaria compartida entre departamentos."
         ],
         "solucion": "A"
     },
     {
-        "cuestion": "ProceSis-T8-21-Pregunta: En el caso integrador de la app de reservas, «Promoción / IaC» se asocia a una actividad del ciclo. ¿A cuál?",
+        "cuestion": "GesPrySw-T3-37-Pregunta: ¿Para qué se identifican hitos en un proyecto?",
         "opciones": [
-            "A. Construir",
-            "B. Operar",
-            "C. Liberar",
-            "D. Desplegar"
+            "A. Para sustituir los entregables por reuniones de seguimiento.",
+            "B. Para estimar el tamaño del código fuente de cada módulo.",
+            "C. Para registrar únicamente las incidencias técnicas detectadas.",
+            "D. Para señalar eventos o puntos relevantes que permiten controlar el avance."
         ],
         "solucion": "D"
     },
     {
-        "cuestion": "ProceSis-T8-22-Pregunta: Cuando una validación del pipeline falla en la fase de Probar, ¿qué debe hacerse?",
+        "cuestion": "GesPrySw-T3-38-Pregunta: ¿Qué técnica de planificación representa las actividades sobre una escala temporal mediante barras?",
         "opciones": [
-            "A. Desplegarlo en pruebas para investigar el fallo.",
-            "B. Corregir el cambio antes de promoverlo.",
-            "C. Promoverlo y corregirlo en la siguiente release.",
-            "D. Liberarlo con una nota de versión de aviso."
+            "A. Diagrama de Gantt.",
+            "B. Diagrama de Pareto.",
+            "C. Diagrama de Ishikawa.",
+            "D. Matriz de probabilidad e impacto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-39-Pregunta: ¿Qué información permite visualizar principalmente un diagrama de Gantt?",
+        "opciones": [
+            "A. La relación causal entre un problema y sus causas.",
+            "B. La distribución de probabilidad de los riesgos.",
+            "C. La programación temporal de actividades y su duración.",
+            "D. La estructura jerárquica de los objetivos estratégicos."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T3-40-Pregunta: ¿Qué utilidad tiene representar las dependencias entre actividades en una red de proyecto?",
+        "opciones": [
+            "A. Medir la satisfacción de los interesados con el producto.",
+            "B. Analizar las secuencias de trabajo y detectar las actividades que condicionan el calendario.",
+            "C. Determinar el valor de negocio de cada requisito.",
+            "D. Clasificar las funcionalidades según su complejidad técnica."
         ],
         "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-41-Pregunta: ¿Qué es el camino crítico en la planificación de un proyecto?",
+        "opciones": [
+            "A. La secuencia de actividades que determina la duración mínima del proyecto según sus dependencias.",
+            "B. La ruta que contiene todas las actividades con recursos compartidos.",
+            "C. El conjunto de actividades que pueden retrasarse sin afectar a la fecha final.",
+            "D. La secuencia de tareas con mayor coste económico individual."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-42-Pregunta: ¿Qué implica que una actividad del camino crítico se retrase y no existan márgenes disponibles?",
+        "opciones": [
+            "A. El alcance se reduce sin necesidad de tomar decisiones.",
+            "B. Puede retrasar la fecha de finalización del proyecto.",
+            "C. Se reduce automáticamente el esfuerzo total del proyecto.",
+            "D. El retraso se absorbe siempre mediante las holguras de otras tareas."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-43-Pregunta: ¿Qué aporta una estimación de duración basada en tres valores, optimista, más probable y pesimista?",
+        "opciones": [
+            "A. Sustituye el análisis de dependencias por una media simple.",
+            "B. Considera la incertidumbre de la duración de una actividad.",
+            "C. Permite calcular el valor funcional del producto.",
+            "D. Determina el coste de los recursos sin considerar el calendario."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-44-Pregunta: ¿Qué debe hacer el equipo cuando el seguimiento muestra desviaciones relevantes respecto al plan?",
+        "opciones": [
+            "A. Esperar al cierre para comunicar las desviaciones.",
+            "B. Analizar la situación y adaptar o replanificar el trabajo cuando sea necesario.",
+            "C. Mantener el plan original para conservar su validez documental.",
+            "D. Cambiar los objetivos sin evaluar el impacto sobre las restricciones."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-45-Pregunta: ¿Qué función cumplen los criterios de aceptación en la planificación?",
+        "opciones": [
+            "A. Definen las condiciones que debe satisfacer un entregable para ser aceptado.",
+            "B. Establecen las competencias profesionales de cada desarrollador.",
+            "C. Calculan la duración a partir del tamaño del producto.",
+            "D. Determinan la prioridad estratégica de toda la cartera."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-46-Pregunta: ¿Por qué la planificación software debe contemplar hipótesis y dependencias críticas?",
+        "opciones": [
+            "A. Porque sustituyen la identificación de riesgos.",
+            "B. Porque pueden condicionar la viabilidad del plan y requerir respuestas o contingencias.",
+            "C. Porque eliminan la necesidad de estimar recursos.",
+            "D. Porque permiten fijar el alcance sin consultar a los interesados."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-47-Pregunta: ¿Qué papel tienen los interesados durante la gestión del proyecto?",
+        "opciones": [
+            "A. Sus necesidades e inquietudes deben abordarse mientras se planifica y ejecuta el proyecto.",
+            "B. Sustituyen al director del proyecto en la gestión de restricciones.",
+            "C. Solo intervienen al aprobar el entregable final.",
+            "D. Asumen siempre la responsabilidad de dirigir al equipo técnico."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T3-48-Pregunta: ¿Qué criterio de éxito resulta más completo para valorar un proyecto software?",
+        "opciones": [
+            "A. Finalizar con el menor coste posible aunque no se satisfagan requisitos.",
+            "B. Generar valor suficiente para justificar el esfuerzo y el coste, además de gestionar sus restricciones.",
+            "C. Entregar toda la documentación aunque no exista software operativo.",
+            "D. Cumplir el calendario original aunque el producto no sea útil."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-49-Pregunta: ¿Qué función tiene el cronograma dentro del plan del proyecto?",
+        "opciones": [
+            "A. Definir los criterios de aceptación de cada requisito funcional.",
+            "B. Representar temporalmente las actividades, sus duraciones y sus relaciones de programación.",
+            "C. Describir la estructura funcional del producto y sus interfaces.",
+            "D. Registrar únicamente los costes reales de las actividades completadas."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T3-50-Pregunta: ¿Por qué conviene seleccionar el enfoque de desarrollo antes de concretar toda la planificación?",
+        "opciones": [
+            "A. Porque la selección del enfoque sustituye la definición del alcance.",
+            "B. Porque permite prescindir de estimaciones y de identificación de riesgos.",
+            "C. Porque el enfoque predictivo, adaptativo o híbrido condiciona cómo se organiza y revisa el trabajo.",
+            "D. Porque el enfoque determina por sí solo el valor de negocio del producto."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-01-Pregunta: ¿Por qué la estimación del software suele realizarse mediante refinamientos sucesivos?",
+        "opciones": [
+            "A. Porque el esfuerzo y la duración se conocen con exactitud desde la definición inicial.",
+            "B. Porque las estimaciones iniciales solo pueden realizarse cuando existe código.",
+            "C. Porque el tamaño del producto aumenta necesariamente en cada fase.",
+            "D. Porque la incertidumbre disminuye a medida que se conocen mejor las prestaciones y se toman decisiones detalladas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-02-Pregunta: ¿Qué orden de etapas presenta el proceso general de estimación del software?",
+        "opciones": [
+            "A. Estimar calendario, estimar costes y determinar requisitos.",
+            "B. Estimar recursos, estimar riesgos y calcular líneas de código.",
+            "C. Estimar tamaño, estimar esfuerzo y estimar planificación o calendario.",
+            "D. Estimar esfuerzo, estimar calidad y estimar funcionalidad."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-03-Pregunta: ¿Por qué se considera que la estimación del tamaño es la etapa más compleja?",
+        "opciones": [
+            "A. Porque se calcula directamente a partir del número de personas disponibles.",
+            "B. Porque depende exclusivamente del lenguaje de programación elegido.",
+            "C. Porque requiere valorar la amplitud, profundidad y complejidad de las prestaciones del producto.",
+            "D. Porque solo puede realizarse después de completar las pruebas de aceptación."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-04-Pregunta: ¿En qué unidades puede expresarse el tamaño de un producto software según el tema?",
+        "opciones": [
+            "A. En personas-mes o semanas de calendario.",
+            "B. En número de riesgos y dependencias del proyecto.",
+            "C. En coste monetario por desarrollador.",
+            "D. En líneas de código o puntos función, entre otras medidas de tamaño."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-05-Pregunta: ¿Qué representa el esfuerzo de un proyecto software?",
+        "opciones": [
+            "A. La cantidad de trabajo necesaria para realizar el proyecto o sus elementos.",
+            "B. El tiempo de calendario transcurrido entre inicio y fin.",
+            "C. El coste de adquisición de las herramientas de desarrollo.",
+            "D. El número de funcionalidades visibles para el usuario."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-06-Pregunta: ¿Qué unidades se utilizan habitualmente para medir el esfuerzo?",
+        "opciones": [
+            "A. Semanas de calendario, meses naturales o fechas de entrega.",
+            "B. Euros por licencia, coste de hardware o número de usuarios.",
+            "C. Líneas de código, puntos función o puntos objeto.",
+            "D. Personas-día, personas-mes u horas de analista."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-07-Pregunta: ¿Qué relación establece el material entre esfuerzo y coste?",
+        "opciones": [
+            "A. El esfuerzo representa el presupuesto y el coste representa el tamaño.",
+            "B. Existe una relación directa, por lo que en software se suelen considerar equivalentes al estimar.",
+            "C. El coste se obtiene únicamente a partir de la duración del proyecto.",
+            "D. Son magnitudes independientes que no pueden relacionarse."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-08-Pregunta: ¿Qué se obtiene al estimar la duración?",
+        "opciones": [
+            "A. Una valoración de la complejidad técnica del código fuente.",
+            "B. Una estimación del número de personas necesarias sin horizonte temporal.",
+            "C. Una medida de la funcionalidad entregada al usuario.",
+            "D. Una previsión del tiempo de calendario necesario, expresada en días, semanas o meses."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-09-Pregunta: ¿Qué técnica estima el tamaño de un nuevo sistema a partir de proyectos anteriores con características similares?",
+        "opciones": [
+            "A. Modelo paramétrico.",
+            "B. Estimación por analogía.",
+            "C. Estimación Bottom-up.",
+            "D. Juicio de expertos basado exclusivamente en entrevistas."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-10-Pregunta: Un equipo divide un sistema en partes, estima cada una comparándola con componentes de un sistema anterior y suma los resultados. ¿Qué técnica utiliza?",
+        "opciones": [
+            "A. Estimación por analogía global.",
+            "B. Estimación heurística mediante reglas difusas.",
+            "C. Estimación Bottom-up.",
+            "D. Modelo paramétrico."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-11-Pregunta: ¿Qué caracteriza a los modelos paramétricos de estimación?",
+        "opciones": [
+            "A. Utilizan modelos matemáticos o algorítmicos basados en parámetros del producto y del proyecto.",
+            "B. Comparan el proyecto con otro sin utilizar relaciones matemáticas.",
+            "C. Se basan únicamente en la opinión individual de un experto.",
+            "D. Descomponen el sistema en tareas y suman sus duraciones."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-12-Pregunta: ¿Qué información aprovecha la estimación por analogía del esfuerzo?",
+        "opciones": [
+            "A. El calendario de reuniones y revisiones del proyecto.",
+            "B. La cantidad de requisitos funcionales aún no priorizados.",
+            "C. Datos históricos de la organización sobre proyectos de tamaño similar.",
+            "D. El número de integrantes del equipo sin considerar trabajos anteriores."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-13-Pregunta: ¿Qué técnica algorítmica se cita como ejemplo para convertir tamaño en esfuerzo?",
+        "opciones": [
+            "A. COCOMO.",
+            "B. Planning Poker.",
+            "C. Análisis de Pareto.",
+            "D. Diagrama de Gantt."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-14-Pregunta: ¿Qué tipo de información puede utilizarse para estimar la duración a partir del esfuerzo?",
+        "opciones": [
+            "A. Datos históricos, tablas de estimación, funciones semiempíricas o herramientas de planificación.",
+            "B. El número de requisitos sin considerar recursos ni dependencias.",
+            "C. Solo la cantidad de líneas de código del módulo principal.",
+            "D. Únicamente la fecha solicitada por el cliente."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-15-Pregunta: ¿Qué ventaja aporta el software de gestión de proyectos al estimar la duración?",
+        "opciones": [
+            "A. Sustituye la identificación de dependencias entre actividades.",
+            "B. Determina el valor de negocio de los requisitos pendientes.",
+            "C. Permite planificar la duración teniendo en cuenta la utilización de los recursos disponibles.",
+            "D. Convierte automáticamente cualquier tamaño funcional en coste exacto."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-16-Pregunta: ¿Qué distingue a un modelo algorítmico empírico de uno teórico?",
+        "opciones": [
+            "A. El empírico se aplica al calendario y el teórico solo a la calidad.",
+            "B. El empírico mide funcionalidad y el teórico cuenta líneas de código.",
+            "C. El empírico utiliza juicio de expertos y el teórico compara proyectos similares.",
+            "D. El empírico se construye a partir de datos históricos; el teórico deriva de hipótesis sobre el comportamiento del proyecto."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-17-Pregunta: ¿Cuál es un ejemplo de modelo algorítmico empírico citado en el material?",
+        "opciones": [
+            "A. Planning Poker.",
+            "B. COCOMO.",
+            "C. SLIM.",
+            "D. Puntos de historia."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-18-Pregunta: ¿Qué ejemplo de modelo algorítmico teórico se menciona en los apuntes?",
+        "opciones": [
+            "A. COCOMO.",
+            "B. SLIM.",
+            "C. Estimación Bottom-up.",
+            "D. Juicio de expertos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-19-Pregunta: ¿Qué técnicas se incluyen en el grupo de estimación heurística?",
+        "opciones": [
+            "A. Análisis de valor ganado, matrices RACI y tableros Kanban.",
+            "B. Reglas de inducción, lógica difusa, redes neuronales y razonamiento basado en casos.",
+            "C. Puntos función, puntos objeto y líneas de código exclusivamente.",
+            "D. Diagramas de Gantt, PERT y camino crítico."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-20-Pregunta: ¿Cuál es una ventaja de la estimación algorítmica?",
+        "opciones": [
+            "A. Se adapta automáticamente a cualquier proyecto diferente.",
+            "B. Puede ser objetiva, sistemática y reproducible cuando dispone de datos adecuados.",
+            "C. No requiere definir parámetros ni supuestos.",
+            "D. No necesita datos históricos ni calibración."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-21-Pregunta: ¿Qué limitación presenta la estimación por analogía?",
+        "opciones": [
+            "A. Depende de encontrar proyectos realmente comparables y disponer de datos fiables.",
+            "B. No puede aprovechar la experiencia de proyectos anteriores.",
+            "C. Requiere construir un modelo matemático de regresión.",
+            "D. Solo puede aplicarse cuando el producto está terminado."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-22-Pregunta: ¿Qué limitación se asocia al juicio de expertos?",
+        "opciones": [
+            "A. No permite incorporar conocimiento especializado.",
+            "B. Puede ser subjetivo y depender de la experiencia y los sesgos del experto.",
+            "C. Necesita obligatoriamente un gran conjunto de datos etiquetados.",
+            "D. No resulta útil cuando existe poca información histórica."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-23-Pregunta: ¿Por qué resulta importante estimar adecuadamente el tamaño?",
+        "opciones": [
+            "A. Porque permite determinar directamente la calidad en uso del producto.",
+            "B. Porque sirve de base para derivar esfuerzo, duración y costes.",
+            "C. Porque elimina la incertidumbre sobre la tecnología seleccionada.",
+            "D. Porque sustituye la gestión del alcance y de los requisitos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-24-Pregunta: ¿Qué problemas presenta utilizar líneas de código como medida temprana de tamaño?",
+        "opciones": [
+            "A. No existe una definición universal, depende del lenguaje y es difícil estimarlas al inicio.",
+            "B. Es independiente del lenguaje y de las decisiones de diseño.",
+            "C. No permite contar instrucciones una vez terminado el producto.",
+            "D. Mide directamente la funcionalidad desde la perspectiva del usuario."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-25-Pregunta: ¿Qué motivación explica la aparición de los Puntos Función?",
+        "opciones": [
+            "A. Medir la complejidad interna de los algoritmos implementados.",
+            "B. Disponer de una medida del tamaño menos dependiente del lenguaje que las líneas de código.",
+            "C. Sustituir la estimación del esfuerzo por una medición de duración.",
+            "D. Contabilizar únicamente pantallas e informes de una aplicación."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-26-Pregunta: ¿Qué mide principalmente un Punto Función?",
+        "opciones": [
+            "A. La duración de las actividades de diseño e implementación.",
+            "B. La funcionalidad proporcionada por el programa desde la perspectiva del usuario.",
+            "C. La cantidad de personas necesarias para desarrollar el sistema.",
+            "D. El número de instrucciones ejecutables del código."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-27-Pregunta: ¿Qué perspectiva adopta el análisis de Puntos Función?",
+        "opciones": [
+            "A. La perspectiva del sistema por parte del usuario.",
+            "B. La perspectiva de la estructura interna del código fuente.",
+            "C. La perspectiva del calendario y de las dependencias del proyecto.",
+            "D. La perspectiva del coste de infraestructura y licencias."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-28-Pregunta: ¿Cuál es el primer paso indicado para calcular Puntos Función?",
+        "opciones": [
+            "A. Determinar el lenguaje de programación y contar sus instrucciones.",
+            "B. Calcular el factor de ajuste sin conocer las funcionalidades.",
+            "C. Asignar pesos a los elementos funcionales antes de identificarlos.",
+            "D. Medir el alcance, decidiendo si la estimación se realiza por módulos o globalmente."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-29-Pregunta: ¿Cuáles son los cinco elementos funcionales identificados en el método de Puntos Función?",
+        "opciones": [
+            "A. Procesos, recursos, riesgos, hitos y entregables.",
+            "B. Pantallas, informes, componentes 3GL, módulos y tablas.",
+            "C. ILF, EIF, entradas externas, salidas externas y consultas externas.",
+            "D. Clases, métodos, atributos, interfaces y paquetes."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-30-Pregunta: ¿Qué caracteriza a un fichero lógico interno (ILF)?",
+        "opciones": [
+            "A. Un grupo de datos utilizado por la aplicación pero mantenido por otra.",
+            "B. Un grupo de datos lógicamente relacionado que mantiene la propia aplicación.",
+            "C. Una consulta que recupera información sin actualizar datos.",
+            "D. Una entrada de datos que actualiza un fichero externo."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-31-Pregunta: ¿Qué diferencia a un fichero de interfaz externo (EIF) de un ILF?",
+        "opciones": [
+            "A. El EIF es una consulta y el ILF es una transacción de actualización.",
+            "B. El EIF representa una salida calculada y el ILF una entrada de usuario.",
+            "C. El EIF se mantiene dentro de la aplicación y el ILF fuera de ella.",
+            "D. El EIF es utilizado por la aplicación, pero se mantiene fuera de sus límites."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-32-Pregunta: Una operación recibe datos desde fuera de la aplicación y actualiza información mantenida por ella. ¿Qué elemento funcional representa?",
+        "opciones": [
+            "A. Fichero de interfaz externo (EIF).",
+            "B. Consulta externa (EQ).",
+            "C. Salida externa (EO).",
+            "D. Entrada externa (EI)."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-33-Pregunta: Una función genera un informe con datos derivados mediante cálculos y lo envía al exterior. ¿Qué elemento funcional encaja mejor?",
+        "opciones": [
+            "A. Entrada externa (EI).",
+            "B. Consulta externa (EQ).",
+            "C. Salida externa (EO).",
+            "D. Fichero lógico interno (ILF)."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-34-Pregunta: Una función permite recuperar datos sin actualizar ficheros ni realizar cálculos derivados relevantes. ¿Qué elemento representa?",
+        "opciones": [
+            "A. Consulta externa (EQ).",
+            "B. Entrada externa (EI).",
+            "C. Salida externa (EO).",
+            "D. Fichero lógico interno (ILF)."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-35-Pregunta: ¿Qué se realiza después de identificar los elementos funcionales en el cálculo de Puntos Función?",
+        "opciones": [
+            "A. Determinar su nivel de complejidad y aplicar el peso correspondiente.",
+            "B. Estimar el porcentaje de reutilización de pantallas e informes.",
+            "C. Asignar responsables y fechas a cada elemento funcional.",
+            "D. Calcular directamente el esfuerzo sin clasificar los elementos."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-36-Pregunta: ¿Qué representa un Punto Función sin ajustar?",
+        "opciones": [
+            "A. El tamaño final después de considerar todos los factores de ajuste.",
+            "B. La suma ponderada de los elementos funcionales antes de aplicar el factor de ajuste.",
+            "C. La cantidad de líneas de código equivalente al producto.",
+            "D. El esfuerzo estimado a partir del coste por persona-mes."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-37-Pregunta: ¿Qué se obtiene al aplicar el factor de ajuste a los Puntos Función sin ajustar?",
+        "opciones": [
+            "A. El esfuerzo nominal en personas-mes.",
+            "B. La duración estimada del calendario.",
+            "C. Los Puntos Función ajustados.",
+            "D. Los puntos objeto nuevos."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-38-Pregunta: ¿Qué limitación se atribuye a los Puntos Función en el material?",
+        "opciones": [
+            "A. Solo pueden calcularse después de conocer las líneas de código.",
+            "B. Consideran únicamente pantallas, informes y módulos 3GL.",
+            "C. Su cálculo requiere identificar y clasificar elementos funcionales, lo que exige analizar los requisitos.",
+            "D. Dependen directamente del lenguaje de programación utilizado."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-39-Pregunta: ¿Qué caracteriza a los Puntos Objeto frente a los Puntos Función?",
+        "opciones": [
+            "A. Miden exclusivamente la funcionalidad lógica desde la perspectiva del usuario.",
+            "B. Se basan en los cinco elementos funcionales del análisis clásico.",
+            "C. Consideran pantallas, informes y componentes 3GL, por lo que pueden estimarse a partir de especificaciones tempranas.",
+            "D. Se calculan contando instrucciones del lenguaje de implementación."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-40-Pregunta: ¿Qué elementos se cuentan al estimar el tamaño mediante Puntos Objeto?",
+        "opciones": [
+            "A. Pantallas, informes y componentes 3GL.",
+            "B. Entradas externas, salidas externas, consultas y ficheros lógicos.",
+            "C. Clases, métodos, atributos y relaciones de herencia.",
+            "D. Líneas de código, defectos, horas y personas asignadas."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-41-Pregunta: ¿Cómo se clasifican las instancias de objeto para calcular Puntos Objeto?",
+        "opciones": [
+            "A. Según su origen interno, externo o compartido.",
+            "B. Según su prioridad alta, media o baja.",
+            "C. Según su duración corta, media o larga.",
+            "D. Según niveles de complejidad simple, media o difícil."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-42-Pregunta: ¿Qué expresa el porcentaje de reutilización en el método de Puntos Objeto?",
+        "opciones": [
+            "A. La proporción del trabajo estimado que se espera reutilizar en el proyecto.",
+            "B. El porcentaje de esfuerzo dedicado a pruebas y validación.",
+            "C. La proporción de componentes que deben desarrollarse en 3GL.",
+            "D. La proporción de pantallas que se ejecutarán en producción."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-43-Pregunta: ¿Cómo se calculan los nuevos Puntos Objeto a desarrollar según la fórmula del tema?",
+        "opciones": [
+            "A. NPO = Puntos Objeto × (100 − %Reuse) / 100.",
+            "B. NPO = Puntos Objeto × (100 + %Reuse) / 100.",
+            "C. NPO = Puntos Objeto / %Reuse.",
+            "D. NPO = Puntos Objeto × %Reuse / 100."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-44-Pregunta: ¿Cómo se obtiene el esfuerzo estimado mediante el enfoque de Puntos Objeto descrito?",
+        "opciones": [
+            "A. Restando el porcentaje de reutilización al número de personas disponibles.",
+            "B. Multiplicando los nuevos Puntos Objeto por la duración del calendario.",
+            "C. Dividiendo los nuevos Puntos Objeto entre la productividad estimada.",
+            "D. Dividiendo la productividad entre el porcentaje de reutilización."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T4-45-Pregunta: ¿Qué expresa la productividad en el contexto de la estimación del software?",
+        "opciones": [
+            "A. La cantidad de funcionalidades que acepta el cliente por Sprint.",
+            "B. El número de personas asignadas a cada módulo.",
+            "C. El coste total del proyecto dividido entre su duración.",
+            "D. La cantidad de tamaño que puede producirse por unidad de esfuerzo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-46-Pregunta: ¿Qué familia de modelos incluye COCOMO II?",
+        "opciones": [
+            "A. Modelos paramétricos de estimación del esfuerzo y coste del software.",
+            "B. Métodos de medición de satisfacción de usuarios.",
+            "C. Técnicas de planificación temporal basadas en redes de actividades.",
+            "D. Métodos de estimación basados exclusivamente en juicio de expertos."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T4-47-Pregunta: ¿Qué caracteriza al modelo Application Composition de COCOMO II?",
+        "opciones": [
+            "A. Calcula la duración a partir de la cantidad de reuniones del equipo.",
+            "B. Se aplica únicamente a proyectos de mantenimiento correctivo.",
+            "C. Estima el esfuerzo cuando la arquitectura está definida y se conoce el código.",
+            "D. Estima el esfuerzo en etapas tempranas utilizando Puntos Objeto."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-48-Pregunta: ¿Qué diferencia general existe entre Early Design y Post-Architecture en COCOMO II?",
+        "opciones": [
+            "A. Early Design estima duración y Post-Architecture mide funcionalidad.",
+            "B. Early Design se utiliza con información preliminar; Post-Architecture dispone de una arquitectura más definida.",
+            "C. Early Design se basa en puntos objeto y Post-Architecture solo en juicio experto.",
+            "D. Post-Architecture se aplica antes de conocer los requisitos y Early Design al finalizar."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T4-49-Pregunta: ¿Qué representan los factores escalares de COCOMO II?",
+        "opciones": [
+            "A. Atributos que clasifican pantallas e informes por complejidad.",
+            "B. Factores que convierten directamente el esfuerzo en coste salarial.",
+            "C. Parámetros que determinan la cantidad de entradas y salidas externas.",
+            "D. Características del proyecto que influyen en cómo crece el esfuerzo con el tamaño."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T4-50-Pregunta: ¿Por qué deben conservarse datos históricos de estimaciones en una organización?",
+        "opciones": [
+            "A. Permiten eliminar la incertidumbre en cualquier proyecto nuevo.",
+            "B. Permiten sustituir el análisis de requisitos por comparaciones automáticas.",
+            "C. Permiten calibrar modelos y valorar la validez de estimaciones en proyectos posteriores.",
+            "D. Permiten calcular la calidad del producto sin ejecutar pruebas."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-01-Pregunta: ¿Cómo se denominan los riesgos con efectos desfavorables sobre los objetivos?",
+        "opciones": [
+            "A. Incidencias.",
+            "B. Oportunidades.",
+            "C. Supuestos.",
+            "D. Amenazas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-02-Pregunta: ¿Cómo se denominan los riesgos que pueden producir efectos favorables sobre los objetivos?",
+        "opciones": [
+            "A. Restricciones.",
+            "B. Oportunidades.",
+            "C. Amenazas.",
+            "D. Incidencias."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-03-Pregunta: Un fallo de integración ya se ha producido y está bloqueando el trabajo. Según el material, ¿cómo debe clasificarse?",
+        "opciones": [
+            "A. Como una hipótesis pendiente de validación.",
+            "B. Como una incidencia que requiere atención.",
+            "C. Como una oportunidad todavía incierta.",
+            "D. Como una amenaza que podría producirse en el futuro."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-04-Pregunta: ¿Qué diferencia básica existe entre un riesgo y una incidencia?",
+        "opciones": [
+            "A. El riesgo es positivo y la incidencia siempre es negativa.",
+            "B. El riesgo es incierto y puede ocurrir; la incidencia ya se ha producido.",
+            "C. El riesgo solo afecta al coste y la incidencia solo al alcance.",
+            "D. El riesgo ya ha ocurrido y la incidencia es una posibilidad futura."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-05-Pregunta: ¿Cuál de estos elementos forma parte del Plan de Gestión de Riesgos?",
+        "opciones": [
+            "A. La lista de historias de usuario ya aceptadas.",
+            "B. Los roles, las responsabilidades, la metodología y el calendario de gestión.",
+            "C. El inventario de entregables de proveedores sin valoración de riesgo.",
+            "D. El código fuente de los componentes críticos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-06-Pregunta: ¿Qué describe la estrategia de riesgos dentro del plan?",
+        "opciones": [
+            "A. La asignación diaria de tareas a cada desarrollador.",
+            "B. La secuencia de pruebas de aceptación del producto.",
+            "C. El enfoque general que seguirá el proyecto para gestionar sus riesgos.",
+            "D. La arquitectura técnica seleccionada para el sistema."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-07-Pregunta: ¿Qué expresa el apetito de riesgo de los interesados?",
+        "opciones": [
+            "A. La frecuencia con la que se convocan las reuniones del equipo.",
+            "B. La cantidad de riesgos que cada interesado debe identificar.",
+            "C. El nivel de riesgo que están dispuestos a asumir, expresado mediante umbrales para los objetivos.",
+            "D. El presupuesto máximo destinado a las pruebas de software."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-08-Pregunta: ¿Qué finalidad tiene la actividad de Identificar los Riesgos?",
+        "opciones": [
+            "A. Ejecutar las respuestas que ya han sido aprobadas.",
+            "B. Determinar qué riesgos pueden afectar al proyecto y documentar sus características.",
+            "C. Comprobar la eficacia de las respuestas durante toda la ejecución.",
+            "D. Calcular el coste exacto de todos los riesgos identificados."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-09-Pregunta: ¿Cuál de las siguientes técnicas puede utilizarse para identificar riesgos?",
+        "opciones": [
+            "A. Pruebas de aceptación para aprobar el incremento.",
+            "B. Diagrama de Gantt para representar el calendario.",
+            "C. Análisis de valor ganado para calcular desviaciones de coste.",
+            "D. Tormenta de ideas con miembros del equipo y otros participantes."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-10-Pregunta: Un equipo consulta a especialistas con experiencia en proyectos similares para detectar posibles amenazas. ¿Qué técnica de identificación utiliza?",
+        "opciones": [
+            "A. Juicio de expertos.",
+            "B. Seguimiento de respuestas.",
+            "C. Árbol de decisiones.",
+            "D. Análisis cuantitativo."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-11-Pregunta: ¿Qué técnica de recopilación de datos se basa en conversaciones estructuradas con personas que conocen el proyecto?",
+        "opciones": [
+            "A. Matriz de probabilidad e impacto.",
+            "B. Análisis de sensibilidad.",
+            "C. Simulación de Monte Carlo.",
+            "D. Entrevistas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-12-Pregunta: ¿Qué aporta una lista de comprobación durante la identificación de riesgos?",
+        "opciones": [
+            "A. Determina qué respuesta debe ejecutarse ante cada oportunidad.",
+            "B. Establece la duración de las actividades críticas del proyecto.",
+            "C. Permite revisar sistemáticamente riesgos conocidos o categorías habituales.",
+            "D. Calcula el impacto económico agregado de los riesgos."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-13-Pregunta: ¿Qué representa una Estructura de Desglose del Riesgo (RBS)?",
+        "opciones": [
+            "A. Una secuencia temporal de actividades y dependencias.",
+            "B. Una representación de los costes reales por fase del proyecto.",
+            "C. Una relación de responsables y tareas de cada Sprint.",
+            "D. Una clasificación jerárquica de las fuentes o categorías de riesgo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-14-Pregunta: ¿Qué analiza una técnica de causa raíz aplicada a la identificación de riesgos?",
+        "opciones": [
+            "A. Las causas subyacentes que pueden originar problemas o incertidumbres.",
+            "B. La eficacia de las acciones que ya se han ejecutado.",
+            "C. La prioridad de los riesgos a partir de su probabilidad e impacto.",
+            "D. El coste esperado de las alternativas de respuesta."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-15-Pregunta: ¿Qué puede aportar un análisis FODA a la identificación de riesgos?",
+        "opciones": [
+            "A. La identificación de fortalezas, oportunidades, debilidades y amenazas relacionadas con el proyecto.",
+            "B. La estimación del esfuerzo mediante factores escalares.",
+            "C. La medición del avance mediante hitos y líneas base.",
+            "D. La clasificación de funciones según entradas, salidas y consultas."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-16-Pregunta: ¿Qué información recoge el Registro de Riesgos?",
+        "opciones": [
+            "A. La relación de requisitos funcionales y sus criterios de aceptación.",
+            "B. Únicamente el coste total y la duración prevista del proyecto.",
+            "C. Solo las incidencias que ya se han resuelto por el equipo.",
+            "D. Riesgos identificados, causas, efectos, responsables, análisis, respuestas y estado."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-17-Pregunta: ¿Qué diferencia existe entre el Registro de Riesgos y el Informe de Riesgos?",
+        "opciones": [
+            "A. El registro se usa al cierre y el informe únicamente al inicio.",
+            "B. El registro detalla riesgos individuales; el informe resume la exposición global y los riesgos principales.",
+            "C. El registro recoge costes y el informe describe exclusivamente tareas.",
+            "D. El registro contiene solo oportunidades y el informe solo amenazas."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-18-Pregunta: ¿Qué finalidad tiene asignar un responsable a cada riesgo?",
+        "opciones": [
+            "A. Eliminar la necesidad de revisar el riesgo durante el proyecto.",
+            "B. Transferir automáticamente el riesgo a esa persona.",
+            "C. Convertir el riesgo en una incidencia ya materializada.",
+            "D. Aclarar quién debe realizar el seguimiento y gestionar las acciones asociadas."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-19-Pregunta: ¿Qué se evalúa en el análisis cualitativo de riesgos?",
+        "opciones": [
+            "A. El efecto agregado de todas las incertidumbres mediante modelos numéricos.",
+            "B. El coste exacto de implementar cada respuesta.",
+            "C. Los riesgos según su probabilidad de ocurrencia y su impacto.",
+            "D. La productividad del equipo en función del tamaño del software."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-20-Pregunta: ¿Qué se evalúa en el análisis cuantitativo de riesgos?",
+        "opciones": [
+            "A. La identificación inicial de causas y categorías de riesgo.",
+            "B. El efecto combinado de los riesgos y las incertidumbres sobre los objetivos del proyecto.",
+            "C. La asignación de un responsable para cada riesgo individual.",
+            "D. La clasificación ordinal de cada riesgo mediante adjetivos."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-21-Pregunta: ¿Qué expresa la exposición a un riesgo en el análisis cualitativo descrito?",
+        "opciones": [
+            "A. La diferencia entre el impacto máximo y el impacto mínimo.",
+            "B. El producto de la probabilidad de ocurrencia por la magnitud del impacto.",
+            "C. La división del coste del riesgo entre su probabilidad.",
+            "D. La suma de la probabilidad y el coste de respuesta."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-22-Pregunta: Un riesgo tiene una probabilidad del 25 % y causaría un retraso de cuatro semanas. ¿Cuál es su exposición expresada en tiempo?",
+        "opciones": [
+            "A. Una semana.",
+            "B. Una cuarta parte de una semana.",
+            "C. Tres semanas.",
+            "D. Cuatro semanas."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-23-Pregunta: ¿Qué unidades pueden utilizarse para expresar el impacto de un riesgo?",
+        "opciones": [
+            "A. Tiempo, dinero o alcance, entre otras magnitudes relacionadas con los objetivos.",
+            "B. Solo número de personas y cantidad de reuniones.",
+            "C. Exclusivamente número de líneas de código.",
+            "D. Únicamente el porcentaje de avance del cronograma."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-24-Pregunta: ¿Qué finalidad tiene el método Delphi en la valoración de riesgos?",
+        "opciones": [
+            "A. Calcular el valor monetario esperado de escenarios económicos.",
+            "B. Obtener y refinar estimaciones de varios participantes mediante discusión estructurada.",
+            "C. Ordenar actividades según sus dependencias temporales.",
+            "D. Representar gráficamente alternativas y resultados de decisión."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-25-Pregunta: ¿Cómo ayuda el uso de escalas verbales de probabilidad a valorar riesgos?",
+        "opciones": [
+            "A. Evita que sea necesario valorar el impacto de los riesgos.",
+            "B. Sustituye la documentación de las causas y consecuencias.",
+            "C. Permite expresar niveles cualitativos y asociarlos a valores numéricos definidos.",
+            "D. Determina por sí solo la estrategia de respuesta adecuada."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-26-Pregunta: ¿Qué utilidad tiene una matriz de probabilidad e impacto?",
+        "opciones": [
+            "A. Clasificar y priorizar riesgos combinando sus niveles de probabilidad e impacto.",
+            "B. Representar la secuencia de actividades del proyecto.",
+            "C. Calcular el coste exacto de cada respuesta aprobada.",
+            "D. Identificar los responsables de los entregables funcionales."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-27-Pregunta: Un riesgo tiene una probabilidad baja, pero un impacto potencial muy alto. ¿Qué debe considerarse al priorizarlo?",
+        "opciones": [
+            "A. La fecha en que se identificó, con independencia de sus consecuencias.",
+            "B. La probabilidad exclusivamente, sin considerar el impacto.",
+            "C. El impacto exclusivamente, sin considerar la probabilidad.",
+            "D. La combinación de probabilidad e impacto según los criterios definidos para el proyecto."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-28-Pregunta: ¿Qué caracteriza al análisis del Valor Monetario Esperado (EMV)?",
+        "opciones": [
+            "A. Calcula un resultado promedio ponderando cada posible resultado por su probabilidad.",
+            "B. Mide el impacto cualitativo mediante categorías descriptivas.",
+            "C. Asigna el mismo peso a todos los resultados posibles.",
+            "D. Selecciona la alternativa con menor duración sin considerar incertidumbre."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-29-Pregunta: ¿Cómo se calcula el EMV de un conjunto de resultados posibles?",
+        "opciones": [
+            "A. Restando la probabilidad de cada escenario al coste total.",
+            "B. Multiplicando cada resultado por su probabilidad y sumando los productos.",
+            "C. Sumando todos los resultados y dividiendo entre el número de escenarios.",
+            "D. Multiplicando el resultado más alto por la probabilidad más baja."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-30-Pregunta: ¿Qué signo suele tener el EMV de una oportunidad según el material?",
+        "opciones": [
+            "A. Siempre igual a cero.",
+            "B. Positivo.",
+            "C. Indeterminado por definición.",
+            "D. Negativo."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-31-Pregunta: ¿Qué signo suele tener el EMV de una amenaza según el material?",
+        "opciones": [
+            "A. Idéntico al coste de respuesta.",
+            "B. Negativo.",
+            "C. Siempre igual a cero.",
+            "D. Positivo."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-32-Pregunta: ¿Con qué técnica se utiliza habitualmente el Valor Monetario Esperado?",
+        "opciones": [
+            "A. Análisis mediante árbol de decisiones.",
+            "B. Estructura de Desglose del Riesgo.",
+            "C. Diagrama de Gantt.",
+            "D. Diagrama de Pareto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-33-Pregunta: ¿Qué permite representar un árbol de decisiones en el análisis cuantitativo?",
+        "opciones": [
+            "A. La distribución de actividades entre los miembros del equipo.",
+            "B. La evolución temporal de los riesgos durante cada Sprint.",
+            "C. Alternativas, posibles escenarios y resultados asociados a las decisiones.",
+            "D. La jerarquía de categorías de riesgo y sus causas."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-34-Pregunta: ¿Qué diferencia existe entre planificar una respuesta e implementarla?",
+        "opciones": [
+            "A. Planificar define la respuesta; implementar ejecuta las acciones previstas.",
+            "B. Planificar calcula el impacto y ejecutar elimina la incertidumbre.",
+            "C. Planificar asigna costes y ejecutar sustituye el análisis cualitativo.",
+            "D. Planificar registra incidencias y ejecutar identifica riesgos futuros."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-35-Pregunta: ¿Cuál de estas estrategias se aplica a una amenaza?",
+        "opciones": [
+            "A. Mejorar.",
+            "B. Evitar.",
+            "C. Explotar.",
+            "D. Compartir."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "GesPrySw-T5-36-Pregunta: Un equipo modifica el diseño para eliminar la causa de una amenaza y que deje de afectar al proyecto. ¿Qué estrategia aplica?",
+        "opciones": [
+            "A. Transferir.",
+            "B. Aceptar.",
+            "C. Evitar.",
+            "D. Mitigar."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-37-Pregunta: Una organización contrata un seguro o acuerda con un tercero asumir las consecuencias económicas de una amenaza. ¿Qué estrategia aplica?",
+        "opciones": [
+            "A. Escalar.",
+            "B. Mitigar.",
+            "C. Evitar.",
+            "D. Transferir."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-38-Pregunta: El equipo añade pruebas y controles para reducir la probabilidad o el impacto de un fallo potencial. ¿Qué estrategia aplica?",
+        "opciones": [
+            "A. Transferir.",
+            "B. Escalar.",
+            "C. Aceptar.",
+            "D. Mitigar."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-39-Pregunta: ¿Qué significa aceptar una amenaza como estrategia de respuesta?",
+        "opciones": [
+            "A. Trasladar la responsabilidad y sus consecuencias a un tercero.",
+            "B. Eliminar la causa de la amenaza mediante un cambio de alcance.",
+            "C. Reconocerla y decidir no actuar proactivamente más allá de la preparación que corresponda.",
+            "D. Reducir su probabilidad mediante acciones preventivas específicas."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-40-Pregunta: ¿Qué estrategia de respuesta a una amenaza se utiliza cuando queda fuera de la autoridad del equipo o requiere decisión de un nivel superior?",
+        "opciones": [
+            "A. Explotar.",
+            "B. Mejorar.",
+            "C. Compartir.",
+            "D. Escalar."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-41-Pregunta: ¿Cuál de estas estrategias se aplica a una oportunidad?",
+        "opciones": [
+            "A. Mitigar.",
+            "B. Evitar.",
+            "C. Explotar.",
+            "D. Transferir."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-42-Pregunta: Un equipo asigna recursos para que una oportunidad favorable se materialice con la mayor certeza posible. ¿Qué estrategia utiliza?",
+        "opciones": [
+            "A. Aceptar.",
+            "B. Mejorar.",
+            "C. Explotar.",
+            "D. Compartir."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-43-Pregunta: Una organización se asocia con otra entidad para aprovechar conjuntamente una oportunidad. ¿Qué estrategia aplica?",
+        "opciones": [
+            "A. Compartir.",
+            "B. Transferir.",
+            "C. Mitigar.",
+            "D. Evitar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-44-Pregunta: El equipo actúa para aumentar la probabilidad o el impacto positivo de una oportunidad, sin intentar asegurarla por completo. ¿Qué estrategia utiliza?",
+        "opciones": [
+            "A. Mejorar.",
+            "B. Aceptar.",
+            "C. Transferir.",
+            "D. Evitar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-45-Pregunta: ¿Qué persigue la estrategia de aceptar una oportunidad?",
+        "opciones": [
+            "A. Asegurar que la oportunidad se produzca mediante acciones específicas.",
+            "B. Compartir el beneficio con un socio que aporte capacidades.",
+            "C. Estar dispuesto a aprovechar el beneficio si se presenta, sin actuar para provocarlo.",
+            "D. Aumentar activamente su probabilidad mediante recursos adicionales."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-46-Pregunta: ¿Qué objetivo tiene el proceso de monitoreo de riesgos durante la ejecución?",
+        "opciones": [
+            "A. Cerrar los riesgos identificados aunque sus condiciones no hayan cambiado.",
+            "B. Identificar todos los riesgos una sola vez al inicio del proyecto.",
+            "C. Seguir los riesgos, revisar las respuestas, detectar nuevos riesgos y evaluar la eficacia de las acciones.",
+            "D. Sustituir el registro de riesgos por informes de avance."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "GesPrySw-T5-47-Pregunta: ¿Por qué conviene establecer una periodicidad para las sesiones de revisión de riesgos?",
+        "opciones": [
+            "A. Para mantener un seguimiento sistemático de los riesgos y de las respuestas durante el proyecto.",
+            "B. Para limitar la gestión de riesgos a las fechas de entrega.",
+            "C. Para reemplazar las revisiones de progreso del proyecto.",
+            "D. Para evitar que se identifiquen riesgos nuevos entre reuniones."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-48-Pregunta: ¿Qué tipo de información pueden aportar los informes de impedimentos al monitoreo de riesgos?",
+        "opciones": [
+            "A. Pueden revelar amenazas que están afectando o podrían afectar al proyecto.",
+            "B. Sustituyen el análisis de probabilidad e impacto.",
+            "C. Describen exclusivamente la calidad técnica del incremento.",
+            "D. Permiten determinar únicamente las oportunidades comerciales."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "GesPrySw-T5-49-Pregunta: ¿Qué pueden revelar las demostraciones de incrementos durante el monitoreo de riesgos?",
+        "opciones": [
+            "A. Únicamente incidencias de infraestructura resueltas.",
+            "B. Solo desviaciones presupuestarias ya cuantificadas.",
+            "C. Exclusivamente riesgos organizativos externos al producto.",
+            "D. Amenazas y oportunidades relacionadas con el producto y su evolución."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "GesPrySw-T5-50-Pregunta: ¿Qué debe hacerse cuando aparece un riesgo nuevo durante el seguimiento?",
+        "opciones": [
+            "A. Añadirlo al informe final sin asignar responsable ni valoración.",
+            "B. Sustituir automáticamente un riesgo anterior por el nuevo.",
+            "C. Ignorarlo hasta que se materialice como incidencia.",
+            "D. Identificarlo, analizarlo y planificar una respuesta adecuada si procede."
+        ],
+        "solucion": "D"
     }
 ]
