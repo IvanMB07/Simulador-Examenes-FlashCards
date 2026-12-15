@@ -1458,5 +1458,2545 @@
             "D. Liberarlo con una nota de versión de aviso."
         ],
         "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T1-19-Pregunta: La rama feature/carrito lleva varios días sin actualizarse y develop ha recibido cambios incompatibles. Antes de abrir la PR, ¿qué debería hacer el equipo?",
+        "opciones": [
+            "A. Fusionar directamente la feature en main para evitar conflictos.",
+            "B. Crear un tag sobre la feature y asumir que eso sincroniza su contenido.",
+            "C. Borrar develop y continuar el trabajo sobre la feature.",
+            "D. Actualizar la feature con develop, resolver conflictos y ejecutar las comprobaciones antes de solicitar la integración."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T1-20-Pregunta: Una PR de feature/autenticación hacia develop tiene revisión aprobada, pero la CI falla por un test de regresión. ¿Qué decisión corresponde?",
+        "opciones": [
+            "A. No completar el merge; reproducir y corregir el fallo y volver a validar.",
+            "B. Completar el merge porque la revisión humana ya está aprobada.",
+            "C. Crear una release branch para ocultar el fallo.",
+            "D. Etiquetar la rama como estable y continuar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T1-21-Pregunta: Se ha publicado v2.4.0 y aparece un defecto crítico en producción relacionado con facturación. develop ya contiene trabajo de la siguiente versión. ¿Qué flujo encaja?",
+        "opciones": [
+            "A. Modificar directamente el commit etiquetado de v2.4.0 sin crear una nueva versión.",
+            "B. Crear un hotfix desde main, corregir, validar, integrar en main y sincronizar la corrección con develop.",
+            "C. Corregir únicamente en develop y esperar a la siguiente release.",
+            "D. Incluir la corrección en una feature nueva nacida de develop."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T1-22-Pregunta: La release/notificaciones está en estabilización y un responsable solicita añadir una funcionalidad nueva no imprescindible. ¿Qué debería hacerse?",
+        "opciones": [
+            "A. Crear un hotfix desde main para incorporar la funcionalidad.",
+            "B. Integrarla directamente en main sin validación.",
+            "C. Mantener la release enfocada en estabilización y posponer la funcionalidad a develop.",
+            "D. Añadirla porque toda release debe contener lo último de develop."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T1-23-Pregunta: Dos personas desarrollan cambios independientes para carrito. ¿Qué organización reduce interferencias sin mezclar trabajo incompleto con la versión estable?",
+        "opciones": [
+            "A. Trabajar ambas directamente sobre main y coordinarse por mensajes.",
+            "B. Crear dos ramas release y publicarlas aunque no estén estabilizadas.",
+            "C. Hacer commits locales sin ramas y etiquetar cada commit.",
+            "D. Crear ramas feature separadas desde develop y llevarlas mediante PR y CI."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T1-24-Pregunta: La rama release/autenticación se ha validado y se integra en main. ¿Qué paso deja identificada la entrega estable?",
+        "opciones": [
+            "A. Crear el tag de versión sobre el commit publicado en main y sincronizar los ajustes con develop.",
+            "B. Mover el puntero de develop al nombre de la release.",
+            "C. Crear el tag sobre la última feature abierta.",
+            "D. Eliminar main y conservar solo la rama release."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T1-25-Pregunta: Un equipo despliega varias veces al día y casi nunca necesita una fase separada de estabilización para facturación. ¿Qué decisión de workflow es razonable?",
+        "opciones": [
+            "A. Mantener ramas release permanentes para cada cambio pequeño.",
+            "B. Valorar un flujo más ligero, como trunk-based development, si sus controles y frecuencia de integración encajan.",
+            "C. Imponer Git-flow completo porque es obligatorio en cualquier proyecto.",
+            "D. Eliminar las revisiones y trabajar directamente sobre main."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T1-26-Pregunta: En el repositorio, main contiene una versión estable, pero develop ha recibido una corrección urgente de notificaciones que nunca se llevó a main. ¿Qué riesgo existe?",
+        "opciones": [
+            "A. La CI trasladará el commit a producción sin crear una release.",
+            "B. Git impedirá crear nuevas ramas hasta sincronizar ambas.",
+            "C. La siguiente release podría incluir la corrección, pero la versión desplegada seguirá afectada hasta publicar un hotfix.",
+            "D. El tag de main se actualizará automáticamente al cambiar develop."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T1-27-Pregunta: La rama feature/autenticación lleva varios días sin actualizarse y develop ha recibido cambios incompatibles. Antes de abrir la PR, ¿qué debería hacer el equipo (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Fusionar directamente la feature en main para evitar conflictos.",
+            "B. Crear un tag sobre la feature y asumir que eso sincroniza su contenido.",
+            "C. Borrar develop y continuar el trabajo sobre la feature.",
+            "D. Actualizar la feature con develop, resolver conflictos y ejecutar las comprobaciones antes de solicitar la integración."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T1-28-Pregunta: Una PR de feature/facturación hacia develop tiene revisión aprobada, pero la CI falla por un test de regresión. ¿Qué decisión corresponde (durante una entrega ordinaria).",
+        "opciones": [
+            "A. No completar el merge; reproducir y corregir el fallo y volver a validar.",
+            "B. Completar el merge porque la revisión humana ya está aprobada.",
+            "C. Crear una release branch para ocultar el fallo.",
+            "D. Etiquetar la rama como estable y continuar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T1-29-Pregunta: Se ha publicado v2.4.0 y aparece un defecto crítico en producción relacionado con notificaciones. develop ya contiene trabajo de la siguiente versión. ¿Qué flujo encaja (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Modificar directamente el commit etiquetado de v2.4.0 sin crear una nueva versión.",
+            "B. Crear un hotfix desde main, corregir, validar, integrar en main y sincronizar la corrección con develop.",
+            "C. Corregir únicamente en develop y esperar a la siguiente release.",
+            "D. Incluir la corrección en una feature nueva nacida de develop."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T1-30-Pregunta: La release/carrito está en estabilización y un responsable solicita añadir una funcionalidad nueva no imprescindible. ¿Qué debería hacerse (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Crear un hotfix desde main para incorporar la funcionalidad.",
+            "B. Integrarla directamente en main sin validación.",
+            "C. Mantener la release enfocada en estabilización y posponer la funcionalidad a develop.",
+            "D. Añadirla porque toda release debe contener lo último de develop."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T1-31-Pregunta: Dos personas desarrollan cambios independientes para autenticación. ¿Qué organización reduce interferencias sin mezclar trabajo incompleto con la versión estable (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Trabajar ambas directamente sobre main y coordinarse por mensajes.",
+            "B. Crear dos ramas release y publicarlas aunque no estén estabilizadas.",
+            "C. Hacer commits locales sin ramas y etiquetar cada commit.",
+            "D. Crear ramas feature separadas desde develop y llevarlas mediante PR y CI."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T1-32-Pregunta: La rama release/facturación se ha validado y se integra en main. ¿Qué paso deja identificada la entrega estable (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Crear el tag de versión sobre el commit publicado en main y sincronizar los ajustes con develop.",
+            "B. Mover el puntero de develop al nombre de la release.",
+            "C. Crear el tag sobre la última feature abierta.",
+            "D. Eliminar main y conservar solo la rama release."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T1-33-Pregunta: Un equipo despliega varias veces al día y casi nunca necesita una fase separada de estabilización para notificaciones. ¿Qué decisión de workflow es razonable (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Mantener ramas release permanentes para cada cambio pequeño.",
+            "B. Valorar un flujo más ligero, como trunk-based development, si sus controles y frecuencia de integración encajan.",
+            "C. Imponer Git-flow completo porque es obligatorio en cualquier proyecto.",
+            "D. Eliminar las revisiones y trabajar directamente sobre main."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T1-34-Pregunta: En el repositorio, main contiene una versión estable, pero develop ha recibido una corrección urgente de carrito que nunca se llevó a main. ¿Qué riesgo existe (durante una entrega ordinaria).",
+        "opciones": [
+            "A. La CI trasladará el commit a producción sin crear una release.",
+            "B. Git impedirá crear nuevas ramas hasta sincronizar ambas.",
+            "C. La siguiente release podría incluir la corrección, pero la versión desplegada seguirá afectada hasta publicar un hotfix.",
+            "D. El tag de main se actualizará automáticamente al cambiar develop."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T1-35-Pregunta: La rama feature/facturación lleva varios días sin actualizarse y develop ha recibido cambios incompatibles. Antes de abrir la PR, ¿qué debería hacer el equipo (tras una modificación reciente).",
+        "opciones": [
+            "A. Fusionar directamente la feature en main para evitar conflictos.",
+            "B. Crear un tag sobre la feature y asumir que eso sincroniza su contenido.",
+            "C. Borrar develop y continuar el trabajo sobre la feature.",
+            "D. Actualizar la feature con develop, resolver conflictos y ejecutar las comprobaciones antes de solicitar la integración."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T1-36-Pregunta: Una PR de feature/notificaciones hacia develop tiene revisión aprobada, pero la CI falla por un test de regresión. ¿Qué decisión corresponde (tras una modificación reciente).",
+        "opciones": [
+            "A. No completar el merge; reproducir y corregir el fallo y volver a validar.",
+            "B. Completar el merge porque la revisión humana ya está aprobada.",
+            "C. Crear una release branch para ocultar el fallo.",
+            "D. Etiquetar la rama como estable y continuar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T1-37-Pregunta: Se ha publicado v2.4.0 y aparece un defecto crítico en producción relacionado con carrito. develop ya contiene trabajo de la siguiente versión. ¿Qué flujo encaja (tras una modificación reciente).",
+        "opciones": [
+            "A. Modificar directamente el commit etiquetado de v2.4.0 sin crear una nueva versión.",
+            "B. Crear un hotfix desde main, corregir, validar, integrar en main y sincronizar la corrección con develop.",
+            "C. Corregir únicamente en develop y esperar a la siguiente release.",
+            "D. Incluir la corrección en una feature nueva nacida de develop."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T1-38-Pregunta: La release/autenticación está en estabilización y un responsable solicita añadir una funcionalidad nueva no imprescindible. ¿Qué debería hacerse (tras una modificación reciente).",
+        "opciones": [
+            "A. Crear un hotfix desde main para incorporar la funcionalidad.",
+            "B. Integrarla directamente en main sin validación.",
+            "C. Mantener la release enfocada en estabilización y posponer la funcionalidad a develop.",
+            "D. Añadirla porque toda release debe contener lo último de develop."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T1-39-Pregunta: Dos personas desarrollan cambios independientes para facturación. ¿Qué organización reduce interferencias sin mezclar trabajo incompleto con la versión estable (tras una modificación reciente).",
+        "opciones": [
+            "A. Trabajar ambas directamente sobre main y coordinarse por mensajes.",
+            "B. Crear dos ramas release y publicarlas aunque no estén estabilizadas.",
+            "C. Hacer commits locales sin ramas y etiquetar cada commit.",
+            "D. Crear ramas feature separadas desde develop y llevarlas mediante PR y CI."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T1-40-Pregunta: La rama release/notificaciones se ha validado y se integra en main. ¿Qué paso deja identificada la entrega estable (tras una modificación reciente).",
+        "opciones": [
+            "A. Crear el tag de versión sobre el commit publicado en main y sincronizar los ajustes con develop.",
+            "B. Mover el puntero de develop al nombre de la release.",
+            "C. Crear el tag sobre la última feature abierta.",
+            "D. Eliminar main y conservar solo la rama release."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T1-41-Pregunta: Un equipo despliega varias veces al día y casi nunca necesita una fase separada de estabilización para carrito. ¿Qué decisión de workflow es razonable (tras una modificación reciente).",
+        "opciones": [
+            "A. Mantener ramas release permanentes para cada cambio pequeño.",
+            "B. Valorar un flujo más ligero, como trunk-based development, si sus controles y frecuencia de integración encajan.",
+            "C. Imponer Git-flow completo porque es obligatorio en cualquier proyecto.",
+            "D. Eliminar las revisiones y trabajar directamente sobre main."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T1-42-Pregunta: En el repositorio, main contiene una versión estable, pero develop ha recibido una corrección urgente de autenticación que nunca se llevó a main. ¿Qué riesgo existe (tras una modificación reciente).",
+        "opciones": [
+            "A. La CI trasladará el commit a producción sin crear una release.",
+            "B. Git impedirá crear nuevas ramas hasta sincronizar ambas.",
+            "C. La siguiente release podría incluir la corrección, pero la versión desplegada seguirá afectada hasta publicar un hotfix.",
+            "D. El tag de main se actualizará automáticamente al cambiar develop."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T1-43-Pregunta: La rama feature/notificaciones lleva varios días sin actualizarse y develop ha recibido cambios incompatibles. Antes de abrir la PR, ¿qué debería hacer el equipo (al preparar la siguiente release).",
+        "opciones": [
+            "A. Fusionar directamente la feature en main para evitar conflictos.",
+            "B. Crear un tag sobre la feature y asumir que eso sincroniza su contenido.",
+            "C. Borrar develop y continuar el trabajo sobre la feature.",
+            "D. Actualizar la feature con develop, resolver conflictos y ejecutar las comprobaciones antes de solicitar la integración."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T1-44-Pregunta: Una PR de feature/carrito hacia develop tiene revisión aprobada, pero la CI falla por un test de regresión. ¿Qué decisión corresponde (al preparar la siguiente release).",
+        "opciones": [
+            "A. No completar el merge; reproducir y corregir el fallo y volver a validar.",
+            "B. Completar el merge porque la revisión humana ya está aprobada.",
+            "C. Crear una release branch para ocultar el fallo.",
+            "D. Etiquetar la rama como estable y continuar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T1-45-Pregunta: Se ha publicado v2.4.0 y aparece un defecto crítico en producción relacionado con autenticación. develop ya contiene trabajo de la siguiente versión. ¿Qué flujo encaja (al preparar la siguiente release).",
+        "opciones": [
+            "A. Modificar directamente el commit etiquetado de v2.4.0 sin crear una nueva versión.",
+            "B. Crear un hotfix desde main, corregir, validar, integrar en main y sincronizar la corrección con develop.",
+            "C. Corregir únicamente en develop y esperar a la siguiente release.",
+            "D. Incluir la corrección en una feature nueva nacida de develop."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T1-46-Pregunta: La release/facturación está en estabilización y un responsable solicita añadir una funcionalidad nueva no imprescindible. ¿Qué debería hacerse (al preparar la siguiente release).",
+        "opciones": [
+            "A. Crear un hotfix desde main para incorporar la funcionalidad.",
+            "B. Integrarla directamente en main sin validación.",
+            "C. Mantener la release enfocada en estabilización y posponer la funcionalidad a develop.",
+            "D. Añadirla porque toda release debe contener lo último de develop."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T1-47-Pregunta: Dos personas desarrollan cambios independientes para notificaciones. ¿Qué organización reduce interferencias sin mezclar trabajo incompleto con la versión estable (al preparar la siguiente release).",
+        "opciones": [
+            "A. Trabajar ambas directamente sobre main y coordinarse por mensajes.",
+            "B. Crear dos ramas release y publicarlas aunque no estén estabilizadas.",
+            "C. Hacer commits locales sin ramas y etiquetar cada commit.",
+            "D. Crear ramas feature separadas desde develop y llevarlas mediante PR y CI."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T1-48-Pregunta: La rama release/carrito se ha validado y se integra en main. ¿Qué paso deja identificada la entrega estable (al preparar la siguiente release).",
+        "opciones": [
+            "A. Crear el tag de versión sobre el commit publicado en main y sincronizar los ajustes con develop.",
+            "B. Mover el puntero de develop al nombre de la release.",
+            "C. Crear el tag sobre la última feature abierta.",
+            "D. Eliminar main y conservar solo la rama release."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T1-49-Pregunta: Un equipo despliega varias veces al día y casi nunca necesita una fase separada de estabilización para autenticación. ¿Qué decisión de workflow es razonable (al preparar la siguiente release).",
+        "opciones": [
+            "A. Mantener ramas release permanentes para cada cambio pequeño.",
+            "B. Valorar un flujo más ligero, como trunk-based development, si sus controles y frecuencia de integración encajan.",
+            "C. Imponer Git-flow completo porque es obligatorio en cualquier proyecto.",
+            "D. Eliminar las revisiones y trabajar directamente sobre main."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T1-50-Pregunta: En el repositorio, main contiene una versión estable, pero develop ha recibido una corrección urgente de facturación que nunca se llevó a main. ¿Qué riesgo existe (al preparar la siguiente release).",
+        "opciones": [
+            "A. La CI trasladará el commit a producción sin crear una release.",
+            "B. Git impedirá crear nuevas ramas hasta sincronizar ambas.",
+            "C. La siguiente release podría incluir la corrección, pero la versión desplegada seguirá afectada hasta publicar un hotfix.",
+            "D. El tag de main se actualizará automáticamente al cambiar develop."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T2-16-Pregunta: La versión actual es 3.2.1. Se corrige un error interno de API de pedidos sin cambiar compatibilidad. ¿Qué versión debe publicarse?",
+        "opciones": [
+            "A. 4.0.0, porque una corrección requiere MAJOR.",
+            "B. 3.2.1, porque los cambios internos no se versionan.",
+            "C. 3.2.2, porque es una corrección compatible de tipo PATCH.",
+            "D. 3.3.0, porque cualquier cambio de código incrementa MINOR."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T2-17-Pregunta: La versión actual es 3.2.1. Se añade una capacidad nueva a módulo de pagos manteniendo compatibilidad con los consumidores actuales. ¿Qué versión corresponde?",
+        "opciones": [
+            "A. 3.2.2, porque todo cambio compatible es PATCH.",
+            "B. 4.0.0, porque toda funcionalidad nueva rompe compatibilidad.",
+            "C. 3.2.1, porque no se ha cambiado el contrato anterior.",
+            "D. 3.3.0, porque se añade funcionalidad compatible."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T2-18-Pregunta: La versión actual es 3.2.1. Se elimina un campo público que consumen clientes de exportación CSV. ¿Qué versión corresponde?",
+        "opciones": [
+            "A. 4.0.0, porque el cambio rompe compatibilidad.",
+            "B. 3.2.2, porque se trata de una modificación pequeña.",
+            "C. 3.3.0, porque el comportamiento mejora.",
+            "D. 3.2.1, porque el número de versión solo cambia al desplegar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T2-19-Pregunta: El equipo crea el tag v3.3.0 localmente tras validar autenticación, pero el pipeline remoto no se ejecuta. ¿Qué debe comprobar primero?",
+        "opciones": [
+            "A. Que el commit del tag sea necesariamente el último commit de main.",
+            "B. Que el tag se haya enviado al remoto y que el pipeline tenga un trigger configurado para ese patrón de tags.",
+            "C. Que el tag sea ligero, ya que los anotados no se pueden publicar.",
+            "D. Que se haya creado una rama develop con el mismo nombre."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T2-20-Pregunta: Un desarrollador mueve v3.2.1 al commit corregido después de que varios clientes hayan descargado API de pedidos. ¿Qué problema introduce?",
+        "opciones": [
+            "A. Solo un problema visual en el historial, sin impacto en trazabilidad.",
+            "B. El repositorio convierte automáticamente el tag anterior en una rama.",
+            "C. Altera el significado de una referencia ya publicada; debe crear una nueva versión PATCH.",
+            "D. Ninguno: los tags publicados están diseñados para moverse con cada corrección."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T2-21-Pregunta: Un informe de auditoría pide identificar exactamente qué binario de módulo de pagos está desplegado. ¿Qué conjunto de evidencias es más útil?",
+        "opciones": [
+            "A. Solo el nombre de la rama activa y el autor del último commit.",
+            "B. Una captura de pantalla de la interfaz y el número de sprint.",
+            "C. El README y una lista manual de funcionalidades previstas.",
+            "D. Versión y tag, commit asociado, ejecución del pipeline, artefacto generado y entorno de despliegue."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T2-22-Pregunta: Un equipo usa el texto «última versión» para referirse a la rama main al investigar exportación CSV. ¿Qué precisión falta?",
+        "opciones": [
+            "A. Identificar una versión inmutable y el commit concreto, porque una rama avanza con nuevos commits.",
+            "B. Cambiar main por develop, que siempre representa una release publicada.",
+            "C. Añadir el nombre del desarrollador que hizo el último commit.",
+            "D. Crear una rama por cada usuario para que el estado sea fijo."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T2-23-Pregunta: Se genera el artefacto de autenticación desde el commit etiquetado v3.3.0, pero se recompila de nuevo durante el despliegue. ¿Qué riesgo se pierde de vista?",
+        "opciones": [
+            "A. Que el pipeline ya no pueda conservar los logs de compilación.",
+            "B. Que el binario desplegado no sea exactamente el artefacto validado; conviene promover el mismo artefacto entre entornos.",
+            "C. Que el tag deje de apuntar al commit original.",
+            "D. Que SemVer cambie automáticamente a una versión MAJOR."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T2-24-Pregunta: La versión actual es 3.2.1. Se corrige un error interno de módulo de pagos sin cambiar compatibilidad. ¿Qué versión debe publicarse (durante una entrega ordinaria).",
+        "opciones": [
+            "A. 4.0.0, porque una corrección requiere MAJOR.",
+            "B. 3.2.1, porque los cambios internos no se versionan.",
+            "C. 3.2.2, porque es una corrección compatible de tipo PATCH.",
+            "D. 3.3.0, porque cualquier cambio de código incrementa MINOR."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T2-25-Pregunta: La versión actual es 3.2.1. Se añade una capacidad nueva a exportación CSV manteniendo compatibilidad con los consumidores actuales. ¿Qué versión corresponde (durante una entrega ordinaria).",
+        "opciones": [
+            "A. 3.2.2, porque todo cambio compatible es PATCH.",
+            "B. 4.0.0, porque toda funcionalidad nueva rompe compatibilidad.",
+            "C. 3.2.1, porque no se ha cambiado el contrato anterior.",
+            "D. 3.3.0, porque se añade funcionalidad compatible."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T2-26-Pregunta: La versión actual es 3.2.1. Se elimina un campo público que consumen clientes de autenticación. ¿Qué versión corresponde (durante una entrega ordinaria).",
+        "opciones": [
+            "A. 4.0.0, porque el cambio rompe compatibilidad.",
+            "B. 3.2.2, porque se trata de una modificación pequeña.",
+            "C. 3.3.0, porque el comportamiento mejora.",
+            "D. 3.2.1, porque el número de versión solo cambia al desplegar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T2-27-Pregunta: El equipo crea el tag v3.3.0 localmente tras validar API de pedidos, pero el pipeline remoto no se ejecuta. ¿Qué debe comprobar primero (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Que el commit del tag sea necesariamente el último commit de main.",
+            "B. Que el tag se haya enviado al remoto y que el pipeline tenga un trigger configurado para ese patrón de tags.",
+            "C. Que el tag sea ligero, ya que los anotados no se pueden publicar.",
+            "D. Que se haya creado una rama develop con el mismo nombre."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T2-28-Pregunta: Un desarrollador mueve v3.2.1 al commit corregido después de que varios clientes hayan descargado módulo de pagos. ¿Qué problema introduce (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Solo un problema visual en el historial, sin impacto en trazabilidad.",
+            "B. El repositorio convierte automáticamente el tag anterior en una rama.",
+            "C. Altera el significado de una referencia ya publicada; debe crear una nueva versión PATCH.",
+            "D. Ninguno: los tags publicados están diseñados para moverse con cada corrección."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T2-29-Pregunta: Un informe de auditoría pide identificar exactamente qué binario de exportación CSV está desplegado. ¿Qué conjunto de evidencias es más útil (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Solo el nombre de la rama activa y el autor del último commit.",
+            "B. Una captura de pantalla de la interfaz y el número de sprint.",
+            "C. El README y una lista manual de funcionalidades previstas.",
+            "D. Versión y tag, commit asociado, ejecución del pipeline, artefacto generado y entorno de despliegue."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T2-30-Pregunta: Un equipo usa el texto «última versión» para referirse a la rama main al investigar autenticación. ¿Qué precisión falta (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Identificar una versión inmutable y el commit concreto, porque una rama avanza con nuevos commits.",
+            "B. Cambiar main por develop, que siempre representa una release publicada.",
+            "C. Añadir el nombre del desarrollador que hizo el último commit.",
+            "D. Crear una rama por cada usuario para que el estado sea fijo."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T2-31-Pregunta: Se genera el artefacto de API de pedidos desde el commit etiquetado v3.3.0, pero se recompila de nuevo durante el despliegue. ¿Qué riesgo se pierde de vista (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Que el pipeline ya no pueda conservar los logs de compilación.",
+            "B. Que el binario desplegado no sea exactamente el artefacto validado; conviene promover el mismo artefacto entre entornos.",
+            "C. Que el tag deje de apuntar al commit original.",
+            "D. Que SemVer cambie automáticamente a una versión MAJOR."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T2-32-Pregunta: La versión actual es 3.2.1. Se corrige un error interno de exportación CSV sin cambiar compatibilidad. ¿Qué versión debe publicarse (tras una modificación reciente).",
+        "opciones": [
+            "A. 4.0.0, porque una corrección requiere MAJOR.",
+            "B. 3.2.1, porque los cambios internos no se versionan.",
+            "C. 3.2.2, porque es una corrección compatible de tipo PATCH.",
+            "D. 3.3.0, porque cualquier cambio de código incrementa MINOR."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T2-33-Pregunta: La versión actual es 3.2.1. Se añade una capacidad nueva a autenticación manteniendo compatibilidad con los consumidores actuales. ¿Qué versión corresponde (tras una modificación reciente).",
+        "opciones": [
+            "A. 3.2.2, porque todo cambio compatible es PATCH.",
+            "B. 4.0.0, porque toda funcionalidad nueva rompe compatibilidad.",
+            "C. 3.2.1, porque no se ha cambiado el contrato anterior.",
+            "D. 3.3.0, porque se añade funcionalidad compatible."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T2-34-Pregunta: La versión actual es 3.2.1. Se elimina un campo público que consumen clientes de API de pedidos. ¿Qué versión corresponde (tras una modificación reciente).",
+        "opciones": [
+            "A. 4.0.0, porque el cambio rompe compatibilidad.",
+            "B. 3.2.2, porque se trata de una modificación pequeña.",
+            "C. 3.3.0, porque el comportamiento mejora.",
+            "D. 3.2.1, porque el número de versión solo cambia al desplegar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T2-35-Pregunta: El equipo crea el tag v3.3.0 localmente tras validar módulo de pagos, pero el pipeline remoto no se ejecuta. ¿Qué debe comprobar primero (tras una modificación reciente).",
+        "opciones": [
+            "A. Que el commit del tag sea necesariamente el último commit de main.",
+            "B. Que el tag se haya enviado al remoto y que el pipeline tenga un trigger configurado para ese patrón de tags.",
+            "C. Que el tag sea ligero, ya que los anotados no se pueden publicar.",
+            "D. Que se haya creado una rama develop con el mismo nombre."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T2-36-Pregunta: Un desarrollador mueve v3.2.1 al commit corregido después de que varios clientes hayan descargado exportación CSV. ¿Qué problema introduce (tras una modificación reciente).",
+        "opciones": [
+            "A. Solo un problema visual en el historial, sin impacto en trazabilidad.",
+            "B. El repositorio convierte automáticamente el tag anterior en una rama.",
+            "C. Altera el significado de una referencia ya publicada; debe crear una nueva versión PATCH.",
+            "D. Ninguno: los tags publicados están diseñados para moverse con cada corrección."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T2-37-Pregunta: Un informe de auditoría pide identificar exactamente qué binario de autenticación está desplegado. ¿Qué conjunto de evidencias es más útil (tras una modificación reciente).",
+        "opciones": [
+            "A. Solo el nombre de la rama activa y el autor del último commit.",
+            "B. Una captura de pantalla de la interfaz y el número de sprint.",
+            "C. El README y una lista manual de funcionalidades previstas.",
+            "D. Versión y tag, commit asociado, ejecución del pipeline, artefacto generado y entorno de despliegue."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T2-38-Pregunta: Un equipo usa el texto «última versión» para referirse a la rama main al investigar API de pedidos. ¿Qué precisión falta (tras una modificación reciente).",
+        "opciones": [
+            "A. Identificar una versión inmutable y el commit concreto, porque una rama avanza con nuevos commits.",
+            "B. Cambiar main por develop, que siempre representa una release publicada.",
+            "C. Añadir el nombre del desarrollador que hizo el último commit.",
+            "D. Crear una rama por cada usuario para que el estado sea fijo."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T2-39-Pregunta: Se genera el artefacto de módulo de pagos desde el commit etiquetado v3.3.0, pero se recompila de nuevo durante el despliegue. ¿Qué riesgo se pierde de vista (tras una modificación reciente).",
+        "opciones": [
+            "A. Que el pipeline ya no pueda conservar los logs de compilación.",
+            "B. Que el binario desplegado no sea exactamente el artefacto validado; conviene promover el mismo artefacto entre entornos.",
+            "C. Que el tag deje de apuntar al commit original.",
+            "D. Que SemVer cambie automáticamente a una versión MAJOR."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T2-40-Pregunta: La versión actual es 3.2.1. Se corrige un error interno de autenticación sin cambiar compatibilidad. ¿Qué versión debe publicarse (al preparar la siguiente release).",
+        "opciones": [
+            "A. 4.0.0, porque una corrección requiere MAJOR.",
+            "B. 3.2.1, porque los cambios internos no se versionan.",
+            "C. 3.2.2, porque es una corrección compatible de tipo PATCH.",
+            "D. 3.3.0, porque cualquier cambio de código incrementa MINOR."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T2-41-Pregunta: La versión actual es 3.2.1. Se añade una capacidad nueva a API de pedidos manteniendo compatibilidad con los consumidores actuales. ¿Qué versión corresponde (al preparar la siguiente release).",
+        "opciones": [
+            "A. 3.2.2, porque todo cambio compatible es PATCH.",
+            "B. 4.0.0, porque toda funcionalidad nueva rompe compatibilidad.",
+            "C. 3.2.1, porque no se ha cambiado el contrato anterior.",
+            "D. 3.3.0, porque se añade funcionalidad compatible."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T2-42-Pregunta: La versión actual es 3.2.1. Se elimina un campo público que consumen clientes de módulo de pagos. ¿Qué versión corresponde (al preparar la siguiente release).",
+        "opciones": [
+            "A. 4.0.0, porque el cambio rompe compatibilidad.",
+            "B. 3.2.2, porque se trata de una modificación pequeña.",
+            "C. 3.3.0, porque el comportamiento mejora.",
+            "D. 3.2.1, porque el número de versión solo cambia al desplegar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T2-43-Pregunta: El equipo crea el tag v3.3.0 localmente tras validar exportación CSV, pero el pipeline remoto no se ejecuta. ¿Qué debe comprobar primero (al preparar la siguiente release).",
+        "opciones": [
+            "A. Que el commit del tag sea necesariamente el último commit de main.",
+            "B. Que el tag se haya enviado al remoto y que el pipeline tenga un trigger configurado para ese patrón de tags.",
+            "C. Que el tag sea ligero, ya que los anotados no se pueden publicar.",
+            "D. Que se haya creado una rama develop con el mismo nombre."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T2-44-Pregunta: Un desarrollador mueve v3.2.1 al commit corregido después de que varios clientes hayan descargado autenticación. ¿Qué problema introduce (al preparar la siguiente release).",
+        "opciones": [
+            "A. Solo un problema visual en el historial, sin impacto en trazabilidad.",
+            "B. El repositorio convierte automáticamente el tag anterior en una rama.",
+            "C. Altera el significado de una referencia ya publicada; debe crear una nueva versión PATCH.",
+            "D. Ninguno: los tags publicados están diseñados para moverse con cada corrección."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T2-45-Pregunta: Un informe de auditoría pide identificar exactamente qué binario de API de pedidos está desplegado. ¿Qué conjunto de evidencias es más útil (al preparar la siguiente release).",
+        "opciones": [
+            "A. Solo el nombre de la rama activa y el autor del último commit.",
+            "B. Una captura de pantalla de la interfaz y el número de sprint.",
+            "C. El README y una lista manual de funcionalidades previstas.",
+            "D. Versión y tag, commit asociado, ejecución del pipeline, artefacto generado y entorno de despliegue."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T2-46-Pregunta: Un equipo usa el texto «última versión» para referirse a la rama main al investigar módulo de pagos. ¿Qué precisión falta (al preparar la siguiente release).",
+        "opciones": [
+            "A. Identificar una versión inmutable y el commit concreto, porque una rama avanza con nuevos commits.",
+            "B. Cambiar main por develop, que siempre representa una release publicada.",
+            "C. Añadir el nombre del desarrollador que hizo el último commit.",
+            "D. Crear una rama por cada usuario para que el estado sea fijo."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T2-47-Pregunta: Se genera el artefacto de exportación CSV desde el commit etiquetado v3.3.0, pero se recompila de nuevo durante el despliegue. ¿Qué riesgo se pierde de vista (al preparar la siguiente release).",
+        "opciones": [
+            "A. Que el pipeline ya no pueda conservar los logs de compilación.",
+            "B. Que el binario desplegado no sea exactamente el artefacto validado; conviene promover el mismo artefacto entre entornos.",
+            "C. Que el tag deje de apuntar al commit original.",
+            "D. Que SemVer cambie automáticamente a una versión MAJOR."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T2-48-Pregunta: La versión actual es 3.2.1. Se corrige un error interno de API de pedidos sin cambiar compatibilidad. ¿Qué versión debe publicarse (durante una incidencia reportada).",
+        "opciones": [
+            "A. 4.0.0, porque una corrección requiere MAJOR.",
+            "B. 3.2.1, porque los cambios internos no se versionan.",
+            "C. 3.2.2, porque es una corrección compatible de tipo PATCH.",
+            "D. 3.3.0, porque cualquier cambio de código incrementa MINOR."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T2-49-Pregunta: La versión actual es 3.2.1. Se añade una capacidad nueva a módulo de pagos manteniendo compatibilidad con los consumidores actuales. ¿Qué versión corresponde (durante una incidencia reportada).",
+        "opciones": [
+            "A. 3.2.2, porque todo cambio compatible es PATCH.",
+            "B. 4.0.0, porque toda funcionalidad nueva rompe compatibilidad.",
+            "C. 3.2.1, porque no se ha cambiado el contrato anterior.",
+            "D. 3.3.0, porque se añade funcionalidad compatible."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T2-50-Pregunta: La versión actual es 3.2.1. Se elimina un campo público que consumen clientes de exportación CSV. ¿Qué versión corresponde (durante una incidencia reportada).",
+        "opciones": [
+            "A. 4.0.0, porque el cambio rompe compatibilidad.",
+            "B. 3.2.2, porque se trata de una modificación pequeña.",
+            "C. 3.3.0, porque el comportamiento mejora.",
+            "D. 3.2.1, porque el número de versión solo cambia al desplegar."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T3-21-Pregunta: Se solicita que carrito de compra devuelva cero cuando no contiene elementos. Todavía no existe la implementación. ¿Qué se hace primero en TDD?",
+        "opciones": [
+            "A. Eliminar el requisito hasta disponer de una arquitectura definitiva.",
+            "B. Escribir un test que exprese ese comportamiento y comprobar que falla por la razón esperada.",
+            "C. Implementar toda la clase y escribir el test al final.",
+            "D. Crear una implementación completa con todos los casos futuros."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T3-22-Pregunta: El test de reserva de plazas falla porque el resultado esperado es 0 y se obtiene null. ¿Qué cambio corresponde a GREEN?",
+        "opciones": [
+            "A. Reescribir todos los tests para aceptar null.",
+            "B. Refactorizar la arquitectura antes de conseguir un test verde.",
+            "C. Implementar lo mínimo necesario para que el test pase.",
+            "D. Añadir también reglas de negocio que ningún test solicita."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T3-23-Pregunta: Con los tests de cálculo de descuentos en verde, el desarrollador extrae un método y elimina duplicación sin alterar resultados. ¿En qué fase está?",
+        "opciones": [
+            "A. RED, porque cualquier cambio de código debe hacer fallar un test.",
+            "B. GREEN, porque está añadiendo una nueva regla de negocio.",
+            "C. Fuera de TDD, porque refactorizar no forma parte del ciclo.",
+            "D. REFACTOR, porque mejora el diseño manteniendo el comportamiento observado."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T3-24-Pregunta: Un test de validación de pedidos comprueba directamente un atributo privado y falla tras reorganizar internamente la clase, aunque el resultado público sigue siendo correcto. ¿Qué problema tiene?",
+        "opciones": [
+            "A. Está acoplado a detalles de implementación en lugar de verificar comportamiento observable.",
+            "B. Tiene demasiadas aserciones y por eso no puede ejecutarse en CI.",
+            "C. Es un test de integración porque accede a un atributo.",
+            "D. Es correcto: los tests deben fijar toda la estructura interna."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T3-25-Pregunta: Al probar carrito de compra, un test falla porque la clase ni siquiera compila. ¿Qué debe revisar el desarrollador?",
+        "opciones": [
+            "A. Escribir la implementación completa antes de volver a ejecutar el test.",
+            "B. Que el test esté expresando una expectativa ejecutable y que el fallo RED sea comprensible, no un error accidental de sintaxis.",
+            "C. Aceptar cualquier error de compilación como RED válido.",
+            "D. Desactivar el compilador durante la fase RED."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T3-26-Pregunta: Un cambio en reserva de plazas hace fallar un test que antes pasaba. ¿Qué aporta la suite en este momento?",
+        "opciones": [
+            "A. Garantiza que no existe ningún otro defecto en el sistema.",
+            "B. Sustituye la revisión de código y la validación de integración.",
+            "C. Señala una regresión respecto al comportamiento previamente especificado.",
+            "D. Demuestra que el test está obsoleto y debe borrarse."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T3-27-Pregunta: Se implementa cálculo de descuentos con un test por cada caso, pero todos dependen de datos compartidos modificados por el test anterior. ¿Qué conviene corregir?",
+        "opciones": [
+            "A. Ordenarlos alfabéticamente para que el estado compartido sea predecible.",
+            "B. Ejecutar solo el último test, que contiene el estado final.",
+            "C. Mover la preparación de datos a producción para acelerar la suite.",
+            "D. Aislar los tests y preparar sus datos para que cada uno sea independiente y repetible."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T3-28-Pregunta: Una regla de negocio de validación de pedidos tiene límites: descuento desde cantidad 3, pero no desde cantidad 2. ¿Qué test aporta mejor cobertura del límite?",
+        "opciones": [
+            "A. Probar cantidades 2 y 3 para verificar ambos lados de la frontera.",
+            "B. Probar únicamente cantidad 100, porque es un caso más exigente.",
+            "C. Probar dos veces cantidad 3 con datos idénticos.",
+            "D. Probar solo el constructor sin comprobar el resultado de la regla."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T3-29-Pregunta: Se solicita que reserva de plazas devuelva cero cuando no contiene elementos. Todavía no existe la implementación. ¿Qué se hace primero en TDD (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Eliminar el requisito hasta disponer de una arquitectura definitiva.",
+            "B. Escribir un test que exprese ese comportamiento y comprobar que falla por la razón esperada.",
+            "C. Implementar toda la clase y escribir el test al final.",
+            "D. Crear una implementación completa con todos los casos futuros."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T3-30-Pregunta: El test de cálculo de descuentos falla porque el resultado esperado es 0 y se obtiene null. ¿Qué cambio corresponde a GREEN (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Reescribir todos los tests para aceptar null.",
+            "B. Refactorizar la arquitectura antes de conseguir un test verde.",
+            "C. Implementar lo mínimo necesario para que el test pase.",
+            "D. Añadir también reglas de negocio que ningún test solicita."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T3-31-Pregunta: Con los tests de validación de pedidos en verde, el desarrollador extrae un método y elimina duplicación sin alterar resultados. ¿En qué fase está (durante una entrega ordinaria).",
+        "opciones": [
+            "A. RED, porque cualquier cambio de código debe hacer fallar un test.",
+            "B. GREEN, porque está añadiendo una nueva regla de negocio.",
+            "C. Fuera de TDD, porque refactorizar no forma parte del ciclo.",
+            "D. REFACTOR, porque mejora el diseño manteniendo el comportamiento observado."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T3-32-Pregunta: Un test de carrito de compra comprueba directamente un atributo privado y falla tras reorganizar internamente la clase, aunque el resultado público sigue siendo correcto. ¿Qué problema tiene (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Está acoplado a detalles de implementación en lugar de verificar comportamiento observable.",
+            "B. Tiene demasiadas aserciones y por eso no puede ejecutarse en CI.",
+            "C. Es un test de integración porque accede a un atributo.",
+            "D. Es correcto: los tests deben fijar toda la estructura interna."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T3-33-Pregunta: Al probar reserva de plazas, un test falla porque la clase ni siquiera compila. ¿Qué debe revisar el desarrollador (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Escribir la implementación completa antes de volver a ejecutar el test.",
+            "B. Que el test esté expresando una expectativa ejecutable y que el fallo RED sea comprensible, no un error accidental de sintaxis.",
+            "C. Aceptar cualquier error de compilación como RED válido.",
+            "D. Desactivar el compilador durante la fase RED."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T3-34-Pregunta: Un cambio en cálculo de descuentos hace fallar un test que antes pasaba. ¿Qué aporta la suite en este momento (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Garantiza que no existe ningún otro defecto en el sistema.",
+            "B. Sustituye la revisión de código y la validación de integración.",
+            "C. Señala una regresión respecto al comportamiento previamente especificado.",
+            "D. Demuestra que el test está obsoleto y debe borrarse."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T3-35-Pregunta: Se implementa validación de pedidos con un test por cada caso, pero todos dependen de datos compartidos modificados por el test anterior. ¿Qué conviene corregir (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Ordenarlos alfabéticamente para que el estado compartido sea predecible.",
+            "B. Ejecutar solo el último test, que contiene el estado final.",
+            "C. Mover la preparación de datos a producción para acelerar la suite.",
+            "D. Aislar los tests y preparar sus datos para que cada uno sea independiente y repetible."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T3-36-Pregunta: Una regla de negocio de carrito de compra tiene límites: descuento desde cantidad 3, pero no desde cantidad 2. ¿Qué test aporta mejor cobertura del límite (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Probar cantidades 2 y 3 para verificar ambos lados de la frontera.",
+            "B. Probar únicamente cantidad 100, porque es un caso más exigente.",
+            "C. Probar dos veces cantidad 3 con datos idénticos.",
+            "D. Probar solo el constructor sin comprobar el resultado de la regla."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T3-37-Pregunta: Se solicita que cálculo de descuentos devuelva cero cuando no contiene elementos. Todavía no existe la implementación. ¿Qué se hace primero en TDD (tras una modificación reciente).",
+        "opciones": [
+            "A. Eliminar el requisito hasta disponer de una arquitectura definitiva.",
+            "B. Escribir un test que exprese ese comportamiento y comprobar que falla por la razón esperada.",
+            "C. Implementar toda la clase y escribir el test al final.",
+            "D. Crear una implementación completa con todos los casos futuros."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T3-38-Pregunta: El test de validación de pedidos falla porque el resultado esperado es 0 y se obtiene null. ¿Qué cambio corresponde a GREEN (tras una modificación reciente).",
+        "opciones": [
+            "A. Reescribir todos los tests para aceptar null.",
+            "B. Refactorizar la arquitectura antes de conseguir un test verde.",
+            "C. Implementar lo mínimo necesario para que el test pase.",
+            "D. Añadir también reglas de negocio que ningún test solicita."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T3-39-Pregunta: Con los tests de carrito de compra en verde, el desarrollador extrae un método y elimina duplicación sin alterar resultados. ¿En qué fase está (tras una modificación reciente).",
+        "opciones": [
+            "A. RED, porque cualquier cambio de código debe hacer fallar un test.",
+            "B. GREEN, porque está añadiendo una nueva regla de negocio.",
+            "C. Fuera de TDD, porque refactorizar no forma parte del ciclo.",
+            "D. REFACTOR, porque mejora el diseño manteniendo el comportamiento observado."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T3-40-Pregunta: Un test de reserva de plazas comprueba directamente un atributo privado y falla tras reorganizar internamente la clase, aunque el resultado público sigue siendo correcto. ¿Qué problema tiene (tras una modificación reciente).",
+        "opciones": [
+            "A. Está acoplado a detalles de implementación en lugar de verificar comportamiento observable.",
+            "B. Tiene demasiadas aserciones y por eso no puede ejecutarse en CI.",
+            "C. Es un test de integración porque accede a un atributo.",
+            "D. Es correcto: los tests deben fijar toda la estructura interna."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T3-41-Pregunta: Al probar cálculo de descuentos, un test falla porque la clase ni siquiera compila. ¿Qué debe revisar el desarrollador (tras una modificación reciente).",
+        "opciones": [
+            "A. Escribir la implementación completa antes de volver a ejecutar el test.",
+            "B. Que el test esté expresando una expectativa ejecutable y que el fallo RED sea comprensible, no un error accidental de sintaxis.",
+            "C. Aceptar cualquier error de compilación como RED válido.",
+            "D. Desactivar el compilador durante la fase RED."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T3-42-Pregunta: Un cambio en validación de pedidos hace fallar un test que antes pasaba. ¿Qué aporta la suite en este momento (tras una modificación reciente).",
+        "opciones": [
+            "A. Garantiza que no existe ningún otro defecto en el sistema.",
+            "B. Sustituye la revisión de código y la validación de integración.",
+            "C. Señala una regresión respecto al comportamiento previamente especificado.",
+            "D. Demuestra que el test está obsoleto y debe borrarse."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T3-43-Pregunta: Se implementa carrito de compra con un test por cada caso, pero todos dependen de datos compartidos modificados por el test anterior. ¿Qué conviene corregir (tras una modificación reciente).",
+        "opciones": [
+            "A. Ordenarlos alfabéticamente para que el estado compartido sea predecible.",
+            "B. Ejecutar solo el último test, que contiene el estado final.",
+            "C. Mover la preparación de datos a producción para acelerar la suite.",
+            "D. Aislar los tests y preparar sus datos para que cada uno sea independiente y repetible."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T3-44-Pregunta: Una regla de negocio de reserva de plazas tiene límites: descuento desde cantidad 3, pero no desde cantidad 2. ¿Qué test aporta mejor cobertura del límite (tras una modificación reciente).",
+        "opciones": [
+            "A. Probar cantidades 2 y 3 para verificar ambos lados de la frontera.",
+            "B. Probar únicamente cantidad 100, porque es un caso más exigente.",
+            "C. Probar dos veces cantidad 3 con datos idénticos.",
+            "D. Probar solo el constructor sin comprobar el resultado de la regla."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T3-45-Pregunta: Se solicita que validación de pedidos devuelva cero cuando no contiene elementos. Todavía no existe la implementación. ¿Qué se hace primero en TDD (al preparar la siguiente release).",
+        "opciones": [
+            "A. Eliminar el requisito hasta disponer de una arquitectura definitiva.",
+            "B. Escribir un test que exprese ese comportamiento y comprobar que falla por la razón esperada.",
+            "C. Implementar toda la clase y escribir el test al final.",
+            "D. Crear una implementación completa con todos los casos futuros."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T3-46-Pregunta: El test de carrito de compra falla porque el resultado esperado es 0 y se obtiene null. ¿Qué cambio corresponde a GREEN (al preparar la siguiente release).",
+        "opciones": [
+            "A. Reescribir todos los tests para aceptar null.",
+            "B. Refactorizar la arquitectura antes de conseguir un test verde.",
+            "C. Implementar lo mínimo necesario para que el test pase.",
+            "D. Añadir también reglas de negocio que ningún test solicita."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T3-47-Pregunta: Con los tests de reserva de plazas en verde, el desarrollador extrae un método y elimina duplicación sin alterar resultados. ¿En qué fase está (al preparar la siguiente release).",
+        "opciones": [
+            "A. RED, porque cualquier cambio de código debe hacer fallar un test.",
+            "B. GREEN, porque está añadiendo una nueva regla de negocio.",
+            "C. Fuera de TDD, porque refactorizar no forma parte del ciclo.",
+            "D. REFACTOR, porque mejora el diseño manteniendo el comportamiento observado."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T3-48-Pregunta: Un test de cálculo de descuentos comprueba directamente un atributo privado y falla tras reorganizar internamente la clase, aunque el resultado público sigue siendo correcto. ¿Qué problema tiene (al preparar la siguiente release).",
+        "opciones": [
+            "A. Está acoplado a detalles de implementación en lugar de verificar comportamiento observable.",
+            "B. Tiene demasiadas aserciones y por eso no puede ejecutarse en CI.",
+            "C. Es un test de integración porque accede a un atributo.",
+            "D. Es correcto: los tests deben fijar toda la estructura interna."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T3-49-Pregunta: Al probar validación de pedidos, un test falla porque la clase ni siquiera compila. ¿Qué debe revisar el desarrollador (al preparar la siguiente release).",
+        "opciones": [
+            "A. Escribir la implementación completa antes de volver a ejecutar el test.",
+            "B. Que el test esté expresando una expectativa ejecutable y que el fallo RED sea comprensible, no un error accidental de sintaxis.",
+            "C. Aceptar cualquier error de compilación como RED válido.",
+            "D. Desactivar el compilador durante la fase RED."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T3-50-Pregunta: Un cambio en carrito de compra hace fallar un test que antes pasaba. ¿Qué aporta la suite en este momento (al preparar la siguiente release).",
+        "opciones": [
+            "A. Garantiza que no existe ningún otro defecto en el sistema.",
+            "B. Sustituye la revisión de código y la validación de integración.",
+            "C. Señala una regresión respecto al comportamiento previamente especificado.",
+            "D. Demuestra que el test está obsoleto y debe borrarse."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T4-18-Pregunta: Un push a feature/frontend no inicia el pipeline, aunque los pushes a main sí. El YAML solo incluye main en trigger. ¿Qué ajuste procede?",
+        "opciones": [
+            "A. Incluir el patrón de ramas feature que deba validarse en el trigger.",
+            "B. Cambiar el agente a self-hosted sin modificar el trigger.",
+            "C. Añadir un tag al último commit de main.",
+            "D. Mover los tests a un stage de despliegue."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T4-19-Pregunta: En la validación de PR de servicio REST, el build termina correctamente pero un test falla. La política de rama exige validación satisfactoria. ¿Puede completarse la PR?",
+        "opciones": [
+            "A. No, pero basta con volver a ejecutar sin cambiar nada hasta que pase.",
+            "B. No; debe corregirse el test o el defecto y obtener una nueva validación satisfactoria.",
+            "C. Sí, porque el build correcto tiene prioridad sobre los tests.",
+            "D. Sí, si el autor marca manualmente el pipeline como completado."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T4-20-Pregunta: Los tests de módulo de facturación pasan en local y fallan en el agente por usar versiones distintas de Node. ¿Qué acción mejora la reproducibilidad?",
+        "opciones": [
+            "A. Usar siempre la última versión disponible sin fijarla.",
+            "B. Cambiar el nombre del job para distinguir ejecuciones.",
+            "C. Fijar explícitamente la versión de Node utilizada por el pipeline y alinear el entorno local.",
+            "D. Desactivar los tests en el agente."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T4-21-Pregunta: Una ejecución de worker de notificaciones queda en cola indefinidamente con un agente self-hosted. ¿Qué debe investigarse?",
+        "opciones": [
+            "A. El contenido del artefacto, aunque todavía no se ha ejecutado el job.",
+            "B. El tag de versión de la última release.",
+            "C. La política de aprobación de producción, que se aplica antes de compilar.",
+            "D. Disponibilidad, estado, capacidad y requisitos del agente/pool que debe recoger el job."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T4-22-Pregunta: El pipeline de frontend ejecuta instalación, tests, build y publicación. Falla la fase de tests. ¿Qué comportamiento es coherente?",
+        "opciones": [
+            "A. Detener la secuencia y no publicar un artefacto que no ha superado las comprobaciones.",
+            "B. Publicar igualmente y añadir una etiqueta de advertencia.",
+            "C. Saltar automáticamente el build y publicar el código fuente.",
+            "D. Desplegar primero y ejecutar los tests después en producción."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T4-23-Pregunta: Una PR hacia main no ejecuta la validación aunque el pipeline tenga trigger para main. El repositorio usa Azure Repos. ¿Qué configuración puede faltar?",
+        "opciones": [
+            "A. Un agente distinto para cada revisor de la PR.",
+            "B. La política de rama Build Validation asociada a la rama de destino.",
+            "C. Una tarea de publicación de artefactos en el último stage.",
+            "D. Un tag anotado en cada commit de la rama de origen."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T4-24-Pregunta: Dos desarrolladores integran cambios grandes de módulo de facturación al final del sprint y aparecen conflictos difíciles de localizar. ¿Qué práctica de CI lo reduce?",
+        "opciones": [
+            "A. Delegar todos los merges en una única persona al final.",
+            "B. Ejecutar el pipeline únicamente después del despliegue.",
+            "C. Integrar cambios pequeños y frecuentes, obteniendo feedback automatizado pronto.",
+            "D. Congelar el repositorio durante todo el sprint."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T4-25-Pregunta: El equipo necesita desplegar el mismo paquete de worker de notificaciones en pruebas y producción después de validarlo. ¿Qué debería conservar la CI?",
+        "opciones": [
+            "A. Solo el log de consola, porque el paquete debe recompilarse siempre.",
+            "B. Una copia de la rama feature, que sustituye al artefacto.",
+            "C. El fichero YAML sin la salida del build.",
+            "D. El artefacto producido por la ejecución validada, para promover ese mismo paquete entre entornos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T4-26-Pregunta: Un push a feature/servicio REST no inicia el pipeline, aunque los pushes a main sí. El YAML solo incluye main en trigger. ¿Qué ajuste procede (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Incluir el patrón de ramas feature que deba validarse en el trigger.",
+            "B. Cambiar el agente a self-hosted sin modificar el trigger.",
+            "C. Añadir un tag al último commit de main.",
+            "D. Mover los tests a un stage de despliegue."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T4-27-Pregunta: En la validación de PR de módulo de facturación, el build termina correctamente pero un test falla. La política de rama exige validación satisfactoria. ¿Puede completarse la PR (durante una entrega ordinaria).",
+        "opciones": [
+            "A. No, pero basta con volver a ejecutar sin cambiar nada hasta que pase.",
+            "B. No; debe corregirse el test o el defecto y obtener una nueva validación satisfactoria.",
+            "C. Sí, porque el build correcto tiene prioridad sobre los tests.",
+            "D. Sí, si el autor marca manualmente el pipeline como completado."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T4-28-Pregunta: Los tests de worker de notificaciones pasan en local y fallan en el agente por usar versiones distintas de Node. ¿Qué acción mejora la reproducibilidad (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Usar siempre la última versión disponible sin fijarla.",
+            "B. Cambiar el nombre del job para distinguir ejecuciones.",
+            "C. Fijar explícitamente la versión de Node utilizada por el pipeline y alinear el entorno local.",
+            "D. Desactivar los tests en el agente."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T4-29-Pregunta: Una ejecución de frontend queda en cola indefinidamente con un agente self-hosted. ¿Qué debe investigarse (durante una entrega ordinaria).",
+        "opciones": [
+            "A. El contenido del artefacto, aunque todavía no se ha ejecutado el job.",
+            "B. El tag de versión de la última release.",
+            "C. La política de aprobación de producción, que se aplica antes de compilar.",
+            "D. Disponibilidad, estado, capacidad y requisitos del agente/pool que debe recoger el job."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T4-30-Pregunta: El pipeline de servicio REST ejecuta instalación, tests, build y publicación. Falla la fase de tests. ¿Qué comportamiento es coherente (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Detener la secuencia y no publicar un artefacto que no ha superado las comprobaciones.",
+            "B. Publicar igualmente y añadir una etiqueta de advertencia.",
+            "C. Saltar automáticamente el build y publicar el código fuente.",
+            "D. Desplegar primero y ejecutar los tests después en producción."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T4-31-Pregunta: Una PR hacia main no ejecuta la validación aunque el pipeline tenga trigger para main. El repositorio usa Azure Repos. ¿Qué configuración puede faltar (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Un agente distinto para cada revisor de la PR.",
+            "B. La política de rama Build Validation asociada a la rama de destino.",
+            "C. Una tarea de publicación de artefactos en el último stage.",
+            "D. Un tag anotado en cada commit de la rama de origen."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T4-32-Pregunta: Dos desarrolladores integran cambios grandes de worker de notificaciones al final del sprint y aparecen conflictos difíciles de localizar. ¿Qué práctica de CI lo reduce (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Delegar todos los merges en una única persona al final.",
+            "B. Ejecutar el pipeline únicamente después del despliegue.",
+            "C. Integrar cambios pequeños y frecuentes, obteniendo feedback automatizado pronto.",
+            "D. Congelar el repositorio durante todo el sprint."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T4-33-Pregunta: El equipo necesita desplegar el mismo paquete de frontend en pruebas y producción después de validarlo. ¿Qué debería conservar la CI (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Solo el log de consola, porque el paquete debe recompilarse siempre.",
+            "B. Una copia de la rama feature, que sustituye al artefacto.",
+            "C. El fichero YAML sin la salida del build.",
+            "D. El artefacto producido por la ejecución validada, para promover ese mismo paquete entre entornos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T4-34-Pregunta: Un push a feature/módulo de facturación no inicia el pipeline, aunque los pushes a main sí. El YAML solo incluye main en trigger. ¿Qué ajuste procede (tras una modificación reciente).",
+        "opciones": [
+            "A. Incluir el patrón de ramas feature que deba validarse en el trigger.",
+            "B. Cambiar el agente a self-hosted sin modificar el trigger.",
+            "C. Añadir un tag al último commit de main.",
+            "D. Mover los tests a un stage de despliegue."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T4-35-Pregunta: En la validación de PR de worker de notificaciones, el build termina correctamente pero un test falla. La política de rama exige validación satisfactoria. ¿Puede completarse la PR (tras una modificación reciente).",
+        "opciones": [
+            "A. No, pero basta con volver a ejecutar sin cambiar nada hasta que pase.",
+            "B. No; debe corregirse el test o el defecto y obtener una nueva validación satisfactoria.",
+            "C. Sí, porque el build correcto tiene prioridad sobre los tests.",
+            "D. Sí, si el autor marca manualmente el pipeline como completado."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T4-36-Pregunta: Los tests de frontend pasan en local y fallan en el agente por usar versiones distintas de Node. ¿Qué acción mejora la reproducibilidad (tras una modificación reciente).",
+        "opciones": [
+            "A. Usar siempre la última versión disponible sin fijarla.",
+            "B. Cambiar el nombre del job para distinguir ejecuciones.",
+            "C. Fijar explícitamente la versión de Node utilizada por el pipeline y alinear el entorno local.",
+            "D. Desactivar los tests en el agente."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T4-37-Pregunta: Una ejecución de servicio REST queda en cola indefinidamente con un agente self-hosted. ¿Qué debe investigarse (tras una modificación reciente).",
+        "opciones": [
+            "A. El contenido del artefacto, aunque todavía no se ha ejecutado el job.",
+            "B. El tag de versión de la última release.",
+            "C. La política de aprobación de producción, que se aplica antes de compilar.",
+            "D. Disponibilidad, estado, capacidad y requisitos del agente/pool que debe recoger el job."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T4-38-Pregunta: El pipeline de módulo de facturación ejecuta instalación, tests, build y publicación. Falla la fase de tests. ¿Qué comportamiento es coherente (tras una modificación reciente).",
+        "opciones": [
+            "A. Detener la secuencia y no publicar un artefacto que no ha superado las comprobaciones.",
+            "B. Publicar igualmente y añadir una etiqueta de advertencia.",
+            "C. Saltar automáticamente el build y publicar el código fuente.",
+            "D. Desplegar primero y ejecutar los tests después en producción."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T4-39-Pregunta: Una PR hacia main no ejecuta la validación aunque el pipeline tenga trigger para main. El repositorio usa Azure Repos. ¿Qué configuración puede faltar (tras una modificación reciente).",
+        "opciones": [
+            "A. Un agente distinto para cada revisor de la PR.",
+            "B. La política de rama Build Validation asociada a la rama de destino.",
+            "C. Una tarea de publicación de artefactos en el último stage.",
+            "D. Un tag anotado en cada commit de la rama de origen."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T4-40-Pregunta: Dos desarrolladores integran cambios grandes de frontend al final del sprint y aparecen conflictos difíciles de localizar. ¿Qué práctica de CI lo reduce (tras una modificación reciente).",
+        "opciones": [
+            "A. Delegar todos los merges en una única persona al final.",
+            "B. Ejecutar el pipeline únicamente después del despliegue.",
+            "C. Integrar cambios pequeños y frecuentes, obteniendo feedback automatizado pronto.",
+            "D. Congelar el repositorio durante todo el sprint."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T4-41-Pregunta: El equipo necesita desplegar el mismo paquete de servicio REST en pruebas y producción después de validarlo. ¿Qué debería conservar la CI (tras una modificación reciente).",
+        "opciones": [
+            "A. Solo el log de consola, porque el paquete debe recompilarse siempre.",
+            "B. Una copia de la rama feature, que sustituye al artefacto.",
+            "C. El fichero YAML sin la salida del build.",
+            "D. El artefacto producido por la ejecución validada, para promover ese mismo paquete entre entornos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T4-42-Pregunta: Un push a feature/worker de notificaciones no inicia el pipeline, aunque los pushes a main sí. El YAML solo incluye main en trigger. ¿Qué ajuste procede (al preparar la siguiente release).",
+        "opciones": [
+            "A. Incluir el patrón de ramas feature que deba validarse en el trigger.",
+            "B. Cambiar el agente a self-hosted sin modificar el trigger.",
+            "C. Añadir un tag al último commit de main.",
+            "D. Mover los tests a un stage de despliegue."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T4-43-Pregunta: En la validación de PR de frontend, el build termina correctamente pero un test falla. La política de rama exige validación satisfactoria. ¿Puede completarse la PR (al preparar la siguiente release).",
+        "opciones": [
+            "A. No, pero basta con volver a ejecutar sin cambiar nada hasta que pase.",
+            "B. No; debe corregirse el test o el defecto y obtener una nueva validación satisfactoria.",
+            "C. Sí, porque el build correcto tiene prioridad sobre los tests.",
+            "D. Sí, si el autor marca manualmente el pipeline como completado."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T4-44-Pregunta: Los tests de servicio REST pasan en local y fallan en el agente por usar versiones distintas de Node. ¿Qué acción mejora la reproducibilidad (al preparar la siguiente release).",
+        "opciones": [
+            "A. Usar siempre la última versión disponible sin fijarla.",
+            "B. Cambiar el nombre del job para distinguir ejecuciones.",
+            "C. Fijar explícitamente la versión de Node utilizada por el pipeline y alinear el entorno local.",
+            "D. Desactivar los tests en el agente."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T4-45-Pregunta: Una ejecución de módulo de facturación queda en cola indefinidamente con un agente self-hosted. ¿Qué debe investigarse (al preparar la siguiente release).",
+        "opciones": [
+            "A. El contenido del artefacto, aunque todavía no se ha ejecutado el job.",
+            "B. El tag de versión de la última release.",
+            "C. La política de aprobación de producción, que se aplica antes de compilar.",
+            "D. Disponibilidad, estado, capacidad y requisitos del agente/pool que debe recoger el job."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T4-46-Pregunta: El pipeline de worker de notificaciones ejecuta instalación, tests, build y publicación. Falla la fase de tests. ¿Qué comportamiento es coherente (al preparar la siguiente release).",
+        "opciones": [
+            "A. Detener la secuencia y no publicar un artefacto que no ha superado las comprobaciones.",
+            "B. Publicar igualmente y añadir una etiqueta de advertencia.",
+            "C. Saltar automáticamente el build y publicar el código fuente.",
+            "D. Desplegar primero y ejecutar los tests después en producción."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T4-47-Pregunta: Una PR hacia main no ejecuta la validación aunque el pipeline tenga trigger para main. El repositorio usa Azure Repos. ¿Qué configuración puede faltar (al preparar la siguiente release).",
+        "opciones": [
+            "A. Un agente distinto para cada revisor de la PR.",
+            "B. La política de rama Build Validation asociada a la rama de destino.",
+            "C. Una tarea de publicación de artefactos en el último stage.",
+            "D. Un tag anotado en cada commit de la rama de origen."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T4-48-Pregunta: Dos desarrolladores integran cambios grandes de servicio REST al final del sprint y aparecen conflictos difíciles de localizar. ¿Qué práctica de CI lo reduce (al preparar la siguiente release).",
+        "opciones": [
+            "A. Delegar todos los merges en una única persona al final.",
+            "B. Ejecutar el pipeline únicamente después del despliegue.",
+            "C. Integrar cambios pequeños y frecuentes, obteniendo feedback automatizado pronto.",
+            "D. Congelar el repositorio durante todo el sprint."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T4-49-Pregunta: El equipo necesita desplegar el mismo paquete de módulo de facturación en pruebas y producción después de validarlo. ¿Qué debería conservar la CI (al preparar la siguiente release).",
+        "opciones": [
+            "A. Solo el log de consola, porque el paquete debe recompilarse siempre.",
+            "B. Una copia de la rama feature, que sustituye al artefacto.",
+            "C. El fichero YAML sin la salida del build.",
+            "D. El artefacto producido por la ejecución validada, para promover ese mismo paquete entre entornos."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T4-50-Pregunta: Un push a feature/frontend no inicia el pipeline, aunque los pushes a main sí. El YAML solo incluye main en trigger. ¿Qué ajuste procede (durante una incidencia reportada).",
+        "opciones": [
+            "A. Incluir el patrón de ramas feature que deba validarse en el trigger.",
+            "B. Cambiar el agente a self-hosted sin modificar el trigger.",
+            "C. Añadir un tag al último commit de main.",
+            "D. Mover los tests a un stage de despliegue."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T5-17-Pregunta: El código IaC de red virtual declara acceso privado, pero el portal muestra acceso público tras un cambio manual. ¿Qué debería hacer el equipo?",
+        "opciones": [
+            "A. Modificar el código automáticamente para aceptar cualquier cambio manual.",
+            "B. Ignorarlo mientras el recurso responda a las peticiones.",
+            "C. Eliminar el recurso y recrearlo sin revisar dependencias.",
+            "D. Detectar el drift, investigar el cambio y decidir mediante revisión si se revierte o se incorpora al código deseado."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T5-18-Pregunta: Se ejecuta dos veces la definición IaC de base de datos gestionada sin modificar parámetros y la primera aplicación ya alcanzó el estado deseado. ¿Qué resultado se espera?",
+        "opciones": [
+            "A. La segunda aplicación no debería introducir cambios adicionales si la herramienta y los recursos son idempotentes.",
+            "B. Duplicar todos los recursos porque cada ejecución crea una instancia nueva.",
+            "C. Eliminar los recursos y volverlos a crear siempre.",
+            "D. Fallar obligatoriamente porque los recursos ya existen."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T5-19-Pregunta: Un cambio de clúster de aplicaciones modifica reglas de red que afectan a producción. ¿Qué control debe preceder a apply?",
+        "opciones": [
+            "A. Realizar el cambio desde el portal y actualizar Git después.",
+            "B. Revisar el plan de cambios, evaluar impacto, obtener aprobación y disponer de una estrategia de recuperación.",
+            "C. Aplicar directamente para descubrir el impacto real.",
+            "D. Ejecutar solo un formato del fichero, que sustituye la revisión del plan."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T5-20-Pregunta: El equipo quiere gestionar recursos en Azure y AWS con una misma herramienta para almacenamiento de copias. ¿Qué opción de las estudiadas encaja mejor?",
+        "opciones": [
+            "A. Ansible, porque sustituye siempre el aprovisionamiento declarativo.",
+            "B. Dockerfile, porque modela redes y cuentas cloud completas.",
+            "C. Terraform, por su enfoque multiplataforma mediante proveedores.",
+            "D. Bicep, porque gestiona de forma nativa cualquier proveedor cloud."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T5-21-Pregunta: Los servidores de red virtual ya existen y se necesita instalar paquetes, desplegar configuración y reiniciar servicios mediante playbooks. ¿Qué herramienta encaja?",
+        "opciones": [
+            "A. Bicep, orientado a definir recursos de Azure.",
+            "B. SemVer, porque versiona la configuración.",
+            "C. Azure Boards, porque ejecuta comandos remotos.",
+            "D. Ansible, orientado a automatizar configuración mediante playbooks."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T5-22-Pregunta: Una contraseña de base de datos gestionada aparece en texto plano dentro del repositorio. ¿Qué actuación es adecuada?",
+        "opciones": [
+            "A. Rotar el secreto expuesto y trasladarlo a un gestor de secretos o mecanismo seguro de inyección.",
+            "B. Cambiar el repositorio a privado y conservar la contraseña.",
+            "C. Codificarla en Base64 y mantenerla en el mismo fichero.",
+            "D. Ocultar el fichero en la interfaz, sin cambiar el secreto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T5-23-Pregunta: Desarrollo y pruebas de clúster de aplicaciones se han configurado manualmente y presentan diferencias difíciles de reproducir. ¿Qué aporta IaC?",
+        "opciones": [
+            "A. Evitar que sea necesario revisar los cambios de configuración.",
+            "B. Definiciones versionadas y parametrizadas que permiten recrear configuraciones coherentes entre entornos.",
+            "C. Unificar los datos de negocio de ambos entornos.",
+            "D. Sustituir los tests de aplicación por pruebas de infraestructura."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T5-24-Pregunta: Se va a incorporar a IaC una infraestructura existente de almacenamiento de copias. ¿Qué paso debe realizarse antes de aplicar cambios?",
+        "opciones": [
+            "A. Aplicar una plantilla genérica y corregir los daños después.",
+            "B. Copiar únicamente los nombres de recursos en un README.",
+            "C. Inventariar recursos y dependencias, escribir la definición equivalente y revisar el plan de adopción/importación.",
+            "D. Borrar primero todos los recursos para partir de cero."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T5-25-Pregunta: El código IaC de base de datos gestionada declara acceso privado, pero el portal muestra acceso público tras un cambio manual. ¿Qué debería hacer el equipo (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Modificar el código automáticamente para aceptar cualquier cambio manual.",
+            "B. Ignorarlo mientras el recurso responda a las peticiones.",
+            "C. Eliminar el recurso y recrearlo sin revisar dependencias.",
+            "D. Detectar el drift, investigar el cambio y decidir mediante revisión si se revierte o se incorpora al código deseado."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T5-26-Pregunta: Se ejecuta dos veces la definición IaC de clúster de aplicaciones sin modificar parámetros y la primera aplicación ya alcanzó el estado deseado. ¿Qué resultado se espera (durante una entrega ordinaria).",
+        "opciones": [
+            "A. La segunda aplicación no debería introducir cambios adicionales si la herramienta y los recursos son idempotentes.",
+            "B. Duplicar todos los recursos porque cada ejecución crea una instancia nueva.",
+            "C. Eliminar los recursos y volverlos a crear siempre.",
+            "D. Fallar obligatoriamente porque los recursos ya existen."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T5-27-Pregunta: Un cambio de almacenamiento de copias modifica reglas de red que afectan a producción. ¿Qué control debe preceder a apply (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Realizar el cambio desde el portal y actualizar Git después.",
+            "B. Revisar el plan de cambios, evaluar impacto, obtener aprobación y disponer de una estrategia de recuperación.",
+            "C. Aplicar directamente para descubrir el impacto real.",
+            "D. Ejecutar solo un formato del fichero, que sustituye la revisión del plan."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T5-28-Pregunta: El equipo quiere gestionar recursos en Azure y AWS con una misma herramienta para red virtual. ¿Qué opción de las estudiadas encaja mejor (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Ansible, porque sustituye siempre el aprovisionamiento declarativo.",
+            "B. Dockerfile, porque modela redes y cuentas cloud completas.",
+            "C. Terraform, por su enfoque multiplataforma mediante proveedores.",
+            "D. Bicep, porque gestiona de forma nativa cualquier proveedor cloud."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T5-29-Pregunta: Los servidores de base de datos gestionada ya existen y se necesita instalar paquetes, desplegar configuración y reiniciar servicios mediante playbooks. ¿Qué herramienta encaja (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Bicep, orientado a definir recursos de Azure.",
+            "B. SemVer, porque versiona la configuración.",
+            "C. Azure Boards, porque ejecuta comandos remotos.",
+            "D. Ansible, orientado a automatizar configuración mediante playbooks."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T5-30-Pregunta: Una contraseña de clúster de aplicaciones aparece en texto plano dentro del repositorio. ¿Qué actuación es adecuada (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Rotar el secreto expuesto y trasladarlo a un gestor de secretos o mecanismo seguro de inyección.",
+            "B. Cambiar el repositorio a privado y conservar la contraseña.",
+            "C. Codificarla en Base64 y mantenerla en el mismo fichero.",
+            "D. Ocultar el fichero en la interfaz, sin cambiar el secreto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T5-31-Pregunta: Desarrollo y pruebas de almacenamiento de copias se han configurado manualmente y presentan diferencias difíciles de reproducir. ¿Qué aporta IaC (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Evitar que sea necesario revisar los cambios de configuración.",
+            "B. Definiciones versionadas y parametrizadas que permiten recrear configuraciones coherentes entre entornos.",
+            "C. Unificar los datos de negocio de ambos entornos.",
+            "D. Sustituir los tests de aplicación por pruebas de infraestructura."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T5-32-Pregunta: Se va a incorporar a IaC una infraestructura existente de red virtual. ¿Qué paso debe realizarse antes de aplicar cambios (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Aplicar una plantilla genérica y corregir los daños después.",
+            "B. Copiar únicamente los nombres de recursos en un README.",
+            "C. Inventariar recursos y dependencias, escribir la definición equivalente y revisar el plan de adopción/importación.",
+            "D. Borrar primero todos los recursos para partir de cero."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T5-33-Pregunta: El código IaC de clúster de aplicaciones declara acceso privado, pero el portal muestra acceso público tras un cambio manual. ¿Qué debería hacer el equipo (tras una modificación reciente).",
+        "opciones": [
+            "A. Modificar el código automáticamente para aceptar cualquier cambio manual.",
+            "B. Ignorarlo mientras el recurso responda a las peticiones.",
+            "C. Eliminar el recurso y recrearlo sin revisar dependencias.",
+            "D. Detectar el drift, investigar el cambio y decidir mediante revisión si se revierte o se incorpora al código deseado."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T5-34-Pregunta: Se ejecuta dos veces la definición IaC de almacenamiento de copias sin modificar parámetros y la primera aplicación ya alcanzó el estado deseado. ¿Qué resultado se espera (tras una modificación reciente).",
+        "opciones": [
+            "A. La segunda aplicación no debería introducir cambios adicionales si la herramienta y los recursos son idempotentes.",
+            "B. Duplicar todos los recursos porque cada ejecución crea una instancia nueva.",
+            "C. Eliminar los recursos y volverlos a crear siempre.",
+            "D. Fallar obligatoriamente porque los recursos ya existen."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T5-35-Pregunta: Un cambio de red virtual modifica reglas de red que afectan a producción. ¿Qué control debe preceder a apply (tras una modificación reciente).",
+        "opciones": [
+            "A. Realizar el cambio desde el portal y actualizar Git después.",
+            "B. Revisar el plan de cambios, evaluar impacto, obtener aprobación y disponer de una estrategia de recuperación.",
+            "C. Aplicar directamente para descubrir el impacto real.",
+            "D. Ejecutar solo un formato del fichero, que sustituye la revisión del plan."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T5-36-Pregunta: El equipo quiere gestionar recursos en Azure y AWS con una misma herramienta para base de datos gestionada. ¿Qué opción de las estudiadas encaja mejor (tras una modificación reciente).",
+        "opciones": [
+            "A. Ansible, porque sustituye siempre el aprovisionamiento declarativo.",
+            "B. Dockerfile, porque modela redes y cuentas cloud completas.",
+            "C. Terraform, por su enfoque multiplataforma mediante proveedores.",
+            "D. Bicep, porque gestiona de forma nativa cualquier proveedor cloud."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T5-37-Pregunta: Los servidores de clúster de aplicaciones ya existen y se necesita instalar paquetes, desplegar configuración y reiniciar servicios mediante playbooks. ¿Qué herramienta encaja (tras una modificación reciente).",
+        "opciones": [
+            "A. Bicep, orientado a definir recursos de Azure.",
+            "B. SemVer, porque versiona la configuración.",
+            "C. Azure Boards, porque ejecuta comandos remotos.",
+            "D. Ansible, orientado a automatizar configuración mediante playbooks."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T5-38-Pregunta: Una contraseña de almacenamiento de copias aparece en texto plano dentro del repositorio. ¿Qué actuación es adecuada (tras una modificación reciente).",
+        "opciones": [
+            "A. Rotar el secreto expuesto y trasladarlo a un gestor de secretos o mecanismo seguro de inyección.",
+            "B. Cambiar el repositorio a privado y conservar la contraseña.",
+            "C. Codificarla en Base64 y mantenerla en el mismo fichero.",
+            "D. Ocultar el fichero en la interfaz, sin cambiar el secreto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T5-39-Pregunta: Desarrollo y pruebas de red virtual se han configurado manualmente y presentan diferencias difíciles de reproducir. ¿Qué aporta IaC (tras una modificación reciente).",
+        "opciones": [
+            "A. Evitar que sea necesario revisar los cambios de configuración.",
+            "B. Definiciones versionadas y parametrizadas que permiten recrear configuraciones coherentes entre entornos.",
+            "C. Unificar los datos de negocio de ambos entornos.",
+            "D. Sustituir los tests de aplicación por pruebas de infraestructura."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T5-40-Pregunta: Se va a incorporar a IaC una infraestructura existente de base de datos gestionada. ¿Qué paso debe realizarse antes de aplicar cambios (tras una modificación reciente).",
+        "opciones": [
+            "A. Aplicar una plantilla genérica y corregir los daños después.",
+            "B. Copiar únicamente los nombres de recursos en un README.",
+            "C. Inventariar recursos y dependencias, escribir la definición equivalente y revisar el plan de adopción/importación.",
+            "D. Borrar primero todos los recursos para partir de cero."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T5-41-Pregunta: El código IaC de almacenamiento de copias declara acceso privado, pero el portal muestra acceso público tras un cambio manual. ¿Qué debería hacer el equipo (al preparar la siguiente release).",
+        "opciones": [
+            "A. Modificar el código automáticamente para aceptar cualquier cambio manual.",
+            "B. Ignorarlo mientras el recurso responda a las peticiones.",
+            "C. Eliminar el recurso y recrearlo sin revisar dependencias.",
+            "D. Detectar el drift, investigar el cambio y decidir mediante revisión si se revierte o se incorpora al código deseado."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T5-42-Pregunta: Se ejecuta dos veces la definición IaC de red virtual sin modificar parámetros y la primera aplicación ya alcanzó el estado deseado. ¿Qué resultado se espera (al preparar la siguiente release).",
+        "opciones": [
+            "A. La segunda aplicación no debería introducir cambios adicionales si la herramienta y los recursos son idempotentes.",
+            "B. Duplicar todos los recursos porque cada ejecución crea una instancia nueva.",
+            "C. Eliminar los recursos y volverlos a crear siempre.",
+            "D. Fallar obligatoriamente porque los recursos ya existen."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T5-43-Pregunta: Un cambio de base de datos gestionada modifica reglas de red que afectan a producción. ¿Qué control debe preceder a apply (al preparar la siguiente release).",
+        "opciones": [
+            "A. Realizar el cambio desde el portal y actualizar Git después.",
+            "B. Revisar el plan de cambios, evaluar impacto, obtener aprobación y disponer de una estrategia de recuperación.",
+            "C. Aplicar directamente para descubrir el impacto real.",
+            "D. Ejecutar solo un formato del fichero, que sustituye la revisión del plan."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T5-44-Pregunta: El equipo quiere gestionar recursos en Azure y AWS con una misma herramienta para clúster de aplicaciones. ¿Qué opción de las estudiadas encaja mejor (al preparar la siguiente release).",
+        "opciones": [
+            "A. Ansible, porque sustituye siempre el aprovisionamiento declarativo.",
+            "B. Dockerfile, porque modela redes y cuentas cloud completas.",
+            "C. Terraform, por su enfoque multiplataforma mediante proveedores.",
+            "D. Bicep, porque gestiona de forma nativa cualquier proveedor cloud."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T5-45-Pregunta: Los servidores de almacenamiento de copias ya existen y se necesita instalar paquetes, desplegar configuración y reiniciar servicios mediante playbooks. ¿Qué herramienta encaja (al preparar la siguiente release).",
+        "opciones": [
+            "A. Bicep, orientado a definir recursos de Azure.",
+            "B. SemVer, porque versiona la configuración.",
+            "C. Azure Boards, porque ejecuta comandos remotos.",
+            "D. Ansible, orientado a automatizar configuración mediante playbooks."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T5-46-Pregunta: Una contraseña de red virtual aparece en texto plano dentro del repositorio. ¿Qué actuación es adecuada (al preparar la siguiente release).",
+        "opciones": [
+            "A. Rotar el secreto expuesto y trasladarlo a un gestor de secretos o mecanismo seguro de inyección.",
+            "B. Cambiar el repositorio a privado y conservar la contraseña.",
+            "C. Codificarla en Base64 y mantenerla en el mismo fichero.",
+            "D. Ocultar el fichero en la interfaz, sin cambiar el secreto."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T5-47-Pregunta: Desarrollo y pruebas de base de datos gestionada se han configurado manualmente y presentan diferencias difíciles de reproducir. ¿Qué aporta IaC (al preparar la siguiente release).",
+        "opciones": [
+            "A. Evitar que sea necesario revisar los cambios de configuración.",
+            "B. Definiciones versionadas y parametrizadas que permiten recrear configuraciones coherentes entre entornos.",
+            "C. Unificar los datos de negocio de ambos entornos.",
+            "D. Sustituir los tests de aplicación por pruebas de infraestructura."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T5-48-Pregunta: Se va a incorporar a IaC una infraestructura existente de clúster de aplicaciones. ¿Qué paso debe realizarse antes de aplicar cambios (al preparar la siguiente release).",
+        "opciones": [
+            "A. Aplicar una plantilla genérica y corregir los daños después.",
+            "B. Copiar únicamente los nombres de recursos en un README.",
+            "C. Inventariar recursos y dependencias, escribir la definición equivalente y revisar el plan de adopción/importación.",
+            "D. Borrar primero todos los recursos para partir de cero."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T5-49-Pregunta: El código IaC de red virtual declara acceso privado, pero el portal muestra acceso público tras un cambio manual. ¿Qué debería hacer el equipo (durante una incidencia reportada).",
+        "opciones": [
+            "A. Modificar el código automáticamente para aceptar cualquier cambio manual.",
+            "B. Ignorarlo mientras el recurso responda a las peticiones.",
+            "C. Eliminar el recurso y recrearlo sin revisar dependencias.",
+            "D. Detectar el drift, investigar el cambio y decidir mediante revisión si se revierte o se incorpora al código deseado."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T5-50-Pregunta: Se ejecuta dos veces la definición IaC de base de datos gestionada sin modificar parámetros y la primera aplicación ya alcanzó el estado deseado. ¿Qué resultado se espera (durante una incidencia reportada).",
+        "opciones": [
+            "A. La segunda aplicación no debería introducir cambios adicionales si la herramienta y los recursos son idempotentes.",
+            "B. Duplicar todos los recursos porque cada ejecución crea una instancia nueva.",
+            "C. Eliminar los recursos y volverlos a crear siempre.",
+            "D. Fallar obligatoriamente porque los recursos ya existen."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T6-17-Pregunta: En módulo de facturación, una operación calcula un importe incorrecto para ciertos clientes. ¿Qué tipo de mantenimiento predomina y qué evidencia conviene añadir?",
+        "opciones": [
+            "A. Evolutivo; añadir una funcionalidad distinta.",
+            "B. Preventivo; refactorizar sin verificar el comportamiento incorrecto.",
+            "C. Correctivo; reproducir el defecto con un test de regresión antes de cambiar la lógica.",
+            "D. Adaptativo; actualizar la plataforma sin reproducir el error."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T6-18-Pregunta: El proveedor de servicio de autenticación cambia el formato de su API y la aplicación deja de interpretar respuestas. ¿Qué tipo de mantenimiento corresponde?",
+        "opciones": [
+            "A. Correctivo, porque todo cambio externo es un bug interno.",
+            "B. Evolutivo, porque el usuario ha pedido una nueva funcionalidad.",
+            "C. Preventivo, porque se reduce deuda técnica.",
+            "D. Adaptativo, porque responde a un cambio del entorno externo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T6-19-Pregunta: Los usuarios solicitan exportar los datos de integración con proveedor externo en un nuevo formato que no existía. ¿Qué tipo de mantenimiento predomina?",
+        "opciones": [
+            "A. Evolutivo, porque incorpora una capacidad nueva solicitada.",
+            "B. Correctivo, porque toda petición de usuario implica un defecto.",
+            "C. Adaptativo, porque los requisitos siempre son cambios del entorno.",
+            "D. Preventivo, porque exportar datos reduce complejidad interna."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T6-20-Pregunta: El equipo refactoriza panel de informes para reducir acoplamiento antes de que aparezcan incidencias, sin cambiar resultados observables. ¿Qué tipo de mantenimiento es?",
+        "opciones": [
+            "A. Evolutivo, porque cualquier refactor añade funcionalidad.",
+            "B. Preventivo, porque reduce riesgos y problemas futuros.",
+            "C. Correctivo, porque modifica código existente.",
+            "D. Adaptativo, porque cambia la estructura del sistema."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T6-21-Pregunta: Una incidencia de módulo de facturación tiene bajo impacto técnico, pero bloquea la facturación de todos los clientes. ¿Cómo debe decidirse su prioridad?",
+        "opciones": [
+            "A. Priorizar solo por el número de líneas afectadas.",
+            "B. Esperar a que el defecto afecte también a otros módulos.",
+            "C. Valorar impacto en negocio y urgencia por separado de la gravedad técnica.",
+            "D. Asignar prioridad baja porque el cambio de código es pequeño."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T6-22-Pregunta: Se recibe el reporte «servicio de autenticación no funciona» sin pasos ni resultado esperado. ¿Qué debería solicitar soporte?",
+        "opciones": [
+            "A. El nombre del desarrollador que escribió el módulo.",
+            "B. La versión MAJOR que se publicará para resolverlo.",
+            "C. Una propuesta de refactorización del usuario.",
+            "D. Contexto, versión, pasos para reproducir, resultado esperado y resultado obtenido."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T6-23-Pregunta: Un cambio de integración con proveedor externo exige modificar cinco módulos sin relación aparente. ¿Qué señal de mantenibilidad revela?",
+        "opciones": [
+            "A. Acoplamiento elevado y responsabilidades posiblemente mal separadas.",
+            "B. Cohesión alta y arquitectura modular.",
+            "C. Cobertura completa de pruebas.",
+            "D. Bajo coste de evolución por diseño desacoplado."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T6-24-Pregunta: SonarQube detecta complejidad elevada en panel de informes, pero no hay fallos observados. ¿Cómo debe utilizarse el resultado?",
+        "opciones": [
+            "A. Como sustituto de los tests de regresión.",
+            "B. Como indicador para priorizar investigación y mejora, considerando contexto y riesgo.",
+            "C. Como prueba concluyente de un defecto funcional en producción.",
+            "D. Como motivo automático para bloquear toda entrega."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T6-25-Pregunta: En servicio de autenticación, una operación calcula un importe incorrecto para ciertos clientes. ¿Qué tipo de mantenimiento predomina y qué evidencia conviene añadir (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Evolutivo; añadir una funcionalidad distinta.",
+            "B. Preventivo; refactorizar sin verificar el comportamiento incorrecto.",
+            "C. Correctivo; reproducir el defecto con un test de regresión antes de cambiar la lógica.",
+            "D. Adaptativo; actualizar la plataforma sin reproducir el error."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T6-26-Pregunta: El proveedor de integración con proveedor externo cambia el formato de su API y la aplicación deja de interpretar respuestas. ¿Qué tipo de mantenimiento corresponde (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Correctivo, porque todo cambio externo es un bug interno.",
+            "B. Evolutivo, porque el usuario ha pedido una nueva funcionalidad.",
+            "C. Preventivo, porque se reduce deuda técnica.",
+            "D. Adaptativo, porque responde a un cambio del entorno externo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T6-27-Pregunta: Los usuarios solicitan exportar los datos de panel de informes en un nuevo formato que no existía. ¿Qué tipo de mantenimiento predomina (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Evolutivo, porque incorpora una capacidad nueva solicitada.",
+            "B. Correctivo, porque toda petición de usuario implica un defecto.",
+            "C. Adaptativo, porque los requisitos siempre son cambios del entorno.",
+            "D. Preventivo, porque exportar datos reduce complejidad interna."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T6-28-Pregunta: El equipo refactoriza módulo de facturación para reducir acoplamiento antes de que aparezcan incidencias, sin cambiar resultados observables. ¿Qué tipo de mantenimiento es (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Evolutivo, porque cualquier refactor añade funcionalidad.",
+            "B. Preventivo, porque reduce riesgos y problemas futuros.",
+            "C. Correctivo, porque modifica código existente.",
+            "D. Adaptativo, porque cambia la estructura del sistema."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T6-29-Pregunta: Una incidencia de servicio de autenticación tiene bajo impacto técnico, pero bloquea la facturación de todos los clientes. ¿Cómo debe decidirse su prioridad (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Priorizar solo por el número de líneas afectadas.",
+            "B. Esperar a que el defecto afecte también a otros módulos.",
+            "C. Valorar impacto en negocio y urgencia por separado de la gravedad técnica.",
+            "D. Asignar prioridad baja porque el cambio de código es pequeño."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T6-30-Pregunta: Se recibe el reporte «integración con proveedor externo no funciona» sin pasos ni resultado esperado. ¿Qué debería solicitar soporte (durante una entrega ordinaria).",
+        "opciones": [
+            "A. El nombre del desarrollador que escribió el módulo.",
+            "B. La versión MAJOR que se publicará para resolverlo.",
+            "C. Una propuesta de refactorización del usuario.",
+            "D. Contexto, versión, pasos para reproducir, resultado esperado y resultado obtenido."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T6-31-Pregunta: Un cambio de panel de informes exige modificar cinco módulos sin relación aparente. ¿Qué señal de mantenibilidad revela (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Acoplamiento elevado y responsabilidades posiblemente mal separadas.",
+            "B. Cohesión alta y arquitectura modular.",
+            "C. Cobertura completa de pruebas.",
+            "D. Bajo coste de evolución por diseño desacoplado."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T6-32-Pregunta: SonarQube detecta complejidad elevada en módulo de facturación, pero no hay fallos observados. ¿Cómo debe utilizarse el resultado (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Como sustituto de los tests de regresión.",
+            "B. Como indicador para priorizar investigación y mejora, considerando contexto y riesgo.",
+            "C. Como prueba concluyente de un defecto funcional en producción.",
+            "D. Como motivo automático para bloquear toda entrega."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T6-33-Pregunta: En integración con proveedor externo, una operación calcula un importe incorrecto para ciertos clientes. ¿Qué tipo de mantenimiento predomina y qué evidencia conviene añadir (tras una modificación reciente).",
+        "opciones": [
+            "A. Evolutivo; añadir una funcionalidad distinta.",
+            "B. Preventivo; refactorizar sin verificar el comportamiento incorrecto.",
+            "C. Correctivo; reproducir el defecto con un test de regresión antes de cambiar la lógica.",
+            "D. Adaptativo; actualizar la plataforma sin reproducir el error."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T6-34-Pregunta: El proveedor de panel de informes cambia el formato de su API y la aplicación deja de interpretar respuestas. ¿Qué tipo de mantenimiento corresponde (tras una modificación reciente).",
+        "opciones": [
+            "A. Correctivo, porque todo cambio externo es un bug interno.",
+            "B. Evolutivo, porque el usuario ha pedido una nueva funcionalidad.",
+            "C. Preventivo, porque se reduce deuda técnica.",
+            "D. Adaptativo, porque responde a un cambio del entorno externo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T6-35-Pregunta: Los usuarios solicitan exportar los datos de módulo de facturación en un nuevo formato que no existía. ¿Qué tipo de mantenimiento predomina (tras una modificación reciente).",
+        "opciones": [
+            "A. Evolutivo, porque incorpora una capacidad nueva solicitada.",
+            "B. Correctivo, porque toda petición de usuario implica un defecto.",
+            "C. Adaptativo, porque los requisitos siempre son cambios del entorno.",
+            "D. Preventivo, porque exportar datos reduce complejidad interna."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T6-36-Pregunta: El equipo refactoriza servicio de autenticación para reducir acoplamiento antes de que aparezcan incidencias, sin cambiar resultados observables. ¿Qué tipo de mantenimiento es (tras una modificación reciente).",
+        "opciones": [
+            "A. Evolutivo, porque cualquier refactor añade funcionalidad.",
+            "B. Preventivo, porque reduce riesgos y problemas futuros.",
+            "C. Correctivo, porque modifica código existente.",
+            "D. Adaptativo, porque cambia la estructura del sistema."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T6-37-Pregunta: Una incidencia de integración con proveedor externo tiene bajo impacto técnico, pero bloquea la facturación de todos los clientes. ¿Cómo debe decidirse su prioridad (tras una modificación reciente).",
+        "opciones": [
+            "A. Priorizar solo por el número de líneas afectadas.",
+            "B. Esperar a que el defecto afecte también a otros módulos.",
+            "C. Valorar impacto en negocio y urgencia por separado de la gravedad técnica.",
+            "D. Asignar prioridad baja porque el cambio de código es pequeño."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T6-38-Pregunta: Se recibe el reporte «panel de informes no funciona» sin pasos ni resultado esperado. ¿Qué debería solicitar soporte (tras una modificación reciente).",
+        "opciones": [
+            "A. El nombre del desarrollador que escribió el módulo.",
+            "B. La versión MAJOR que se publicará para resolverlo.",
+            "C. Una propuesta de refactorización del usuario.",
+            "D. Contexto, versión, pasos para reproducir, resultado esperado y resultado obtenido."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T6-39-Pregunta: Un cambio de módulo de facturación exige modificar cinco módulos sin relación aparente. ¿Qué señal de mantenibilidad revela (tras una modificación reciente).",
+        "opciones": [
+            "A. Acoplamiento elevado y responsabilidades posiblemente mal separadas.",
+            "B. Cohesión alta y arquitectura modular.",
+            "C. Cobertura completa de pruebas.",
+            "D. Bajo coste de evolución por diseño desacoplado."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T6-40-Pregunta: SonarQube detecta complejidad elevada en servicio de autenticación, pero no hay fallos observados. ¿Cómo debe utilizarse el resultado (tras una modificación reciente).",
+        "opciones": [
+            "A. Como sustituto de los tests de regresión.",
+            "B. Como indicador para priorizar investigación y mejora, considerando contexto y riesgo.",
+            "C. Como prueba concluyente de un defecto funcional en producción.",
+            "D. Como motivo automático para bloquear toda entrega."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T6-41-Pregunta: En panel de informes, una operación calcula un importe incorrecto para ciertos clientes. ¿Qué tipo de mantenimiento predomina y qué evidencia conviene añadir (al preparar la siguiente release).",
+        "opciones": [
+            "A. Evolutivo; añadir una funcionalidad distinta.",
+            "B. Preventivo; refactorizar sin verificar el comportamiento incorrecto.",
+            "C. Correctivo; reproducir el defecto con un test de regresión antes de cambiar la lógica.",
+            "D. Adaptativo; actualizar la plataforma sin reproducir el error."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T6-42-Pregunta: El proveedor de módulo de facturación cambia el formato de su API y la aplicación deja de interpretar respuestas. ¿Qué tipo de mantenimiento corresponde (al preparar la siguiente release).",
+        "opciones": [
+            "A. Correctivo, porque todo cambio externo es un bug interno.",
+            "B. Evolutivo, porque el usuario ha pedido una nueva funcionalidad.",
+            "C. Preventivo, porque se reduce deuda técnica.",
+            "D. Adaptativo, porque responde a un cambio del entorno externo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T6-43-Pregunta: Los usuarios solicitan exportar los datos de servicio de autenticación en un nuevo formato que no existía. ¿Qué tipo de mantenimiento predomina (al preparar la siguiente release).",
+        "opciones": [
+            "A. Evolutivo, porque incorpora una capacidad nueva solicitada.",
+            "B. Correctivo, porque toda petición de usuario implica un defecto.",
+            "C. Adaptativo, porque los requisitos siempre son cambios del entorno.",
+            "D. Preventivo, porque exportar datos reduce complejidad interna."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T6-44-Pregunta: El equipo refactoriza integración con proveedor externo para reducir acoplamiento antes de que aparezcan incidencias, sin cambiar resultados observables. ¿Qué tipo de mantenimiento es (al preparar la siguiente release).",
+        "opciones": [
+            "A. Evolutivo, porque cualquier refactor añade funcionalidad.",
+            "B. Preventivo, porque reduce riesgos y problemas futuros.",
+            "C. Correctivo, porque modifica código existente.",
+            "D. Adaptativo, porque cambia la estructura del sistema."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T6-45-Pregunta: Una incidencia de panel de informes tiene bajo impacto técnico, pero bloquea la facturación de todos los clientes. ¿Cómo debe decidirse su prioridad (al preparar la siguiente release).",
+        "opciones": [
+            "A. Priorizar solo por el número de líneas afectadas.",
+            "B. Esperar a que el defecto afecte también a otros módulos.",
+            "C. Valorar impacto en negocio y urgencia por separado de la gravedad técnica.",
+            "D. Asignar prioridad baja porque el cambio de código es pequeño."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T6-46-Pregunta: Se recibe el reporte «módulo de facturación no funciona» sin pasos ni resultado esperado. ¿Qué debería solicitar soporte (al preparar la siguiente release).",
+        "opciones": [
+            "A. El nombre del desarrollador que escribió el módulo.",
+            "B. La versión MAJOR que se publicará para resolverlo.",
+            "C. Una propuesta de refactorización del usuario.",
+            "D. Contexto, versión, pasos para reproducir, resultado esperado y resultado obtenido."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T6-47-Pregunta: Un cambio de servicio de autenticación exige modificar cinco módulos sin relación aparente. ¿Qué señal de mantenibilidad revela (al preparar la siguiente release).",
+        "opciones": [
+            "A. Acoplamiento elevado y responsabilidades posiblemente mal separadas.",
+            "B. Cohesión alta y arquitectura modular.",
+            "C. Cobertura completa de pruebas.",
+            "D. Bajo coste de evolución por diseño desacoplado."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T6-48-Pregunta: SonarQube detecta complejidad elevada en integración con proveedor externo, pero no hay fallos observados. ¿Cómo debe utilizarse el resultado (al preparar la siguiente release).",
+        "opciones": [
+            "A. Como sustituto de los tests de regresión.",
+            "B. Como indicador para priorizar investigación y mejora, considerando contexto y riesgo.",
+            "C. Como prueba concluyente de un defecto funcional en producción.",
+            "D. Como motivo automático para bloquear toda entrega."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T6-49-Pregunta: En módulo de facturación, una operación calcula un importe incorrecto para ciertos clientes. ¿Qué tipo de mantenimiento predomina y qué evidencia conviene añadir (durante una incidencia reportada).",
+        "opciones": [
+            "A. Evolutivo; añadir una funcionalidad distinta.",
+            "B. Preventivo; refactorizar sin verificar el comportamiento incorrecto.",
+            "C. Correctivo; reproducir el defecto con un test de regresión antes de cambiar la lógica.",
+            "D. Adaptativo; actualizar la plataforma sin reproducir el error."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T6-50-Pregunta: El proveedor de servicio de autenticación cambia el formato de su API y la aplicación deja de interpretar respuestas. ¿Qué tipo de mantenimiento corresponde (durante una incidencia reportada).",
+        "opciones": [
+            "A. Correctivo, porque todo cambio externo es un bug interno.",
+            "B. Evolutivo, porque el usuario ha pedido una nueva funcionalidad.",
+            "C. Preventivo, porque se reduce deuda técnica.",
+            "D. Adaptativo, porque responde a un cambio del entorno externo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T7-23-Pregunta: Tras desplegar una versión de checkout, la latencia p95 pasa de 180 ms a 1,4 s mientras el tráfico permanece estable. ¿Qué conclusión es prudente?",
+        "opciones": [
+            "A. La p95 no sirve para analizar cambios de latencia.",
+            "B. El despliegue es una hipótesis relevante que debe investigarse con señales y comparación, pero la correlación no demuestra causalidad.",
+            "C. El despliegue es con certeza la causa y no hace falta investigar.",
+            "D. El tráfico estable demuestra que no hay problema de rendimiento."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T7-24-Pregunta: El endpoint de login devuelve HTTP 200, pero la cola de trabajo crece y no se completan operaciones. ¿Qué debería monitorizarse?",
+        "opciones": [
+            "A. Únicamente la CPU del servidor.",
+            "B. El número de commits del repositorio.",
+            "C. Una métrica funcional del proceso, como trabajos completados y profundidad/antigüedad de cola, además del estado HTTP.",
+            "D. Solo el porcentaje de respuestas 2xx."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T7-25-Pregunta: Una petición de procesamiento de pagos tarda 2 segundos y se necesita saber cuánto tiempo consume en base de datos, red y aplicación. ¿Qué señal ayuda más?",
+        "opciones": [
+            "A. Logs aislados sin identificador de correlación.",
+            "B. Una métrica agregada de disponibilidad mensual.",
+            "C. El historial de tags de Git.",
+            "D. Trazas distribuidas con spans de los componentes implicados."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T7-26-Pregunta: El equipo quiere conocer la evolución de la latencia p95 de envío de notificaciones durante la última hora. ¿Qué señal debe consultar?",
+        "opciones": [
+            "A. Métricas temporales de latencia, segmentadas por endpoint o servicio.",
+            "B. Una traza individual de una sola petición.",
+            "C. Un log de error seleccionado al azar.",
+            "D. Una lista de cambios del sprint."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T7-27-Pregunta: Aparece un error de checkout con timestamp, nivel ERROR, ruta y CorrelationId. ¿Qué señal representa y para qué sirve?",
+        "opciones": [
+            "A. Una métrica agregada que resume una población de eventos.",
+            "B. Un log que registra un evento concreto y permite localizarlo y correlacionarlo.",
+            "C. Una traza completa que describe necesariamente todos los spans.",
+            "D. Un SLO que fija un objetivo contractual."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T7-28-Pregunta: La disponibilidad de login es 99,6 %, con SLO 99,9 % y SLA 99,5 %. ¿Qué conclusión corresponde?",
+        "opciones": [
+            "A. Se incumplen ambos porque 99,6 % es inferior a 100 %.",
+            "B. Se cumplen ambos porque el resultado supera 99,5 %.",
+            "C. Se incumple el objetivo interno SLO, pero se cumple el compromiso SLA.",
+            "D. Se cumple el SLO y se incumple el SLA."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T7-29-Pregunta: Un rollback de procesamiento de pagos devuelve la latencia a valores normales. ¿Qué falta antes de cerrar el aprendizaje del incidente?",
+        "opciones": [
+            "A. Repetir el despliegue que falló para confirmar que vuelve a fallar.",
+            "B. Borrar las alertas para evitar ruido futuro.",
+            "C. Cerrar el incidente únicamente porque el dashboard está verde.",
+            "D. Investigar causa raíz, documentar hallazgos y definir acciones correctivas o tests para reducir recurrencia."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T7-30-Pregunta: La dirección quiere premiar al equipo con mayor frecuencia de despliegue de envío de notificaciones, sin considerar fallos ni recuperación. ¿Qué riesgo tiene?",
+        "opciones": [
+            "A. Optimizar una métrica aislada puede incentivar cambios frecuentes aunque empeore la estabilidad.",
+            "B. La frecuencia de despliegue mide directamente la satisfacción del usuario.",
+            "C. La frecuencia sustituye al resto de métricas DORA.",
+            "D. No existe riesgo porque las métricas no influyen en las decisiones."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T7-31-Pregunta: Tras desplegar una versión de login, la latencia p95 pasa de 180 ms a 1,4 s mientras el tráfico permanece estable. ¿Qué conclusión es prudente (durante una entrega ordinaria).",
+        "opciones": [
+            "A. La p95 no sirve para analizar cambios de latencia.",
+            "B. El despliegue es una hipótesis relevante que debe investigarse con señales y comparación, pero la correlación no demuestra causalidad.",
+            "C. El despliegue es con certeza la causa y no hace falta investigar.",
+            "D. El tráfico estable demuestra que no hay problema de rendimiento."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T7-32-Pregunta: El endpoint de procesamiento de pagos devuelve HTTP 200, pero la cola de trabajo crece y no se completan operaciones. ¿Qué debería monitorizarse (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Únicamente la CPU del servidor.",
+            "B. El número de commits del repositorio.",
+            "C. Una métrica funcional del proceso, como trabajos completados y profundidad/antigüedad de cola, además del estado HTTP.",
+            "D. Solo el porcentaje de respuestas 2xx."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T7-33-Pregunta: Una petición de envío de notificaciones tarda 2 segundos y se necesita saber cuánto tiempo consume en base de datos, red y aplicación. ¿Qué señal ayuda más (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Logs aislados sin identificador de correlación.",
+            "B. Una métrica agregada de disponibilidad mensual.",
+            "C. El historial de tags de Git.",
+            "D. Trazas distribuidas con spans de los componentes implicados."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T7-34-Pregunta: El equipo quiere conocer la evolución de la latencia p95 de checkout durante la última hora. ¿Qué señal debe consultar (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Métricas temporales de latencia, segmentadas por endpoint o servicio.",
+            "B. Una traza individual de una sola petición.",
+            "C. Un log de error seleccionado al azar.",
+            "D. Una lista de cambios del sprint."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T7-35-Pregunta: Aparece un error de login con timestamp, nivel ERROR, ruta y CorrelationId. ¿Qué señal representa y para qué sirve (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Una métrica agregada que resume una población de eventos.",
+            "B. Un log que registra un evento concreto y permite localizarlo y correlacionarlo.",
+            "C. Una traza completa que describe necesariamente todos los spans.",
+            "D. Un SLO que fija un objetivo contractual."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T7-36-Pregunta: La disponibilidad de procesamiento de pagos es 99,6 %, con SLO 99,9 % y SLA 99,5 %. ¿Qué conclusión corresponde (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Se incumplen ambos porque 99,6 % es inferior a 100 %.",
+            "B. Se cumplen ambos porque el resultado supera 99,5 %.",
+            "C. Se incumple el objetivo interno SLO, pero se cumple el compromiso SLA.",
+            "D. Se cumple el SLO y se incumple el SLA."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T7-37-Pregunta: Un rollback de envío de notificaciones devuelve la latencia a valores normales. ¿Qué falta antes de cerrar el aprendizaje del incidente (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Repetir el despliegue que falló para confirmar que vuelve a fallar.",
+            "B. Borrar las alertas para evitar ruido futuro.",
+            "C. Cerrar el incidente únicamente porque el dashboard está verde.",
+            "D. Investigar causa raíz, documentar hallazgos y definir acciones correctivas o tests para reducir recurrencia."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T7-38-Pregunta: La dirección quiere premiar al equipo con mayor frecuencia de despliegue de checkout, sin considerar fallos ni recuperación. ¿Qué riesgo tiene (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Optimizar una métrica aislada puede incentivar cambios frecuentes aunque empeore la estabilidad.",
+            "B. La frecuencia de despliegue mide directamente la satisfacción del usuario.",
+            "C. La frecuencia sustituye al resto de métricas DORA.",
+            "D. No existe riesgo porque las métricas no influyen en las decisiones."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T7-39-Pregunta: Tras desplegar una versión de procesamiento de pagos, la latencia p95 pasa de 180 ms a 1,4 s mientras el tráfico permanece estable. ¿Qué conclusión es prudente (tras una modificación reciente).",
+        "opciones": [
+            "A. La p95 no sirve para analizar cambios de latencia.",
+            "B. El despliegue es una hipótesis relevante que debe investigarse con señales y comparación, pero la correlación no demuestra causalidad.",
+            "C. El despliegue es con certeza la causa y no hace falta investigar.",
+            "D. El tráfico estable demuestra que no hay problema de rendimiento."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T7-40-Pregunta: El endpoint de envío de notificaciones devuelve HTTP 200, pero la cola de trabajo crece y no se completan operaciones. ¿Qué debería monitorizarse (tras una modificación reciente).",
+        "opciones": [
+            "A. Únicamente la CPU del servidor.",
+            "B. El número de commits del repositorio.",
+            "C. Una métrica funcional del proceso, como trabajos completados y profundidad/antigüedad de cola, además del estado HTTP.",
+            "D. Solo el porcentaje de respuestas 2xx."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T7-41-Pregunta: Una petición de checkout tarda 2 segundos y se necesita saber cuánto tiempo consume en base de datos, red y aplicación. ¿Qué señal ayuda más (tras una modificación reciente).",
+        "opciones": [
+            "A. Logs aislados sin identificador de correlación.",
+            "B. Una métrica agregada de disponibilidad mensual.",
+            "C. El historial de tags de Git.",
+            "D. Trazas distribuidas con spans de los componentes implicados."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T7-42-Pregunta: El equipo quiere conocer la evolución de la latencia p95 de login durante la última hora. ¿Qué señal debe consultar (tras una modificación reciente).",
+        "opciones": [
+            "A. Métricas temporales de latencia, segmentadas por endpoint o servicio.",
+            "B. Una traza individual de una sola petición.",
+            "C. Un log de error seleccionado al azar.",
+            "D. Una lista de cambios del sprint."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T7-43-Pregunta: Aparece un error de procesamiento de pagos con timestamp, nivel ERROR, ruta y CorrelationId. ¿Qué señal representa y para qué sirve (tras una modificación reciente).",
+        "opciones": [
+            "A. Una métrica agregada que resume una población de eventos.",
+            "B. Un log que registra un evento concreto y permite localizarlo y correlacionarlo.",
+            "C. Una traza completa que describe necesariamente todos los spans.",
+            "D. Un SLO que fija un objetivo contractual."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T7-44-Pregunta: La disponibilidad de envío de notificaciones es 99,6 %, con SLO 99,9 % y SLA 99,5 %. ¿Qué conclusión corresponde (tras una modificación reciente).",
+        "opciones": [
+            "A. Se incumplen ambos porque 99,6 % es inferior a 100 %.",
+            "B. Se cumplen ambos porque el resultado supera 99,5 %.",
+            "C. Se incumple el objetivo interno SLO, pero se cumple el compromiso SLA.",
+            "D. Se cumple el SLO y se incumple el SLA."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T7-45-Pregunta: Un rollback de checkout devuelve la latencia a valores normales. ¿Qué falta antes de cerrar el aprendizaje del incidente (tras una modificación reciente).",
+        "opciones": [
+            "A. Repetir el despliegue que falló para confirmar que vuelve a fallar.",
+            "B. Borrar las alertas para evitar ruido futuro.",
+            "C. Cerrar el incidente únicamente porque el dashboard está verde.",
+            "D. Investigar causa raíz, documentar hallazgos y definir acciones correctivas o tests para reducir recurrencia."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T7-46-Pregunta: La dirección quiere premiar al equipo con mayor frecuencia de despliegue de login, sin considerar fallos ni recuperación. ¿Qué riesgo tiene (tras una modificación reciente).",
+        "opciones": [
+            "A. Optimizar una métrica aislada puede incentivar cambios frecuentes aunque empeore la estabilidad.",
+            "B. La frecuencia de despliegue mide directamente la satisfacción del usuario.",
+            "C. La frecuencia sustituye al resto de métricas DORA.",
+            "D. No existe riesgo porque las métricas no influyen en las decisiones."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T7-47-Pregunta: Tras desplegar una versión de envío de notificaciones, la latencia p95 pasa de 180 ms a 1,4 s mientras el tráfico permanece estable. ¿Qué conclusión es prudente (al preparar la siguiente release).",
+        "opciones": [
+            "A. La p95 no sirve para analizar cambios de latencia.",
+            "B. El despliegue es una hipótesis relevante que debe investigarse con señales y comparación, pero la correlación no demuestra causalidad.",
+            "C. El despliegue es con certeza la causa y no hace falta investigar.",
+            "D. El tráfico estable demuestra que no hay problema de rendimiento."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T7-48-Pregunta: El endpoint de checkout devuelve HTTP 200, pero la cola de trabajo crece y no se completan operaciones. ¿Qué debería monitorizarse (al preparar la siguiente release).",
+        "opciones": [
+            "A. Únicamente la CPU del servidor.",
+            "B. El número de commits del repositorio.",
+            "C. Una métrica funcional del proceso, como trabajos completados y profundidad/antigüedad de cola, además del estado HTTP.",
+            "D. Solo el porcentaje de respuestas 2xx."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T7-49-Pregunta: Una petición de login tarda 2 segundos y se necesita saber cuánto tiempo consume en base de datos, red y aplicación. ¿Qué señal ayuda más (al preparar la siguiente release).",
+        "opciones": [
+            "A. Logs aislados sin identificador de correlación.",
+            "B. Una métrica agregada de disponibilidad mensual.",
+            "C. El historial de tags de Git.",
+            "D. Trazas distribuidas con spans de los componentes implicados."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T7-50-Pregunta: El equipo quiere conocer la evolución de la latencia p95 de procesamiento de pagos durante la última hora. ¿Qué señal debe consultar (al preparar la siguiente release).",
+        "opciones": [
+            "A. Métricas temporales de latencia, segmentadas por endpoint o servicio.",
+            "B. Una traza individual de una sola petición.",
+            "C. Un log de error seleccionado al azar.",
+            "D. Una lista de cambios del sprint."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T8-23-Pregunta: Desarrollo entrega cambios frecuentes para aplicación de reservas, mientras Operaciones acumula aprobaciones manuales y esperas. ¿Qué mejora encaja con DevOps?",
+        "opciones": [
+            "A. Optimizar el flujo completo mediante colaboración, automatización, controles proporcionales y feedback.",
+            "B. Aumentar la velocidad de Desarrollo aunque crezca el retrabajo.",
+            "C. Crear un departamento que asuma en exclusiva todos los despliegues.",
+            "D. Eliminar los controles de Operaciones para que no haya esperas."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T8-24-Pregunta: Una organización afirma que ya hace DevOps porque ha contratado una herramienta de pipelines para plataforma de pedidos. ¿Qué evaluación es correcta?",
+        "opciones": [
+            "A. No es DevOps hasta que todos los desarrolladores sean administradores cloud.",
+            "B. La herramienta ayuda, pero DevOps también requiere cambios de colaboración, procesos y responsabilidad compartida.",
+            "C. Es suficiente: una pipeline define por sí sola la cultura DevOps.",
+            "D. Es suficiente si el pipeline tiene más de diez stages."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T8-25-Pregunta: Cada cambio validado de servicio de notificaciones queda listo para producción, pero una persona decide cuándo promoverlo. ¿Qué práctica describe?",
+        "opciones": [
+            "A. Integración continua: no se genera ningún artefacto.",
+            "B. Operación continua: no existe validación previa.",
+            "C. Entrega continua: el software permanece desplegable, aunque la publicación pueda requerir aprobación.",
+            "D. Despliegue continuo: todos los cambios pasan automáticamente a producción."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T8-26-Pregunta: Cada cambio de portal de clientes que supera las validaciones se despliega automáticamente a producción sin aprobación manual. ¿Qué práctica describe?",
+        "opciones": [
+            "A. Entrega continua con aprobación obligatoria.",
+            "B. Integración continua sin despliegue.",
+            "C. Liberación manual programada.",
+            "D. Despliegue continuo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T8-27-Pregunta: El equipo de aplicación de reservas registra una necesidad en Boards y vincula la PR y el commit que la implementan. ¿Qué valor aporta?",
+        "opciones": [
+            "A. Trazabilidad entre necesidad, cambio de código y entrega.",
+            "B. Una reducción automática de la complejidad ciclomática.",
+            "C. La sustitución de las pruebas por work items.",
+            "D. La creación automática de una nueva versión MAJOR."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T8-28-Pregunta: Después de desplegar plataforma de pedidos, el equipo observa que los usuarios no utilizan la nueva funcionalidad. ¿Qué feedback debería alimentar el siguiente ciclo?",
+        "opciones": [
+            "A. Feedback de compilación sobre dependencias.",
+            "B. Feedback de producto basado en uso y comportamiento real de los usuarios.",
+            "C. Feedback de infraestructura exclusivamente.",
+            "D. Feedback de proceso sobre el tiempo de aprobación de PR."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T8-29-Pregunta: En la revisión de servicio de notificaciones, el equipo detecta que las PR esperan varios días y los cambios se acumulan antes del despliegue. ¿Qué tipo de feedback se está analizando?",
+        "opciones": [
+            "A. Feedback de operación, centrado solo en CPU y memoria.",
+            "B. Feedback de interfaz, centrado en colores y tipografía.",
+            "C. Feedback de proceso, centrado en flujo, esperas y retrabajo.",
+            "D. Feedback de producto, centrado en adopción por usuarios."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T8-30-Pregunta: Una vulnerabilidad de portal de clientes se descubre justo antes de producción porque el análisis de seguridad solo se ejecuta al final. ¿Qué enfoque propone DevSecOps?",
+        "opciones": [
+            "A. Mantener el análisis al final y aumentar el número de aprobadores.",
+            "B. Delegar toda la seguridad en Operaciones después del despliegue.",
+            "C. Eliminar el análisis estático para acelerar la integración.",
+            "D. Integrar controles de seguridad desde planificación y codificación hasta entrega y operación."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T8-31-Pregunta: Desarrollo entrega cambios frecuentes para plataforma de pedidos, mientras Operaciones acumula aprobaciones manuales y esperas. ¿Qué mejora encaja con DevOps (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Optimizar el flujo completo mediante colaboración, automatización, controles proporcionales y feedback.",
+            "B. Aumentar la velocidad de Desarrollo aunque crezca el retrabajo.",
+            "C. Crear un departamento que asuma en exclusiva todos los despliegues.",
+            "D. Eliminar los controles de Operaciones para que no haya esperas."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T8-32-Pregunta: Una organización afirma que ya hace DevOps porque ha contratado una herramienta de pipelines para servicio de notificaciones. ¿Qué evaluación es correcta (durante una entrega ordinaria).",
+        "opciones": [
+            "A. No es DevOps hasta que todos los desarrolladores sean administradores cloud.",
+            "B. La herramienta ayuda, pero DevOps también requiere cambios de colaboración, procesos y responsabilidad compartida.",
+            "C. Es suficiente: una pipeline define por sí sola la cultura DevOps.",
+            "D. Es suficiente si el pipeline tiene más de diez stages."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T8-33-Pregunta: Cada cambio validado de portal de clientes queda listo para producción, pero una persona decide cuándo promoverlo. ¿Qué práctica describe (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Integración continua: no se genera ningún artefacto.",
+            "B. Operación continua: no existe validación previa.",
+            "C. Entrega continua: el software permanece desplegable, aunque la publicación pueda requerir aprobación.",
+            "D. Despliegue continuo: todos los cambios pasan automáticamente a producción."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T8-34-Pregunta: Cada cambio de aplicación de reservas que supera las validaciones se despliega automáticamente a producción sin aprobación manual. ¿Qué práctica describe (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Entrega continua con aprobación obligatoria.",
+            "B. Integración continua sin despliegue.",
+            "C. Liberación manual programada.",
+            "D. Despliegue continuo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T8-35-Pregunta: El equipo de plataforma de pedidos registra una necesidad en Boards y vincula la PR y el commit que la implementan. ¿Qué valor aporta (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Trazabilidad entre necesidad, cambio de código y entrega.",
+            "B. Una reducción automática de la complejidad ciclomática.",
+            "C. La sustitución de las pruebas por work items.",
+            "D. La creación automática de una nueva versión MAJOR."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T8-36-Pregunta: Después de desplegar servicio de notificaciones, el equipo observa que los usuarios no utilizan la nueva funcionalidad. ¿Qué feedback debería alimentar el siguiente ciclo (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Feedback de compilación sobre dependencias.",
+            "B. Feedback de producto basado en uso y comportamiento real de los usuarios.",
+            "C. Feedback de infraestructura exclusivamente.",
+            "D. Feedback de proceso sobre el tiempo de aprobación de PR."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T8-37-Pregunta: En la revisión de portal de clientes, el equipo detecta que las PR esperan varios días y los cambios se acumulan antes del despliegue. ¿Qué tipo de feedback se está analizando (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Feedback de operación, centrado solo en CPU y memoria.",
+            "B. Feedback de interfaz, centrado en colores y tipografía.",
+            "C. Feedback de proceso, centrado en flujo, esperas y retrabajo.",
+            "D. Feedback de producto, centrado en adopción por usuarios."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T8-38-Pregunta: Una vulnerabilidad de aplicación de reservas se descubre justo antes de producción porque el análisis de seguridad solo se ejecuta al final. ¿Qué enfoque propone DevSecOps (durante una entrega ordinaria).",
+        "opciones": [
+            "A. Mantener el análisis al final y aumentar el número de aprobadores.",
+            "B. Delegar toda la seguridad en Operaciones después del despliegue.",
+            "C. Eliminar el análisis estático para acelerar la integración.",
+            "D. Integrar controles de seguridad desde planificación y codificación hasta entrega y operación."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T8-39-Pregunta: Desarrollo entrega cambios frecuentes para servicio de notificaciones, mientras Operaciones acumula aprobaciones manuales y esperas. ¿Qué mejora encaja con DevOps (tras una modificación reciente).",
+        "opciones": [
+            "A. Optimizar el flujo completo mediante colaboración, automatización, controles proporcionales y feedback.",
+            "B. Aumentar la velocidad de Desarrollo aunque crezca el retrabajo.",
+            "C. Crear un departamento que asuma en exclusiva todos los despliegues.",
+            "D. Eliminar los controles de Operaciones para que no haya esperas."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T8-40-Pregunta: Una organización afirma que ya hace DevOps porque ha contratado una herramienta de pipelines para portal de clientes. ¿Qué evaluación es correcta (tras una modificación reciente).",
+        "opciones": [
+            "A. No es DevOps hasta que todos los desarrolladores sean administradores cloud.",
+            "B. La herramienta ayuda, pero DevOps también requiere cambios de colaboración, procesos y responsabilidad compartida.",
+            "C. Es suficiente: una pipeline define por sí sola la cultura DevOps.",
+            "D. Es suficiente si el pipeline tiene más de diez stages."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T8-41-Pregunta: Cada cambio validado de aplicación de reservas queda listo para producción, pero una persona decide cuándo promoverlo. ¿Qué práctica describe (tras una modificación reciente).",
+        "opciones": [
+            "A. Integración continua: no se genera ningún artefacto.",
+            "B. Operación continua: no existe validación previa.",
+            "C. Entrega continua: el software permanece desplegable, aunque la publicación pueda requerir aprobación.",
+            "D. Despliegue continuo: todos los cambios pasan automáticamente a producción."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T8-42-Pregunta: Cada cambio de plataforma de pedidos que supera las validaciones se despliega automáticamente a producción sin aprobación manual. ¿Qué práctica describe (tras una modificación reciente).",
+        "opciones": [
+            "A. Entrega continua con aprobación obligatoria.",
+            "B. Integración continua sin despliegue.",
+            "C. Liberación manual programada.",
+            "D. Despliegue continuo."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T8-43-Pregunta: El equipo de servicio de notificaciones registra una necesidad en Boards y vincula la PR y el commit que la implementan. ¿Qué valor aporta (tras una modificación reciente).",
+        "opciones": [
+            "A. Trazabilidad entre necesidad, cambio de código y entrega.",
+            "B. Una reducción automática de la complejidad ciclomática.",
+            "C. La sustitución de las pruebas por work items.",
+            "D. La creación automática de una nueva versión MAJOR."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T8-44-Pregunta: Después de desplegar portal de clientes, el equipo observa que los usuarios no utilizan la nueva funcionalidad. ¿Qué feedback debería alimentar el siguiente ciclo (tras una modificación reciente).",
+        "opciones": [
+            "A. Feedback de compilación sobre dependencias.",
+            "B. Feedback de producto basado en uso y comportamiento real de los usuarios.",
+            "C. Feedback de infraestructura exclusivamente.",
+            "D. Feedback de proceso sobre el tiempo de aprobación de PR."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T8-45-Pregunta: En la revisión de aplicación de reservas, el equipo detecta que las PR esperan varios días y los cambios se acumulan antes del despliegue. ¿Qué tipo de feedback se está analizando (tras una modificación reciente).",
+        "opciones": [
+            "A. Feedback de operación, centrado solo en CPU y memoria.",
+            "B. Feedback de interfaz, centrado en colores y tipografía.",
+            "C. Feedback de proceso, centrado en flujo, esperas y retrabajo.",
+            "D. Feedback de producto, centrado en adopción por usuarios."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T8-46-Pregunta: Una vulnerabilidad de plataforma de pedidos se descubre justo antes de producción porque el análisis de seguridad solo se ejecuta al final. ¿Qué enfoque propone DevSecOps (tras una modificación reciente).",
+        "opciones": [
+            "A. Mantener el análisis al final y aumentar el número de aprobadores.",
+            "B. Delegar toda la seguridad en Operaciones después del despliegue.",
+            "C. Eliminar el análisis estático para acelerar la integración.",
+            "D. Integrar controles de seguridad desde planificación y codificación hasta entrega y operación."
+        ],
+        "solucion": "D"
+    },
+    {
+        "cuestion": "ProceSis-T8-47-Pregunta: Desarrollo entrega cambios frecuentes para portal de clientes, mientras Operaciones acumula aprobaciones manuales y esperas. ¿Qué mejora encaja con DevOps (al preparar la siguiente release).",
+        "opciones": [
+            "A. Optimizar el flujo completo mediante colaboración, automatización, controles proporcionales y feedback.",
+            "B. Aumentar la velocidad de Desarrollo aunque crezca el retrabajo.",
+            "C. Crear un departamento que asuma en exclusiva todos los despliegues.",
+            "D. Eliminar los controles de Operaciones para que no haya esperas."
+        ],
+        "solucion": "A"
+    },
+    {
+        "cuestion": "ProceSis-T8-48-Pregunta: Una organización afirma que ya hace DevOps porque ha contratado una herramienta de pipelines para aplicación de reservas. ¿Qué evaluación es correcta (al preparar la siguiente release).",
+        "opciones": [
+            "A. No es DevOps hasta que todos los desarrolladores sean administradores cloud.",
+            "B. La herramienta ayuda, pero DevOps también requiere cambios de colaboración, procesos y responsabilidad compartida.",
+            "C. Es suficiente: una pipeline define por sí sola la cultura DevOps.",
+            "D. Es suficiente si el pipeline tiene más de diez stages."
+        ],
+        "solucion": "B"
+    },
+    {
+        "cuestion": "ProceSis-T8-49-Pregunta: Cada cambio validado de plataforma de pedidos queda listo para producción, pero una persona decide cuándo promoverlo. ¿Qué práctica describe (al preparar la siguiente release).",
+        "opciones": [
+            "A. Integración continua: no se genera ningún artefacto.",
+            "B. Operación continua: no existe validación previa.",
+            "C. Entrega continua: el software permanece desplegable, aunque la publicación pueda requerir aprobación.",
+            "D. Despliegue continuo: todos los cambios pasan automáticamente a producción."
+        ],
+        "solucion": "C"
+    },
+    {
+        "cuestion": "ProceSis-T8-50-Pregunta: Cada cambio de servicio de notificaciones que supera las validaciones se despliega automáticamente a producción sin aprobación manual. ¿Qué práctica describe (al preparar la siguiente release).",
+        "opciones": [
+            "A. Entrega continua con aprobación obligatoria.",
+            "B. Integración continua sin despliegue.",
+            "C. Liberación manual programada.",
+            "D. Despliegue continuo."
+        ],
+        "solucion": "D"
     }
 ]
